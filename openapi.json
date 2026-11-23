@@ -1,0 +1,1736 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "GCC Car Deals Used-Car Valuation & Market Data API",
+    "version": "1.0.0",
+    "summary": "Used-car market valuations with comparable listings, daily market price tables, listing-level CSV datasets, and a monthly Used-Car Price Index for Qatar, the UAE and Saudi Arabia.",
+    "description": "Keyed REST API operated by GCC Car Deals for insurers, auto lenders, claims teams, leasing fleets and automotive platforms across Qatar (QAR), the United Arab Emirates (AED) and Saudi Arabia (SAR). Every price returned is an asking price observed from public marketplace listings in the market's local currency, not a transaction price; valuation figures and group estimates are labelled estimates. API keys are issued per market (`gcd_<market>_...`) and must be sent in the `Authorization: Bearer <key>` or `X-API-Key` header, never in query parameters. All responses are private and uncached. Per-IP burst limit is 120 requests/minute; monthly call quotas apply per market and reset on the 1st of each UTC calendar month.",
+    "termsOfService": "https://gcccardeals.com/en-qa/business/terms",
+    "contact": {
+      "name": "GCC Car Deals",
+      "url": "https://dealers.gcccardeals.com/en/contact",
+      "email": "hello@gcccardeals.com"
+    },
+    "x-seller": {
+      "legalName": "Dealer's Cloud, Corp.",
+      "jurisdiction": "Virginia, USA",
+      "since": 2010,
+      "statementDescriptor": "DEALERSCLOUD"
+    },
+    "x-gulf-operator": {
+      "legalName": "Alburak Alarabia Company Ltd",
+      "legalNameAr": "شركة البراق العربية المحدودة",
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "commercialRegistration": "7037935777"
+    },
+    "x-markets": [
+      {
+        "code": "qa",
+        "name": "Qatar",
+        "currency": "QAR",
+        "history_since": "2026-06-07"
+      },
+      {
+        "code": "ae",
+        "name": "United Arab Emirates",
+        "currency": "AED",
+        "history_since": "2026-06-12"
+      },
+      {
+        "code": "sa",
+        "name": "Saudi Arabia",
+        "currency": "SAR",
+        "history_since": "2026-06-14"
+      }
+    ],
+    "x-plans": [
+      {
+        "id": "starter",
+        "monthlyQuotaPerMarket": 300,
+        "marketsIncluded": 1,
+        "historyDays": 90,
+        "fullTableCsv": false,
+        "listingFileCsvYearly": false,
+        "prioritySupport": false,
+        "monthlyPriceExVat": {
+          "SAR": 499,
+          "AED": 499,
+          "QAR": 499
+        },
+        "annualPriceExVat": {
+          "SAR": 4990,
+          "AED": 4990,
+          "QAR": 4990
+        },
+        "annualMonthsFree": 2
+      },
+      {
+        "id": "pro",
+        "monthlyQuotaPerMarket": 3000,
+        "marketsIncluded": 3,
+        "historyDays": null,
+        "fullTableCsv": true,
+        "listingFileCsvYearly": false,
+        "prioritySupport": false,
+        "monthlyPriceExVat": {
+          "SAR": 1999,
+          "AED": 1999,
+          "QAR": 1999
+        },
+        "annualPriceExVat": {
+          "SAR": 19990,
+          "AED": 19990,
+          "QAR": 19990
+        },
+        "annualMonthsFree": 2
+      },
+      {
+        "id": "business",
+        "monthlyQuotaPerMarket": 15000,
+        "marketsIncluded": 3,
+        "historyDays": null,
+        "fullTableCsv": true,
+        "listingFileCsvYearly": true,
+        "prioritySupport": true,
+        "monthlyPriceExVat": {
+          "SAR": 4999,
+          "AED": 4999,
+          "QAR": 4999
+        },
+        "annualPriceExVat": {
+          "SAR": 49990,
+          "AED": 49990,
+          "QAR": 49990
+        },
+        "annualMonthsFree": 2
+      },
+      {
+        "id": "dataset",
+        "monthlyQuotaPerMarket": 300,
+        "marketsIncluded": 1,
+        "historyDays": 90,
+        "fullTableCsv": true,
+        "listingFileCsvYearly": true,
+        "prioritySupport": false,
+        "monthlyPriceExVat": null,
+        "annualPriceExVat": {
+          "SAR": 19990,
+          "AED": 19990,
+          "QAR": 19990
+        },
+        "annualMonthsFree": null
+      }
+    ],
+    "x-trial": {
+      "days": 14,
+      "monthlyCalls": 50,
+      "historyDays": 90,
+      "marketsIncluded": 1,
+      "cardRequired": true,
+      "eligiblePlans": [
+        "starter",
+        "pro",
+        "business"
+      ],
+      "startUrls": {
+        "qa": "https://dealers.gcccardeals.com/en/data-api/trial?market=qa",
+        "ae": "https://dealers.gcccardeals.com/en/data-api/trial?market=ae",
+        "sa": "https://dealers.gcccardeals.com/en/data-api/trial?market=sa"
+      }
+    }
+  },
+  "externalDocs": {
+    "description": "Full bilingual developer documentation, field descriptions, worked examples and interactive key try-it form",
+    "url": "https://gcccardeals.com/en-qa/business/api"
+  },
+  "servers": [
+    {
+      "url": "https://gcccardeals.com/api/b2b/v1",
+      "description": "Production B2B Data API (Qatar, UAE, Saudi Arabia)"
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    },
+    {
+      "apiKeyHeader": []
+    }
+  ],
+  "tags": [
+    {
+      "name": "Valuation",
+      "description": "Point-in-time and historical used-car asking-price valuations with comparable ads."
+    },
+    {
+      "name": "Market Prices",
+      "description": "Aggregated asking-price tables by model year, trim family and mileage band."
+    },
+    {
+      "name": "Datasets",
+      "description": "Daily full-market price table and listing-level CSV downloads."
+    },
+    {
+      "name": "Price Index",
+      "description": "Monthly like-for-like Gulf Used-Car Price Index series and breakdowns."
+    }
+  ],
+  "paths": {
+    "/valuation": {
+      "get": {
+        "operationId": "getVehicleValuation",
+        "tags": [
+          "Valuation"
+        ],
+        "summary": "Estimate a vehicle's market asking price on a date with comparable listings",
+        "description": "Returns an asking-price estimate (method `adjusted-comparables-v2`) derived from comparable public listings in the key's market, adjusted to the subject's model year and odometer, alongside its measured typical error, range and up to 25 comparable ads. Returns no seller names, phone numbers or personal data. Available on every plan.",
+        "x-plans": [
+          "starter",
+          "pro",
+          "business",
+          "dataset",
+          "trial"
+        ],
+        "parameters": [
+          {
+            "name": "make",
+            "in": "query",
+            "required": true,
+            "description": "Vehicle make (e.g. `Toyota`, `Mercedes-Benz`). Case-insensitive; max 40 characters.",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 40
+            },
+            "example": "Toyota"
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": true,
+            "description": "Vehicle model (e.g. `Camry`, `Land Cruiser`). Case-insensitive; max 60 characters.",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "example": "Camry"
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": true,
+            "description": "Four-digit vehicle model year (whole number from 1950 up to next calendar year).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1950
+            },
+            "example": 2019
+          },
+          {
+            "name": "trim",
+            "in": "query",
+            "required": false,
+            "description": "Optional trim or grade label (e.g. `GXR`, `Platinum`). Max 40 characters.",
+            "schema": {
+              "type": "string",
+              "maxLength": 40
+            }
+          },
+          {
+            "name": "km",
+            "in": "query",
+            "required": false,
+            "description": "Optional odometer reading in kilometres (whole number from 0 to 2000000).",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2000000
+            },
+            "example": 90000
+          },
+          {
+            "name": "as_of",
+            "in": "query",
+            "required": false,
+            "description": "Optional UTC valuation date (`YYYY-MM-DD`) for historical/date-of-loss valuations within the plan's history window. Defaults to today (UTC).",
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "example": "2026-09-15"
+          },
+          {
+            "name": "condition",
+            "in": "query",
+            "required": false,
+            "description": "Vehicle condition (`used` or `new`). Defaults to `used`.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "used",
+                "new"
+              ],
+              "default": "used"
+            }
+          },
+          {
+            "name": "window_days",
+            "in": "query",
+            "required": false,
+            "description": "Lookback window in UTC days before `as_of` (30–180, default 90).",
+            "schema": {
+              "type": "integer",
+              "minimum": 30,
+              "maximum": 180,
+              "default": 90
+            }
+          },
+          {
+            "name": "comparables",
+            "in": "query",
+            "required": false,
+            "description": "Maximum number of comparable listings to include in the response (0–25, default 10).",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 25,
+              "default": 10
+            }
+          },
+          {
+            "$ref": "#/components/parameters/market"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Valuation response (or a 200 with `valuation.value: null` and `reason` populated when a recognised model has too few comparable listings in the window).",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValuationResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, malformed, expired or revoked API key (`unauthorized`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Request is outside the key's plan entitlements, such as a CSV endpoint or `as_of` date older than the plan's history window (`plan_limit`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unrecognised make or model in this market (`unknown_vehicle`); may include `error.known_models` suggestions.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnknownVehicleErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Per-IP burst limit (`rate_limited`), concurrent request in flight (`busy`), or monthly/daily key quota exhausted (`quota_exceeded`).",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Market data or table snapshot temporarily unavailable (`unavailable`). Retry after `Retry-After` seconds.",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/market-prices": {
+      "get": {
+        "operationId": "getMarketPrices",
+        "tags": [
+          "Market Prices"
+        ],
+        "summary": "Fetch the aggregated asking-price table for one make and model",
+        "description": "Returns asking-price cells grouped by `model_year`, `trim_family` and `mileage_band` for one make and model in the key's market, with observed medians/quartiles and model estimates. Available on every plan.",
+        "x-plans": [
+          "starter",
+          "pro",
+          "business",
+          "dataset",
+          "trial"
+        ],
+        "parameters": [
+          {
+            "name": "make",
+            "in": "query",
+            "required": true,
+            "description": "Vehicle make (case-insensitive; max 40 characters).",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 40
+            },
+            "example": "Toyota"
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": true,
+            "description": "Vehicle model (case-insensitive; max 60 characters).",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "example": "Camry"
+          },
+          {
+            "name": "condition",
+            "in": "query",
+            "required": false,
+            "description": "Vehicle condition (`used` or `new`). Defaults to `used`.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "used",
+                "new"
+              ],
+              "default": "used"
+            }
+          },
+          {
+            "name": "window_days",
+            "in": "query",
+            "required": false,
+            "description": "Lookback window in UTC days (30–180, default 90).",
+            "schema": {
+              "type": "integer",
+              "minimum": 30,
+              "maximum": 180,
+              "default": 90
+            }
+          },
+          {
+            "$ref": "#/components/parameters/market"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Aggregated market price cells for the requested make and model.",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MarketPricesResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, malformed, expired or revoked API key (`unauthorized`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Request is outside the key's plan entitlements, such as a CSV endpoint or `as_of` date older than the plan's history window (`plan_limit`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unrecognised make or model in this market (`unknown_vehicle`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnknownVehicleErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Per-IP burst limit (`rate_limited`), concurrent request in flight (`busy`), or monthly/daily key quota exhausted (`quota_exceeded`).",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Market data or table snapshot temporarily unavailable (`unavailable`). Retry after `Retry-After` seconds.",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/market-prices.csv": {
+      "get": {
+        "operationId": "downloadMarketPricesCsv",
+        "tags": [
+          "Datasets"
+        ],
+        "summary": "Download the daily full-market price table as UTF-8 CSV",
+        "description": "Downloads every priced vehicle group in the key's market as one UTF-8 CSV file with BOM (`utf-8-sig`) and CRLF line endings. Columns in file order: `make`, `model`, `model_year`, `trim_family`, `condition`, `mileage_band`, `cars`, `median_price`, `p25_price`, `p75_price`, `median_km`, `currency`, `computed_on`, `estimated_price`, `estimate_range_low`, `estimate_range_high`, `estimate_error_pct`, `estimate_confidence`. Compare received data rows against `X-Total-Rows` to verify a complete transfer. Counts as one quota call. Included on Pro, Business and Dataset plans.",
+        "x-plans": [
+          "pro",
+          "business",
+          "dataset"
+        ],
+        "x-csv-columns": [
+          "make",
+          "model",
+          "model_year",
+          "trim_family",
+          "condition",
+          "mileage_band",
+          "cars",
+          "median_price",
+          "p25_price",
+          "p75_price",
+          "median_km",
+          "currency",
+          "computed_on",
+          "estimated_price",
+          "estimate_range_low",
+          "estimate_range_high",
+          "estimate_error_pct",
+          "estimate_confidence"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/market"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Daily full-market asking-price table in UTF-8 CSV (with BOM).",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              },
+              "X-Total-Rows": {
+                "$ref": "#/components/headers/X-Total-Rows"
+              }
+            },
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, malformed, expired or revoked API key (`unauthorized`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Request is outside the key's plan entitlements, such as a CSV endpoint or `as_of` date older than the plan's history window (`plan_limit`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Per-IP burst limit (`rate_limited`), concurrent request in flight (`busy`), or monthly/daily key quota exhausted (`quota_exceeded`).",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Market data or table snapshot temporarily unavailable (`unavailable`). Retry after `Retry-After` seconds.",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/listings.csv": {
+      "get": {
+        "operationId": "downloadListingsCsv",
+        "tags": [
+          "Datasets"
+        ],
+        "summary": "Download the daily listing-level vehicle file as UTF-8 CSV",
+        "description": "Downloads one row per priced car behind the market price tables as a UTF-8 CSV file with BOM (`utf-8-sig`) and CRLF line endings. Contains no seller name, phone number or personal contact data. Columns in file order: `make`, `model`, `model_year`, `trim`, `condition`, `mileage_km`, `asking_price`, `price_date`, `first_price`, `price_changes`, `first_seen`, `last_seen`, `status`, `city`, `source`, `url`, `currency`, `computed_on`. Compare received data rows against `X-Total-Rows` to verify a complete transfer. Counts as one quota call. Included on Dataset and on Business billed yearly.",
+        "x-plans": [
+          "dataset",
+          "business:year"
+        ],
+        "x-csv-columns": [
+          "make",
+          "model",
+          "model_year",
+          "trim",
+          "condition",
+          "mileage_km",
+          "asking_price",
+          "price_date",
+          "first_price",
+          "price_changes",
+          "first_seen",
+          "last_seen",
+          "status",
+          "city",
+          "source",
+          "url",
+          "currency",
+          "computed_on"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/market"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Daily listing-level vehicle dataset in UTF-8 CSV (with BOM).",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              },
+              "X-Total-Rows": {
+                "$ref": "#/components/headers/X-Total-Rows"
+              }
+            },
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, malformed, expired or revoked API key (`unauthorized`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Request is outside the key's plan entitlements, such as a CSV endpoint or `as_of` date older than the plan's history window (`plan_limit`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Per-IP burst limit (`rate_limited`), concurrent request in flight (`busy`), or monthly/daily key quota exhausted (`quota_exceeded`).",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Market data or table snapshot temporarily unavailable (`unavailable`). Retry after `Retry-After` seconds.",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/price-index": {
+      "get": {
+        "operationId": "getPriceIndex",
+        "tags": [
+          "Price Index"
+        ],
+        "summary": "Fetch the monthly GCC Car Deals Used-Car Price Index series and breakdowns",
+        "description": "Returns the monthly like-for-like Used-Car Price Index (method `new-listings-v2`, base month `2026-07` = 100) for the key's market, covering newly listed used cars with breakdowns by car age, make origin and major makes. Counts as one quota call. Available on every plan.",
+        "x-plans": [
+          "starter",
+          "pro",
+          "business",
+          "dataset",
+          "trial"
+        ],
+        "x-base-month": "2026-07",
+        "x-method": "new-listings-v2",
+        "parameters": [
+          {
+            "name": "segment",
+            "in": "query",
+            "required": false,
+            "description": "Optional index breakdown to filter by. Omit to return all published breakdowns. Accepted patterns: `all`, `age:0-3`, `age:4-7`, `age:8+`, `origin:chinese`, `origin:japanese`, `origin:german`, `origin:korean`, `origin:american`, `make:<make>`. Encode `+` as `%2B` for `age:8+`.",
+            "schema": {
+              "type": "string"
+            },
+            "example": "origin:japanese"
+          },
+          {
+            "$ref": "#/components/parameters/market"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Monthly Used-Car Price Index rows for the requested market and segment.",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PriceIndexResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, malformed, expired or revoked API key (`unauthorized`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Request is outside the key's plan entitlements, such as a CSV endpoint or `as_of` date older than the plan's history window (`plan_limit`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Per-IP burst limit (`rate_limited`), concurrent request in flight (`busy`), or monthly/daily key quota exhausted (`quota_exceeded`).",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Market data or table snapshot temporarily unavailable (`unavailable`). Retry after `Retry-After` seconds.",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "gcd_<market>_<43-char-token>",
+        "description": "Per-market API key sent as `Authorization: Bearer <key>`."
+      },
+      "apiKeyHeader": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key",
+        "description": "Alternative header for the same per-market API key (`gcd_<market>_...`). Never pass keys in query parameters."
+      }
+    },
+    "parameters": {
+      "market": {
+        "name": "market",
+        "in": "query",
+        "required": false,
+        "description": "Optional market confirmation (`qa`, `ae`, `sa`). Defaults to the API key's own market; passing a different market returns `400 bad_request`.",
+        "schema": {
+          "type": "string",
+          "enum": [
+            "qa",
+            "ae",
+            "sa"
+          ]
+        }
+      }
+    },
+    "headers": {
+      "X-RateLimit-Limit": {
+        "description": "Total calls allowed for this API key in the active quota period.",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "X-RateLimit-Remaining": {
+        "description": "Remaining calls left for this API key after the current request.",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "X-RateLimit-Reset": {
+        "description": "Unix timestamp (seconds, UTC) when the active quota period resets.",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "Retry-After": {
+        "description": "Recommended wait time in seconds before retrying after `429` or `503`.",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "X-Total-Rows": {
+        "description": "Expected number of CSV data rows (excluding the header row) in a `/market-prices.csv` or `/listings.csv` download.",
+        "schema": {
+          "type": "integer"
+        }
+      }
+    },
+    "schemas": {
+      "QuotaSummary": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "properties": {
+          "monthly": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "used_month": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "daily": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "used_today": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      },
+      "ValuationSubject": {
+        "type": "object",
+        "properties": {
+          "make": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "model_year": {
+            "type": "integer"
+          },
+          "trim": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "trim_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "km": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "used",
+              "new"
+            ]
+          }
+        },
+        "required": [
+          "make",
+          "model",
+          "model_year",
+          "condition"
+        ]
+      },
+      "ValuationSummary": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "low": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "high": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "confidence": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              null
+            ]
+          },
+          "indicative": {
+            "type": "boolean"
+          },
+          "typical_error_pct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "range_low": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "range_high": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "basis": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "trim",
+              "trim_group",
+              "model_year",
+              "adjusted_years",
+              null
+            ]
+          },
+          "premium_trim_group": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mileage_matched": {
+            "type": "boolean"
+          }
+        }
+      },
+      "ValuationCounts": {
+        "type": "object",
+        "properties": {
+          "candidates_total": {
+            "type": "integer"
+          },
+          "truncated": {
+            "type": "boolean"
+          },
+          "candidates": {
+            "type": "integer"
+          },
+          "distinct_cars": {
+            "type": "integer"
+          },
+          "outliers_dropped": {
+            "type": "integer"
+          },
+          "pool": {
+            "type": "integer"
+          },
+          "used": {
+            "type": "integer"
+          },
+          "same_trim": {
+            "type": "integer"
+          },
+          "same_year": {
+            "type": "integer"
+          }
+        }
+      },
+      "ValuationPool": {
+        "type": "object",
+        "properties": {
+          "median_price": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "p25": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "p75": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "median_km": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "sources": {
+            "type": "integer"
+          }
+        }
+      },
+      "ComparableListing": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "model_year": {
+            "type": "integer"
+          },
+          "trim": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "km": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "asking_price": {
+            "type": "number"
+          },
+          "price_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "adjusted_price": {
+            "type": "number"
+          },
+          "first_seen": {
+            "type": "string",
+            "format": "date"
+          },
+          "last_seen": {
+            "type": "string",
+            "format": "date"
+          },
+          "still_listed": {
+            "type": "boolean"
+          },
+          "listed_on_as_of": {
+            "type": "boolean"
+          },
+          "city": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "ValuationResponse": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "method": {
+            "type": "string",
+            "example": "adjusted-comparables-v2"
+          },
+          "market": {
+            "type": "string",
+            "enum": [
+              "qa",
+              "ae",
+              "sa"
+            ]
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "QAR",
+              "AED",
+              "SAR"
+            ]
+          },
+          "as_of": {
+            "type": "string",
+            "format": "date"
+          },
+          "window_days": {
+            "type": "integer"
+          },
+          "history_since": {
+            "type": "string",
+            "format": "date"
+          },
+          "subject": {
+            "$ref": "#/components/schemas/ValuationSubject"
+          },
+          "valuation": {
+            "$ref": "#/components/schemas/ValuationSummary"
+          },
+          "counts": {
+            "$ref": "#/components/schemas/ValuationCounts"
+          },
+          "year_counts": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            }
+          },
+          "pool": {
+            "$ref": "#/components/schemas/ValuationPool"
+          },
+          "comparables": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComparableListing"
+            }
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quota": {
+            "$ref": "#/components/schemas/QuotaSummary"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "method",
+          "market",
+          "currency",
+          "as_of",
+          "window_days",
+          "history_since",
+          "subject",
+          "valuation",
+          "counts",
+          "year_counts",
+          "pool",
+          "comparables",
+          "reason",
+          "quota",
+          "notes"
+        ]
+      },
+      "MarketPriceCell": {
+        "type": "object",
+        "properties": {
+          "model_year": {
+            "type": "integer"
+          },
+          "trim_family": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mileage_band": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cars": {
+            "type": "integer"
+          },
+          "median_price": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "p25_price": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "p75_price": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "median_km": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "estimated_price": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "estimate_range_low": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "estimate_range_high": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "estimate_error_pct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "estimate_confidence": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              null
+            ]
+          }
+        }
+      },
+      "MarketPricesResponse": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "method": {
+            "type": "string",
+            "example": "market-prices-v1"
+          },
+          "market": {
+            "type": "string",
+            "enum": [
+              "qa",
+              "ae",
+              "sa"
+            ]
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "QAR",
+              "AED",
+              "SAR"
+            ]
+          },
+          "as_of": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "window_days": {
+            "type": "integer"
+          },
+          "history_since": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "make": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "used",
+              "new"
+            ]
+          },
+          "cells": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MarketPriceCell"
+            }
+          },
+          "quota": {
+            "$ref": "#/components/schemas/QuotaSummary"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "method",
+          "market",
+          "currency",
+          "as_of",
+          "window_days",
+          "history_since",
+          "make",
+          "model",
+          "condition",
+          "cells",
+          "quota",
+          "notes"
+        ]
+      },
+      "PriceIndexRow": {
+        "type": "object",
+        "properties": {
+          "segment": {
+            "type": "string"
+          },
+          "month": {
+            "type": "string",
+            "pattern": "^\\d{4}-(?:0[1-9]|1[0-2])$"
+          },
+          "level": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "change_pct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "change_low_pct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "change_high_pct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "same_year_change_pct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "cars": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "prev_cars": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "cohorts": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      },
+      "PriceIndexResponse": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "index": {
+            "type": "string",
+            "example": "GCC Car Deals Used-Car Price Index"
+          },
+          "market": {
+            "type": "string",
+            "enum": [
+              "qa",
+              "ae",
+              "sa"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "example": "new-listings-v2"
+          },
+          "base_month": {
+            "type": "string",
+            "example": "2026-07"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PriceIndexRow"
+            }
+          },
+          "quota": {
+            "$ref": "#/components/schemas/QuotaSummary"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "index",
+          "market",
+          "method",
+          "base_month",
+          "rows",
+          "quota",
+          "notes"
+        ]
+      },
+      "ApiErrorResponse": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "bad_request",
+                  "unauthorized",
+                  "plan_limit",
+                  "unknown_vehicle",
+                  "rate_limited",
+                  "busy",
+                  "quota_exceeded",
+                  "unavailable"
+                ]
+              },
+              "message": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "code",
+              "message"
+            ]
+          }
+        },
+        "required": [
+          "version",
+          "error"
+        ]
+      },
+      "UnknownVehicleErrorResponse": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "const": "unknown_vehicle"
+              },
+              "message": {
+                "type": "string"
+              },
+              "known_models": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "code",
+              "message"
+            ]
+          }
+        },
+        "required": [
+          "version",
+          "error"
+        ]
+      }
+    }
+  }
+}

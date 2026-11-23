@@ -1,0 +1,51 @@
+{
+  "title": "GCC Used-Car Price Index & Market Data (QA/AE/SA)",
+  "id": "ammanabbasi/gcc-car-prices-open-data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "Monthly GCC used-car price index, cross-border USD prices & sales velocity",
+  "description": "Open automotive pricing and market velocity dataset published by GCC Car Deals (https://gcccardeals.com) covering Qatar (QAR), the United Arab Emirates (AED), and Saudi Arabia (SAR).\n\nIncludes:\n- Monthly like-for-like Used-Car Price Index (July 2026 = 100) across QA, AE, and SA\n- USD-normalized Cross-Market Used-Car Price Study across 475 matched make-model-year cohorts\n- Monthly Used-Car Market Trends Summary (active listings, cohort counts, top makes)\n- Per-market Estimated Sales Velocity & Median Days to Sell for Qatar, UAE, and Saudi Arabia\n- OpenAPI 3.1.0 specification for the GCC Car Deals B2B Valuation & Market Data API (https://dealers.gcccardeals.com/en/data-api)\n\nMethodology note: All prices reflect sellers' asking prices from public marketplace listings, not dealer transaction prices or government registrations. Sales velocity metrics are estimates inferred from listings removed as confirmed or likely sold.",
+  "keywords": [
+    "automobiles",
+    "economics",
+    "prices",
+    "middle east",
+    "qatar",
+    "uae",
+    "saudi arabia",
+    "used cars"
+  ],
+  "resources": [
+    {
+      "path": "data/gcc-used-car-price-index.csv",
+      "description": "Monthly like-for-like used-car asking-price index (July 2026 = 100) for Qatar, UAE, and Saudi Arabia."
+    },
+    {
+      "path": "data/gcc-cross-market-car-prices.csv",
+      "description": "USD-normalized median asking prices for identical make, model, and model-year cohorts across Qatar, UAE, and Saudi Arabia."
+    },
+    {
+      "path": "data/gcc-monthly-market-trends.csv",
+      "description": "Monthly market summary snapshots (active listings monitored, matched cohort counts, top make share, price index level) for QA, AE, and SA."
+    },
+    {
+      "path": "data/gcc-sales-velocity-qa.csv",
+      "description": "Qatar (QAR) estimated 30-day and 90-day confirmed-or-likely-sold counts, median days to sell, and exit asking-price IQR by model."
+    },
+    {
+      "path": "data/gcc-sales-velocity-ae.csv",
+      "description": "UAE (AED) estimated 30-day and 90-day confirmed-or-likely-sold counts, median days to sell, and exit asking-price IQR by model."
+    },
+    {
+      "path": "data/gcc-sales-velocity-sa.csv",
+      "description": "Saudi Arabia (SAR) estimated 30-day and 90-day confirmed-or-likely-sold counts, median days to sell, and exit asking-price IQR by model."
+    },
+    {
+      "path": "openapi.json",
+      "description": "OpenAPI 3.1.0 specification for the GCC Car Deals B2B Valuation & Market Data API."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+title: "GCC Used-Car Price Index & Cross-Market Automotive Dataset (Qatar, UAE, Saudi Arabia)"
+message: "If you use these datasets in research, journalism, or software, please cite GCC Car Deals using the metadata below."
+type: dataset
+authors:
+  - name: "GCC Car Deals"
+    website: "https://gcccardeals.com"
+repository-code: "https://github.com/ammanabbasi/gcc-car-prices-open-data"
+url: "https://gcccardeals.com/en-qa/insights/price-index"
+abstract: >-
+  Open automotive pricing and market velocity datasets for Qatar (QAR),
+  the United Arab Emirates (AED), and Saudi Arabia (SAR), derived from
+  daily marketplace asking-price monitoring by GCC Car Deals. Includes
+  the monthly like-for-like GCC Used-Car Price Index (July 2026 = 100),
+  USD-normalized cross-market model pricing across 475 make-model-year
+  cohorts, monthly market trend summaries, per-market estimated sales
+  velocity and median days to sell, and the OpenAPI 3.1.0 specification
+  for the GCC Car Deals B2B Valuation & Market Data API.
+keywords:
+  - automotive
+  - used-cars
+  - price-index
+  - open-data
+  - dataset
+  - gcc
+  - qatar
+  - uae
+  - saudi-arabia
+  - cc-by-4
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+version: "2026.11"
+date-released: "2026-11-23"
+references:
+  - type: data
+    title: "GCC Car Deals Used-Car Price Index (Qatar)"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://gcccardeals.com/en-qa/insights/price-index"
+  - type: data
+    title: "GCC Car Deals Used-Car Price Index (UAE)"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://gcccardeals.com/en-ae/insights/price-index"
+  - type: data
+    title: "GCC Car Deals Used-Car Price Index (Saudi Arabia)"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://gcccardeals.com/en-sa/insights/price-index"
+  - type: data
+    title: "GCC Cross-Market Used-Car Price Study (USD Normalized)"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://gcccardeals.com/en-qa/insights/gulf-car-prices"
+  - type: data
+    title: "GCC Monthly Used-Car Market Reports"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://gcccardeals.com/en-qa/insights/market-report"
+  - type: software
+    title: "GCC Car Deals B2B Valuation & Market Data API (OpenAPI 3.1.0)"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://dealers.gcccardeals.com/en/data-api"

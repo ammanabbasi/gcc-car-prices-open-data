@@ -1,0 +1,14 @@
+market,month,index_level,change_pct,change_low_pct,change_high_pct,same_year_change_pct,new_cars,prev_new_cars,cohorts,method,computed_at
+QA,2026-07,100.00,,,,,,,,new-listings-v2,2026-10-01T02:56:51.345Z
+QA,2026-08,100.70,0.70,0.09,1.27,0.03,4089,3698,1736,new-listings-v2,2026-10-01T02:56:51.345Z
+QA,2026-09,100.97,0.27,-0.36,0.85,-0.42,4198,4835,2040,new-listings-v2,2026-10-05T09:15:58.444Z
+QA,2026-10,100.52,-0.44,-1.08,0.10,-1.12,6211,4937,2374,new-listings-v2,2026-11-05T09:15:25.173Z
+AE,2026-07,100.00,,,,,,,,new-listings-v2,2026-10-01T02:58:19.603Z
+AE,2026-08,100.13,0.13,-0.21,0.52,-0.70,16752,13203,5001,new-listings-v2,2026-10-01T02:58:19.603Z
+AE,2026-09,100.72,0.59,0.22,0.97,-0.25,16286,16544,4821,new-listings-v2,2026-10-05T09:18:59.745Z
+AE,2026-10,101.39,0.67,0.26,1.00,-0.21,19279,17075,5261,new-listings-v2,2026-11-05T09:19:12.465Z
+SA,2026-07,100.00,,,,,,,,new-listings-v2,2026-10-01T02:56:09.532Z
+SA,2026-08,100.22,0.22,-0.27,0.76,-0.52,4840,3826,1426,new-listings-v2,2026-10-01T02:56:09.532Z
+SA,2026-09,99.82,-0.40,-0.94,0.14,-1.13,2444,4221,1147,new-listings-v2,2026-10-05T09:19:32.432Z
+SA,2026-10,100.52,0.70,0.09,1.31,0.04,2767,2299,1012,new-listings-v2,2026-11-05T09:19:37.668Z
+# Source: GCC Car Deals Used-Car Price Index - https://gcccardeals.com/en-qa/insights/price-index https://gcccardeals.com/en-ae/insights/price-index https://gcccardeals.com/en-sa/insights/price-index - Licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ - free to reuse with credit to GCC Car Deals and a link to the source page.,,,,,,,,,,,

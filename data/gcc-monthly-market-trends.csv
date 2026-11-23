@@ -1,0 +1,14 @@
+Market,Report Month,MoM Price Movement (%),Active Listings Monitored,Matched Cohort Count,Top Make,Top Make Supply Share (%),Median Days on Market,Generated At,Price Index Level (Jul 2026 = 100),Revised On
+QA,2026-10,-0.44,35550,2473,toyota,23,,2026-11-19,100.52,
+QA,2026-09,0.27,32963,2361,toyota,22.8,,2026-10-08,100.97,
+QA,2026-08,0.7,33561,2660,toyota,22.8,,2026-08-26,100.7,2026-10-01
+QA,2026-07,,41533,2959,toyota,24.8,,2026-07-13,100,2026-10-01
+AE,2026-10,0.67,92137,5290,toyota,16.8,,2026-11-19,101.39,
+AE,2026-09,0.59,93216,5187,toyota,17,,2026-10-08,100.72,
+AE,2026-08,0.13,79077,4683,toyota,18.2,,2026-08-26,100.13,2026-10-01
+AE,2026-07,,81633,4727,toyota,17.5,,2026-07-13,100,2026-10-01
+SA,2026-10,0.7,136842,3364,toyota,18.7,,2026-11-19,100.52,
+SA,2026-09,-0.4,56253,2246,toyota,18.4,,2026-10-07,99.82,
+SA,2026-08,0.22,16678,1334,toyota,17.5,,2026-08-25,100.22,2026-10-01
+SA,2026-07,,18414,1407,toyota,16.6,,2026-07-14,100,2026-10-01
+# Source: GCC Car Deals monthly used-car market reports - https://gcccardeals.com/en-qa/insights/market-report https://gcccardeals.com/en-ae/insights/market-report https://gcccardeals.com/en-sa/insights/market-report - Licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ - free to reuse with credit to GCC Car Deals and a link to the source page.,,,,,,,,,,
