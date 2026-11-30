@@ -1,402 +1,402 @@
 Market,Currency,Make,Model,Confirmed or Likely Sold (30 Days),Confirmed or Likely Sold (90 Days),Median Days to Sell,Exit Asking Price P25,Exit Asking Price P75,Demand Tier,Sale Classification,Computed At
-AE,AED,toyota,land cruiser,561,2157,23.5,92000,275000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,patrol,468,1408,20.8,55000,190000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,hilux,297,1317,27,85000,137625,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,range rover,284,724,24,65000,479500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,g class,260,695,23,379749,830000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,rav4,250,758,21,40000,109000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,prado,234,1094,24.4,75643,188000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jeep,wrangler,222,653,21.8,52000,139000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,s class,214,713,22.8,59000,285000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,c class,214,711,21.7,39500,125000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,camry,205,843,19.4,14000,79000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,altima,204,756,16.6,13000,38000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,fortuner,204,638,23,70000,115750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,e class,201,660,23.4,35000,154999,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,pajero,187,560,19.4,18499,49000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,corolla,181,602,18,17000,45999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,range rover sport,159,529,25.5,52750,209000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,cayenne,154,441,22,46750,300000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,x5,152,444,22.5,65000,248000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,911,142,440,31,429000,849000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,yaris,127,464,18,15000,36000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,x trail,125,373,20.5,32999,80999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,mustang,121,395,20.4,34000,89000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,land cruiser 70,113,478,28,161744,225000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,kicks,113,333,19.6,27000,47624,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mini,cooper,112,295,21,25000,90000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,sportage,110,412,19.6,23000,68000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,5 series,108,363,21.9,27500,149175,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,7 series,107,317,20.9,62000,280500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,tucson,106,363,21.6,28000,68299,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,defender 110,105,273,25.8,238000,373750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,sunny,104,393,20.6,12000,25949,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,honda,accord,104,392,17,13000,43000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,cadillac,escalade,104,318,23.3,73000,419000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jeep,grand cherokee,102,319,24.8,31750,95500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gmc,yukon,101,338,20.6,63750,197500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,glc,100,280,25.9,72000,209999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,elantra,99,325,21.2,17000,46000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,hiace,98,437,19.9,56500,139125,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jetour,t2,97,316,17.8,99000,125000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,pathfinder,95,308,20.8,16500,81399,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,dodge,ram 1500,90,279,23.2,79000,249500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,dodge,charger,89,326,23.7,27000,68000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,lx 570,89,262,19,68000,187250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,sonata,88,326,16.4,15000,33000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,xterra,88,263,20,58625,87974,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,a class,87,318,29.5,58000,115000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gmc,sierra,83,286,18.5,67000,159000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,x6,82,271,24.9,60000,279990,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,rolls-royce,cullinan,81,222,28,1149000,2211250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,gle,79,270,22.9,115250,313750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,santa fe,79,263,18.6,24000,85500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,4 series,78,257,22.6,61500,175000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,tahoe,77,284,21.9,39250,157750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,fj cruiser,77,190,17.5,40000,115000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,cla,76,242,25.2,59250,144875,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,tesla,model 3,76,211,16.8,77000,139250,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,honda,civic,74,267,17.1,12000,37999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,attrage,73,204,26,17499,24999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,captiva,72,240,22,29000,47000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,3 series,72,234,22,23975,123000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,outlander,71,216,25.4,44999,84750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,tiguan,68,204,24.6,27625,91999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,patrol super safari,67,178,19.3,80500,164374,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,es 350,66,214,21,17000,73250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,tesla,model y,66,208,17,98000,139875,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,f 150,66,206,20.4,48250,122250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,patrol safari,66,167,18.4,47000,123000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,edge,65,208,19.9,13000,43000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lamborghini,urus,65,190,29.3,746500,1226250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,range rover velar,64,190,25,80795,165000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,rx 350,63,252,22.6,47500,185000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,macan,63,183,25,105500,258500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,sentra,62,212,19.7,13500,21000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,explorer,61,258,22.4,18900,59000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,maxima,61,219,19.9,15625,34374,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,infiniti,qx80,61,212,24.9,55000,193750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,t roc,60,130,44.5,49999,73499,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,range rover evoque,59,206,24.8,30500,99000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,renault,duster,59,139,20.4,14000,41000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,palisade,59,139,20.4,68000,114000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,seltos,58,196,24.4,44250,60250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,tiida,58,178,17.6,8000,13974,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,gls,58,178,24.6,190000,495000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,x7,58,153,27.3,185000,379000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,dodge,challenger,57,169,23.7,35000,89625,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,sorento,56,219,24.7,25000,80099,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,jimny,56,206,27,57000,74400,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,silverado,56,200,24.9,51000,129000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,lx 600,55,241,24,460000,566000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,asx,55,183,18.9,27999,47250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,q5,53,175,22.4,23625,130000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,zs,52,190,21.5,32250,43000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,v class,52,146,38.6,110000,510000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,defender,51,139,23.7,249743,420500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,optima,50,199,17.8,14500,23500,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,5,50,153,25.3,23424,37875,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mazda,3,49,170,20.1,22000,57025,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,montero sport,49,146,22.5,49725,80299,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,rogue,49,141,21.3,23125,45000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jetour,dashing,49,122,17.7,62000,79990,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,land cruiser pickup,48,385,26,122511,225000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,creta,48,175,21.4,41544,55000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,corolla cross,48,174,21.5,61500,79000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mazda,6,48,148,19.9,26375,58300,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,swift,47,180,21.6,15874,39000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,golf gti,46,148,24.4,22000,89000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bentley,bentayga,46,128,29.2,225000,599500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volvo,xc 60,46,98,22.5,63000,119999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,accent,45,179,20,14000,32500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,rox,01,45,117,32.4,184125,208749,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,is 250,44,147,18.4,14750,29750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,teramont,43,162,22.4,55000,124999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,is 300,43,146,19.9,18000,75000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,touareg,43,140,21.8,18000,123749,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,armada,43,138,20.6,21500,96500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,tundra,43,125,22.9,47000,144950,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,peugeot,3008,42,103,28,31000,61299,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,ls 460,41,138,17.4,16075,38750,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mazda,cx 5,41,136,24,51650,71999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,renault,koleos,41,118,19.5,37074,73718,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,raptor,41,113,22.5,98000,260000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,is 350,41,106,14,34000,118000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,honda,cr v,40,169,17,23625,59999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,gs 350,40,141,16.3,28000,48000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,gt,40,98,19,35000,45000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,canter,39,143,37,62500,94000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,q7,39,143,24.4,25000,89075,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,a6,39,122,24.7,28700,97999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,x3,39,118,24,70000,224750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,lx 700h,38,145,26.5,588875,665000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,pegas,38,108,17.9,22500,31149,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,byd,leopard 5,38,103,26.7,155000,182000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jac,js3,38,84,28.4,22925,27499,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,k5,37,131,21.4,41999,68899,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mini,countryman,37,126,25.9,32875,106124,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,x4,37,110,22.1,99000,185999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,veloster,36,128,21.4,14000,24000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,impala,36,103,23.4,17000,27000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bentley,continental gt,36,103,24.7,139000,541000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,rio,35,109,17.8,13500,23000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,rush,35,105,16,33125,46425,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,corvette,35,101,25.2,189000,302249,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lamborghini,huracan,35,89,35,709500,1037500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,ecosport,35,79,15.4,12625,20000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,cerato,34,109,23.2,18000,36499,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,geely,emgrand,34,80,21.2,28875,40099,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,ranger,33,185,17.5,105000,189000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,ls 430,33,169,21.2,10000,18500,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,carnival,33,138,21.8,27375,81992,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,gle coupe,33,114,20.8,150000,378000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,gx 460,33,105,19.6,69000,129999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,rolls-royce,ghost,33,93,43,328000,1299000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,changan,x 5 plus,33,87,38.5,49000,55000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,camaro,32,160,21.8,28000,71250,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,gt,32,114,23.5,240000,499000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,q3,32,101,17.9,37500,118900,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,q8,32,94,23.7,139000,209563,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,groove,32,93,24.5,29725,36299,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,malibu,31,127,16.2,15300,24000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,cls,31,122,19.5,38250,135000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,geely,coolray,31,89,26.6,46999,58000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,juke,31,86,17.5,13125,19000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,expedition,31,78,24.1,25250,139249,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gac,gs3,31,72,36.9,32900,60499,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,a3,30,125,18.7,30000,89999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,panamera,30,116,20.4,49000,281875,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,ciaz,30,105,26.2,25000,30999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,bronco,30,104,24.6,135599,243390,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,picanto,30,99,21,16250,28998,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,infiniti,qx50,30,90,22.1,25375,73375,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,defender 90,30,82,26.9,205000,289000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,lancer,29,132,16.4,9375,17125,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,rx 5,29,94,24.6,36000,52000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,staria,29,71,21.8,84500,124750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,glc coupe,29,70,19,114500,250000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,exeed,lx,29,57,20.9,39999,59999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,coaster,28,129,19.4,130505,219000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,infiniti,q50,28,113,17.7,23995,64999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,gla,28,93,23.5,52000,145000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,hs,28,85,21,38250,58774,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,2 series,28,76,18.5,70499,149500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gac,gs8,28,75,28.4,49950,88750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,genesis,g80,28,72,18.7,32250,106750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,x2,27,120,31.4,61996,159250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mazda,cx 9,27,99,19.6,17500,63125,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,a8,27,93,24.3,46750,209000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,3,26,62,22.1,29000,36000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,honda,hr v,26,59,23.7,37650,65000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,l200,25,194,27.5,36625,82633,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,territory,25,106,31.2,64774,88000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,highlander,25,93,19.1,76000,176500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,718,25,91,32.9,177500,527500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,nx 350,25,83,24.5,173150,229000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,azera,25,58,13.9,40750,115000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,rolls-royce,spectre,25,51,48,1412500,1751600,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,golf r,24,99,25,32000,133500,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,urban cruiser,24,72,20.8,61500,74000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,passat,24,70,22.4,13000,25000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,m5,24,58,23.2,204247,516250,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,rx 8,24,57,20,40499,58000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,maserati,ghibli,24,56,20.9,39250,99000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,avalon,23,109,19.4,14375,31250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,raize,23,93,26.9,41000,49000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,baleno,23,84,21.5,32000,38400,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,rolls-royce,wraith,23,62,38,391000,899000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,a5,22,107,22.6,29375,115000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volvo,xc 90,22,79,21.9,61000,159825,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jetour,x70 plus,22,76,21.6,55000,69499,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gmc,acadia,22,70,25.4,18925,39675,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,s3,22,65,28.5,39000,135999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,infiniti,qx70,22,64,18.9,25000,43425,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,m4,22,64,21.9,186175,401186,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,one,22,63,29.9,54900,62999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jeep,cherokee,22,63,13.2,18375,47397,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,grand vitara,22,63,19.7,16750,66900,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jac,js4,22,59,30.7,31999,35999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,a4,21,93,20.7,23200,95000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,navara,21,88,27,30000,73010,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,sl,21,80,23.9,115000,428000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,everest,21,78,28,97000,135500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,purosangue,21,73,40,2095000,2450000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,byd,seal,21,68,19,56250,92000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,honda,city,21,67,15.5,18750,41749,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,granvia,21,62,25.9,110000,219000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,urvan,20,95,19.9,37000,58875,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,x1,20,91,25,40500,144999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,focus,20,84,19,9974,17625,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jac,j7,20,81,20.5,25999,31625,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,byd,song plus,20,80,28,95875,109250,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,honda,pilot,20,79,18,19750,47000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,glb,20,73,31,89625,154249,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,jetta,20,56,19,11000,21500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,magnite,20,46,26.5,40999,47000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,dodge,durango,19,87,26.2,28000,59375,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,infiniti,qx60,19,81,23.4,27250,109000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,alfa romeo,stelvio,19,68,23.8,50000,126000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,veloz,19,64,37,56000,66000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,rolls-royce,phantom,19,57,38.2,999500,2597500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gmc,terrain,19,56,20.6,22750,65500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,peugeot,2008,19,53,33.1,34599,49750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,rox,adamas,19,39,16.4,240000,265000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,h1,18,97,21.6,28250,43000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,telluride,18,75,22.6,54000,79750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,ml,18,64,19.1,24000,39000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,taycan,18,59,20.7,248000,349000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,alfa romeo,giulia,18,55,34.7,71000,137500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,rs3,18,48,23.6,179999,247000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,kona,17,67,26.7,29000,48950,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,maserati,levante,17,60,23.8,82000,129000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jetour,x70,17,39,24.3,39050,56750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,488,17,30,22.6,577000,2299000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,es 300,16,91,23.1,55125,100000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,escape,16,70,16.9,10000,23000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,xpander,16,69,22.7,37000,52124,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,ertiga,16,69,15,23375,41500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,cle,16,64,19.8,199999,298625,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,chr,16,58,19,47999,67000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,7,16,47,24.2,72900,87000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,1 series,16,44,17.7,18500,85000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mazda,cx 30,16,43,25.5,53999,70099,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,genesis,gv80,16,42,23.9,133000,235500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,z4,16,38,15.8,41250,164463,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lamborghini,aventador,16,35,21.1,972500,2540000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,maserati,quattroporte,16,34,15.3,45225,119999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gac,emkoo,16,34,28.8,49999,64900,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,m2,16,30,29,144743,317500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,byd,qin plus,15,72,35.1,44350,57000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,traverse,15,71,24.4,19500,68500,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,cruze,15,62,24.9,8600,13000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,lx 470,15,59,18.4,22000,37000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,dzire,15,55,26,20625,35000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,gl,15,54,25.3,28875,46123,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,beetle,15,44,20.6,13200,37250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,geely,monjaro,15,43,23,74600,103000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,frontlander,15,41,35.4,74750,83000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,mirage,15,40,17.4,9500,22000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,genesis,gv70,15,39,25.6,105000,156950,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,eqe,15,38,24.5,149749,195000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,e tron,15,37,23.9,165000,278400,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,sienna,14,75,24.5,16375,37750,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,honda,odyssey,14,69,20.2,22250,47500,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,versa,14,60,21.9,10000,17950,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,fusion,14,60,24.8,10000,16125,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,byd,leopard 8,14,58,24,218500,249000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,nx 300,14,52,20.4,57500,82000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,soul,14,49,20.9,13250,21875,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,a7,14,47,36.7,34250,117963,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,haval,h6,14,46,20.9,43374,61750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,tesla,model x,14,44,23.6,81000,195950,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,baic,bj40,14,42,22.7,59250,89675,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,eqs,14,39,35.2,209999,289000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,changan,cs 35 plus,14,34,22,38625,44749,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gac,gs4,14,33,30,25000,39999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,exeed,rx,14,33,26.7,85999,106999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,rs6,14,30,28,282243,376500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mazda,cx 3,13,73,21.5,35999,48375,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jaguar,f pace,13,54,18,49500,109000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,sonet,13,52,21.8,43000,50999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,4runner,13,49,31.4,47500,106249,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,taurus,13,48,20.7,18000,78849,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,discovery,13,46,19.7,51725,96000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,k3,13,44,31.4,21000,51125,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,micra,13,43,20.8,9745,14750,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,rs q8,13,42,20.3,287250,442499,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,alfa romeo,giulietta,13,41,39,26900,39950,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,cayman,13,35,21.8,114500,287000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jaguar,f type,13,35,16.2,69475,142000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,rx 450h,13,34,14.1,95750,148750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,portofino,13,30,32,496000,596250,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mitsubishi,eclipse cross,12,83,32.1,36500,68100,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,sequoia,12,51,25.2,28500,139000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,suzuki,fronx,12,47,22.2,48999,56000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,land rover,discovery sport,12,46,23.8,30000,69800,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volvo,s 90,12,38,33.7,47250,109975,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,spark,12,36,20.3,8000,15250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,fiat,500,12,36,32.4,15000,39875,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jeep,grand cherokee l,12,34,26.5,95999,124499,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,trailblazer,12,31,25.8,25000,32250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,cadillac,ct5,12,31,30.7,74500,217000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,avanza,12,30,16.4,16000,22500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,brabus,800 mercedes amg g 63,12,28,22.2,590000,1580000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,polestar,2,12,24,21.1,69000,83999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,peugeot,partner,12,24,28.6,20000,33125,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bentley,flying spur,11,62,21,89500,482000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,8 series,11,49,22.5,169749,255250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,blazer,11,38,25.7,49000,79000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,supra,11,38,28.5,165500,219000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gac,empow,11,35,33,49900,73750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lamborghini,revuelto,11,34,29,1958998,2306749,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,sf 90 stradale,11,27,17.2,1162000,1562500,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,skoda,kushaq,11,22,33.2,37250,47125,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,rs7,11,19,33.8,139500,357500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,changan,cs 85,11,19,20.5,39748,47500,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,land cruiser fj,11,16,16.4,174000,195000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,innova,10,54,21.5,25000,48750,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,296,10,50,31.5,949248,1299000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ford,figo,10,47,29.4,8375,13613,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,prius,10,45,24.8,22000,34250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,gac,m8,10,44,24.4,109750,142000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jetour,g700,10,39,16.4,209999,239999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,bmw,6 series,10,39,21.8,25000,48000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,trax,10,39,29.4,14500,23625,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,peugeot,208,10,37,26.1,14999,42899,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,infiniti,qx55,10,32,39,79450,124200,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,nx 200,10,32,18.5,45750,56250,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chevrolet,equinox,10,29,23.2,17750,30850,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,zeekr,9x,10,29,21.8,320000,380000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,aston martin,vantage,10,29,19.8,299000,799999,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volvo,xc 40,10,29,30.8,81999,109999,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,ux 200,10,28,32.4,68750,95375,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,subaru,wrx,10,26,38.5,49500,89000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,86,10,25,16.6,25500,65555,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kaiyi,x3,10,21,35.3,29000,35750,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,avatr,07,10,16,7,158500,176250,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ashok leyland,falcon,10,13,,105500,198000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,golf,9,43,22.6,17850,69675,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lincoln,navigator,9,38,30.9,65750,149749,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,tt,9,35,15.6,17700,55450,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,tank,500,9,33,36.8,119990,155000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lincoln,nautilus,9,30,24.1,57500,138688,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,hyundai,grand i10,9,30,20.5,26000,32125,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,kia,carens,9,27,29.9,19000,56000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,nissan,370z,9,24,24.4,28875,57500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,changan,cs 95,9,23,20.4,37450,52000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,s8,9,23,19.7,51950,212000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,tesla,cybertruck,9,21,24,329000,439531,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lexus,rx 500h,9,21,38,300000,335000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jaguar,e pace,9,20,18.7,45500,74875,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,haval,h9,9,18,20.9,96499,109788,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,fork lift,9,16,,,,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chrysler,300,8,61,21.4,18000,31000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jeep,compass,8,40,21.6,27500,43499,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,chery,arrizo 5,8,38,31.8,31000,35000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,byd,leopard 7,8,36,36,146000,154000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,jaguar,xf,8,35,25.5,16000,30000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,previa,8,35,18.8,18000,37875,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mg,6,8,33,24,29000,59000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,renault,megane,8,32,26.2,15250,70280,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,byd,destroyer 05,8,32,11.1,46250,55000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,volkswagen,id 4,8,32,14.5,56000,75000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,lincoln,aviator,8,30,36.1,109999,179900,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,sf 90 spider,8,28,44.1,1552250,1824746,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,renault,captur,8,28,15,13975,18125,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,porsche,boxster,8,26,23,81875,199749,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,f8,8,24,28.5,965000,1195000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,baw,212,8,22,29.4,61050,105000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,renault,dokker,8,21,22.9,18000,28000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ineos,grenadier,8,19,27,179000,219000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,changan,eado,8,18,18.6,29250,48500,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mercedes-benz,sprinter,8,18,58.5,140000,775000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,peugeot,408,8,17,17.9,76999,85399,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,audi,rs q3,8,17,31,165000,229000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,mini,clubman,8,17,12.6,25000,43000,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,alfa romeo,tonale,8,14,50.2,84900,117900,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,changan,cs 55,8,14,,56800,64500,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,toyota,levin,8,12,,55500,65375,high,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,ferrari,roma,7,39,27.6,675000,974000,low,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,haval,jolion,7,37,20.9,35499,49968,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
-AE,AED,tesla,model s,7,36,17.9,86500,220000,medium,confirmed or likely sold (estimate),2026-11-23T15:38:07.314296+00:00
+AE,AED,toyota,land cruiser,492,2126,23.4,88000,279250,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,patrol,453,1433,20.5,54750,189175,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,range rover,286,750,24.4,65000,495000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,g class,262,721,23.5,379000,835000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,hilux,237,1299,26.6,84994,137999,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jeep,wrangler,235,670,21.9,49925,139000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,rav4,232,776,21.2,40000,107999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,prado,222,1098,25,75000,189134,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,c class,214,727,22.4,39500,125000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,e class,204,667,23.4,35000,148250,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,s class,202,716,22.8,59000,282500,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,camry,198,859,18.4,14000,78000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,altima,192,768,16.5,13000,36000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,pajero,190,574,19.7,18000,49000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,corolla,179,605,18.4,16500,45000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,fortuner,169,627,23,69000,113000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,range rover sport,158,542,25.5,52000,218250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,cayenne,152,438,22.8,47500,310000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,911,146,458,31,440000,849000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,x5,146,440,22.3,59225,249563,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,yaris,127,464,18,15000,36250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,x trail,124,379,20.8,32000,81999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,mustang,118,399,20.9,34000,90000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mini,cooper,118,298,21.7,25000,92250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,sportage,112,414,19.6,22900,68000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,kicks,110,336,19.5,27000,47799,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,honda,accord,109,402,17,13500,44250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,5 series,109,361,21.5,29000,149524,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,sunny,107,391,21.4,12000,25000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,tucson,107,371,20.9,27500,67999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,elantra,105,333,21,17000,45999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jeep,grand cherokee,104,324,24.8,32000,96999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,7 series,104,322,20.1,62000,277999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gmc,yukon,102,350,20.6,59000,189993,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,cadillac,escalade,102,312,23.1,73250,399749,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jetour,t2,101,320,17.7,99950,127000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,defender 110,101,286,25,236500,374500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,pathfinder,100,315,20.5,16500,70000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,dodge,charger,99,341,23.5,27000,64625,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,land cruiser 70,98,488,27.4,160988,231368,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rolls-royce,cullinan,98,246,28,1140500,2200000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,a class,97,330,26.1,58000,115000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,glc,96,291,26.3,69388,209250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,lx 570,95,280,20.2,68000,188000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,sonata,90,337,16.4,15000,33000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,gle,87,277,25.5,118000,309999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,hiace,86,434,19.9,55000,133750,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,x6,86,273,25,59999,289000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,dodge,ram 1500,86,272,24.9,79000,255000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,xterra,86,266,20.4,56000,87999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,fj cruiser,85,201,18.2,40000,115000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,attrage,83,210,26.2,17999,24849,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,4 series,82,256,22.5,62400,175000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,3 series,82,239,22,24500,124999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gmc,sierra,81,292,18.2,65000,159000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,santa fe,81,267,20.1,24000,85000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,cla,80,252,24.8,60000,144750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,tahoe,78,295,21.8,39625,153750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,tesla,model 3,76,213,16.7,75500,140000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,honda,civic,73,269,16.4,12000,38000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,rx 350,71,260,22.5,46750,168750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lamborghini,urus,71,196,29.1,749000,1249743,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,captiva,69,237,21.8,29000,47674,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,range rover evoque,68,212,24.1,29000,99000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,explorer,67,257,22.5,19000,55000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,tiguan,67,205,24.4,26000,90900,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,defender,67,150,26.7,245000,404200,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,sentra,65,223,19.5,13500,21000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,silverado,65,217,23.8,54125,129000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,maxima,63,224,18.7,15349,34000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,outlander,63,220,26,44250,83999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,asx,63,191,19.6,27974,47624,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,es 350,62,215,20.4,17000,63500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,tesla,model y,62,211,17.2,97999,140000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,macan,62,181,24,93500,249000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,infiniti,qx80,61,219,25.5,57500,217425,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,f 150,61,207,20.5,49500,120000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,seltos,60,191,24,43500,60000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,patrol super safari,60,182,20,79000,159750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,patrol safari,60,172,17.4,47000,120000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,range rover velar,59,193,25,79974,166250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,t roc,59,132,44.5,49999,70625,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,lx 600,57,252,24,449750,565000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,tiida,57,179,17.4,8000,13575,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,sorento,56,216,23.4,25000,80824,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,edge,56,206,20.8,13000,42375,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,renault,duster,55,140,20.4,14000,40024,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,jimny,54,208,26,57850,74949,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,v class,54,140,35,111500,462000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,5,53,156,26,23500,38500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,montero sport,53,149,21.4,49000,80099,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,optima,52,205,17.9,14500,24000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,creta,52,166,21.3,38125,55450,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mazda,6,52,154,19.5,26075,57700,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,palisade,52,137,20.6,67193,111500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,gls,50,170,24.5,179000,489000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,touareg,50,152,22.7,18125,132151,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,dodge,challenger,49,170,22.4,33000,90000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,x7,49,152,31.2,184563,368500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jetour,dashing,48,123,18.8,62000,79994,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bentley,continental gt,48,116,24,134000,499000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,zs,46,193,21.6,32000,43000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mazda,cx 5,46,137,22.9,49625,71749,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bentley,bentayga,46,133,28,229000,599250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,tundra,46,129,22.9,47000,142000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,ls 430,45,180,21.2,10000,18500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,honda,cr v,45,172,17.5,23125,57999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,rogue,45,143,19.4,23875,45000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,raptor,45,122,21.1,97750,249250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,renault,koleos,45,119,15.8,37900,73770,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,is 350,45,116,13.4,32000,100000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,accent,44,179,18.7,14000,33000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mazda,3,44,165,20.7,22000,57000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,teramont,44,161,22.5,55000,124999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,x3,44,123,20.6,69546,224987,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,corvette,44,111,23.1,200875,309000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,corolla cross,43,173,23,62500,79000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,is 250,43,151,18.4,15000,29250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,armada,43,147,20.5,22749,95250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,swift,42,184,21.7,15750,39260,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,q5,42,173,21.6,24000,129999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,golf gti,42,148,24.1,22000,83999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,gt,42,101,18.9,35000,44999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,gle coupe,41,125,21.5,149750,362000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,impala,41,109,23.4,17000,26500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volvo,xc 60,41,100,25.5,61500,122799,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,a6,40,126,24.5,27750,97749,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,cerato,40,111,22.8,17125,36199,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,canter,39,148,40.7,64750,94000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,ls 460,39,142,17.4,16450,41250,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,camaro,38,167,22.4,28000,72000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,is 300,38,148,19.4,18000,75000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,gt,38,114,22.5,237500,481500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rox,01,38,106,36.5,184250,209000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rolls-royce,ghost,38,105,36.7,310000,1149000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,gs 350,37,143,15.4,28000,45000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,x4,37,109,22.1,97872,188250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,changan,x 5 plus,37,92,43.3,48750,55000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,veloster,36,135,21.5,14000,24500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,gx 460,36,109,19.6,69749,136000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,groove,36,96,25.2,28999,36224,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jac,js3,36,87,29.3,23000,27500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,k5,35,134,20.9,41000,68899,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,byd,leopard 5,35,109,31,155000,181500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,peugeot,3008,35,96,31.4,31000,58500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,defender 90,35,88,28.2,200950,289375,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,exeed,lx,35,61,23.5,39499,59999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,land cruiser pickup,34,384,26,122255,225000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,l200,34,198,28,35000,80225,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mini,countryman,34,116,25.9,33250,108349,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,rio,34,113,17.4,13500,23000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,pegas,33,105,17.9,23000,30974,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,infiniti,qx50,33,98,21.7,25375,70000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,carnival,32,139,22.4,27500,84999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,malibu,32,129,16.6,15000,23750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,rush,32,111,15.9,33000,46050,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,dodge,durango,32,101,26.7,28000,67500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,expedition,32,83,23.9,25500,133000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,q7,31,148,23.9,25000,81625,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,cls,31,121,19.6,37000,131000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,infiniti,q50,31,112,17.8,23375,64999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,q3,31,107,19,34000,118900,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,juke,31,88,17.5,14000,19625,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,geely,emgrand,31,82,21.5,27925,40074,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,genesis,g80,31,74,18.5,32000,102250,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,a3,30,125,20.4,29749,89962,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,picanto,30,98,21.7,15500,29000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lamborghini,huracan,30,83,35,719250,1038750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gac,gs3,30,73,34.6,28875,58925,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,golf r,29,104,24.2,32000,133500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,ecosport,29,83,15.9,12999,20000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,purosangue,29,80,30.5,1999999,2495000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,alfa romeo,stelvio,29,73,24.9,50000,129000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,lancer,28,131,16.5,9250,17000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,panamera,28,116,20.6,49000,258000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,bronco,28,103,24.5,135000,241221,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,q8,28,90,24.1,139000,209563,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,hs,28,88,20.7,38000,56999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,urban cruiser,28,77,20.8,63000,74000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,passat,28,77,18.6,13000,26000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,ranger,27,183,18,106503,190000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,lx 700h,27,141,26.5,588438,669000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mazda,cx 9,27,98,18.3,17250,60250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,718,27,95,30.8,169500,502000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jeep,cherokee,27,65,15.7,19000,49863,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,territory,26,101,32.5,64349,88000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gac,gs8,26,76,32,49974,88000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,2 series,26,73,17.4,68000,150749,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,staria,26,70,20.7,87500,125000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,honda,hr v,26,61,20.6,37499,64999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,azera,26,60,14.4,30999,110500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,maserati,ghibli,26,58,20.8,39000,99000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,x2,25,122,30,59999,159000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,rx 5,25,89,24.4,35000,52000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,a8,25,88,22.8,50500,204450,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,nx 350,25,87,24.5,163000,220000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rolls-royce,spectre,25,51,48,1425000,1772500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,coaster,24,124,20.4,132000,216000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,geely,coolray,24,90,26.8,46925,58000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jetour,x70 plus,24,77,22.4,55000,69000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,m4,24,65,24.2,199000,399990,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rolls-royce,phantom,24,64,31,999250,2530496,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,avalon,23,111,19,14625,31750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,a5,23,105,24.4,29124,120750,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volvo,xc 90,23,83,21.6,57500,159375,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,glc coupe,23,70,19,112000,250000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,magnite,23,51,27.2,41099,49000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,highlander,22,94,20,75500,178750,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,raize,22,94,26.9,41749,49125,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,x1,22,88,24.3,42500,144999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,grand vitara,22,68,20.5,16375,65850,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,navara,21,89,31,29625,69125,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,infiniti,qx60,21,83,23.5,27875,128918,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,honda,pilot,21,83,19.9,19625,45499,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jac,j7,21,82,21.9,25999,32000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,sl,21,78,23.4,115000,429188,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,rx 8,21,60,24.2,40374,59962,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,3,21,59,24,29000,36000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lamborghini,aventador,21,38,21,950000,2565000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,es 300,20,95,23.1,55750,100000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,glb,20,70,30.5,89250,147000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gmc,acadia,20,70,26.9,19000,41498,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,honda,city,20,69,16.3,17950,42149,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,cle,20,66,25.4,200000,304375,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,ml,20,66,19.4,24000,39000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,s3,20,65,26,39000,130500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,m5,20,60,23.5,202741,508750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,1 series,20,46,15.2,22750,84999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rox,adamas,20,40,17.9,240000,265000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,ciaz,19,94,27,25000,30999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,a4,19,91,26.7,23550,95000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,focus,19,84,18.7,9675,16250,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rolls-royce,wraith,19,61,35.3,389000,889500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,one,19,60,29.9,54599,62962,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,jetta,19,59,19,11125,21750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,z4,19,40,21.3,44750,170962,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,m2,19,32,28.5,137493,296250,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,urvan,18,99,19.9,36375,58875,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,gla,18,92,24.1,49800,139992,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,baleno,18,80,22,32475,38875,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,escape,18,71,17.7,10000,25538,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,byd,seal,18,68,19.4,56500,92500,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bentley,flying spur,18,67,21.5,89999,499000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,taycan,18,59,21.6,248000,349000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gmc,terrain,18,58,20.3,21625,64250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,sonet,18,55,23.3,43300,50999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,rs3,18,46,23.6,185000,249000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,mirage,18,44,19.2,9500,20699,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,h1,17,96,22.8,27999,42000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,eclipse cross,17,81,32.1,36000,68500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mazda,cx 3,17,73,21.6,35250,48000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,infiniti,qx70,17,66,20.4,25250,42975,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,dzire,17,58,29.5,20875,37500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,4runner,17,55,31.4,48500,101750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,geely,monjaro,17,44,23.3,71725,100500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,supra,17,40,30.5,165000,219000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,telluride,16,73,21.9,52625,78999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,hyundai,kona,16,69,22.2,30000,51324,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,ertiga,16,67,14.8,23000,42499,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,lx 470,16,58,17.1,22000,33000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,maserati,levante,16,57,24.7,78875,129750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,byd,leopard 8,16,57,28.2,214248,248250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,gl,16,55,28.5,28500,47993,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jaguar,f pace,16,53,21.7,48500,129000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,nx 300,16,52,21.5,57500,82000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,taurus,16,48,16,17625,78849,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,rx 450h,16,37,13.4,95000,149000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,portofino,16,31,30.5,497000,599500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,byd,song plus,15,79,28.4,95000,109500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,byd,qin plus,15,72,35.1,44500,57000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,cruze,15,63,23.5,8500,13000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,peugeot,2008,15,53,28.6,34500,49750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jac,js4,15,53,30.3,31924,36000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,discovery sport,15,52,23,30500,74950,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,alfa romeo,giulia,15,50,37,67750,138713,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,beetle,15,46,21.7,13500,37000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,6 series,15,43,21.7,24000,44000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,changan,cs 35 plus,15,38,20.3,38124,45000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,maserati,quattroporte,15,35,15.3,41500,119999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,eqe,15,34,25.6,150000,194925,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,488,15,32,19.8,617000,2049000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,everest,14,77,26.4,95250,133749,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,traverse,14,74,24.4,20249,64499,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,granvia,14,64,26,112500,219000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,fusion,14,62,22.6,10000,16375,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,innova,14,57,20.9,24750,50000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,baic,bj40,14,43,27,57000,97000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,rs q8,14,42,23.5,299000,461225,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mazda,cx 30,14,42,28.7,53999,70049,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,genesis,gv70,14,37,25.6,105000,153000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,fiat,500,14,37,24.4,29950,45000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jetour,x70,14,35,24.3,39875,56750,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,id 4,14,35,12.9,55000,69000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gac,emkoo,14,34,35.3,49999,64900,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gac,gs4,14,33,34.8,25000,39999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,sienna,13,76,24.5,16375,36875,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,versa,13,60,20.9,10000,17700,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,veloz,13,56,37.2,56000,65500,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,8 series,13,55,22.5,171999,258250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mg,7,13,49,26.1,72950,87000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,soul,13,48,20.6,13000,21500,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,haval,h6,13,44,21.8,44125,60250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,k3,13,44,31.4,21000,51875,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,frontlander,13,42,35.4,74875,83000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lincoln,navigator,13,39,28.1,69000,169000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jaguar,f type,13,35,18,73475,157450,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,avanza,13,33,16.5,16225,22125,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,equinox,13,33,23.2,18000,29400,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,trailblazer,13,29,22.5,24500,32000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,chr,12,55,22,48500,68950,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,296,12,52,25.8,999000,1306749,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,land rover,discovery,12,51,19.8,52000,95000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,sequoia,12,49,22.6,29000,163500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,tesla,model x,12,45,23.6,81500,195475,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gac,m8,12,44,24.7,109000,145750,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,micra,12,42,20.9,9623,14875,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volvo,s 90,12,39,31.5,47500,109950,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jaguar,xf,12,37,24,15500,30000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,eqs,12,36,33.7,216224,286725,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,cayman,12,33,22,112500,245000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jeep,grand cherokee l,12,31,24.5,96249,131749,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,aston martin,vantage,12,29,23.8,269000,480000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,370z,12,28,23.2,31175,81249,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,s8,12,25,21.8,51900,215000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,peugeot,partner,12,22,30.9,20500,33250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,honda,odyssey,11,65,22.9,22750,50000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jeep,compass,11,43,20.4,29000,43999,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,genesis,gv80,11,40,25,134750,244500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,previa,11,36,18.8,17000,33500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,sf 90 spider,11,33,48.4,1499000,1750000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,suburban,11,32,30.9,46000,149000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,infiniti,qx55,11,30,39.8,84999,123400,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,sf 90 stradale,11,29,17.2,1190000,1590000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,brabus,800 mercedes amg g 63,11,26,21.8,592500,1649500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,avatr,12,11,22,32.4,148250,180000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,rs7,11,21,37.6,135000,345000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,haval,h9,11,19,24.4,96999,109900,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,suzuki,fronx,10,48,24,49000,56375,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ford,figo,10,45,26.9,8125,13500,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,murano,10,42,30.4,7375,15250,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,trax,10,40,29.9,14500,22750,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,roma,10,40,30,678000,961500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,tesla,model s,10,37,19.4,83000,226250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,spark,10,37,21.7,8000,15750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jeep,gladiator,10,36,22.2,109000,147499,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,nissan,qashqai,10,33,25.4,8900,15500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volvo,xc 40,10,29,33.8,81999,114900,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,rs6,10,29,28,267493,382500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,f8,10,26,28.5,980000,1195000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,changan,cs 95,10,23,20.4,37450,52000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,renault,dokker,10,23,22.9,17250,26500,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,sprinter,10,21,46.5,275000,799000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,avatr,07,10,16,7,153500,187500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ashok leyland,falcon,10,13,,105500,198000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mitsubishi,xpander,9,66,22.7,36500,51999,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chrysler,300,9,63,21.4,17750,35000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,volkswagen,golf,9,45,22.2,17950,69224,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,prius,9,43,24.8,22000,33975,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chery,arrizo 5,9,40,41.4,31000,35000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,alfa romeo,giulietta,9,39,41.7,26450,39950,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,haval,jolion,9,37,20.8,37250,50297,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,e tron,9,35,19,165000,276803,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lamborghini,revuelto,9,35,35.4,1990495,2369375,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,gac,empow,9,33,34,49675,75725,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,exeed,rx,9,33,26.7,85999,106999,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lincoln,aviator,9,30,23.3,115875,179900,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,cadillac,ct5,9,29,30,73000,209000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,renault,megane,9,29,25.7,15375,70000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,porsche,boxster,9,28,23.7,78375,199250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,caprice,9,26,28.4,11500,34000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,mercedes-benz,vito,9,26,19.8,80000,211500,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,zeekr,9x,9,25,21.9,314999,409000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,polestar,2,9,25,16.5,69000,83499,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,86,9,24,16.8,25375,68416,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,tesla,cybertruck,9,22,23.9,334000,429765,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chery,tiggo 7,9,22,48.5,54499,64000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,changan,cs 55,9,17,24.5,55400,63000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,toyota,fork lift,9,16,,,,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,ferrari,812,8,46,20.1,1299250,1976000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,kia,cadenza,8,43,17.4,16625,30000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,tt,8,37,15.6,18900,55000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,tank,500,8,32,35.7,118650,155000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,nx 200,8,32,18.5,44750,56250,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lincoln,nautilus,8,31,24.7,58000,114375,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,rolls-royce,dawn,8,27,56.8,892250,1099000,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,ix,8,26,19.8,166750,263675,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,subaru,wrx,8,26,32.4,49500,92750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,lexus,rc,8,25,21.9,45000,68000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jaguar,e pace,8,22,18.8,44500,74750,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,skoda,kushaq,8,22,33.2,37250,47125,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chery,tiggo 8 pro max,8,22,43.3,64999,74999,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bentley,continental gtc,8,20,21,344990,1324000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,rs5,8,19,36.4,104000,274500,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,changan,cs 85,8,18,21.4,39996,48250,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,jaguar,xj,8,17,32.4,29000,40000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,bmw,m8,8,17,22.2,264999,319000,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,alfa romeo,tonale,8,15,56,84913,141224,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,audi,rs q3,8,15,31,160000,233000,high,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,chevrolet,blazer,7,38,25.7,49000,76999,low,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
+AE,AED,peugeot,208,7,36,26.4,14974,42924,medium,confirmed or likely sold (estimate),2026-11-30T15:31:42.174142+00:00
 # Source: GCC Car Deals best-selling used cars - https://gcccardeals.com/en-ae/insights/best-selling-cars - Please credit GCC Car Deals and link to the source page when you quote these figures.,,,,,,,,,,,
