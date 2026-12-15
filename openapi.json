@@ -54,14 +54,14 @@
         "listingFileCsvYearly": false,
         "prioritySupport": false,
         "monthlyPriceExVat": {
-          "SAR": 499,
-          "AED": 499,
-          "QAR": 499
+          "SAR": 399.2,
+          "AED": 399.2,
+          "QAR": 399.2
         },
         "annualPriceExVat": {
-          "SAR": 4990,
-          "AED": 4990,
-          "QAR": 4990
+          "SAR": 3992,
+          "AED": 3992,
+          "QAR": 3992
         },
         "annualMonthsFree": 2
       },
@@ -74,14 +74,14 @@
         "listingFileCsvYearly": false,
         "prioritySupport": false,
         "monthlyPriceExVat": {
-          "SAR": 1999,
-          "AED": 1999,
-          "QAR": 1999
+          "SAR": 1599.2,
+          "AED": 1599.2,
+          "QAR": 1599.2
         },
         "annualPriceExVat": {
-          "SAR": 19990,
-          "AED": 19990,
-          "QAR": 19990
+          "SAR": 15992,
+          "AED": 15992,
+          "QAR": 15992
         },
         "annualMonthsFree": 2
       },
@@ -94,14 +94,14 @@
         "listingFileCsvYearly": true,
         "prioritySupport": true,
         "monthlyPriceExVat": {
-          "SAR": 4999,
-          "AED": 4999,
-          "QAR": 4999
+          "SAR": 3999.2,
+          "AED": 3999.2,
+          "QAR": 3999.2
         },
         "annualPriceExVat": {
-          "SAR": 49990,
-          "AED": 49990,
-          "QAR": 49990
+          "SAR": 39992,
+          "AED": 39992,
+          "QAR": 39992
         },
         "annualMonthsFree": 2
       },
@@ -115,9 +115,9 @@
         "prioritySupport": false,
         "monthlyPriceExVat": null,
         "annualPriceExVat": {
-          "SAR": 19990,
-          "AED": 19990,
-          "QAR": 19990
+          "SAR": 15992,
+          "AED": 15992,
+          "QAR": 15992
         },
         "annualMonthsFree": null
       }

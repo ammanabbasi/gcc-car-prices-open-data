@@ -3,8 +3,8 @@
   "name": "gcc-car-prices-open-data",
   "title": "GCC Used-Car Price Index & Cross-Market Dataset (Qatar, UAE, Saudi Arabia)",
   "description": "Open automotive pricing and market velocity dataset published by GCC Car Deals covering Qatar (QAR), the United Arab Emirates (AED), and Saudi Arabia (SAR): monthly like-for-like Used-Car Price Index, USD-normalized cross-market model pricing, monthly market trends, per-market estimated sales velocity, and the B2B Data API OpenAPI 3.1.0 specification.",
-  "version": "2026-12-07",
-  "created": "2026-12-07T18:50:07.140Z",
+  "version": "2026-12-15",
+  "created": "2026-12-15T01:01:57.974Z",
   "homepage": "https://gcccardeals.com/en-qa/insights/price-index",
   "keywords": [
     "automotive",
@@ -337,8 +337,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 43250,
-      "hash": "sha256:1c9bcf2fcd8df86ced7b4821bae85dd800b97cffe9a8820f035b94f32171e7fd",
+      "bytes": 43019,
+      "hash": "sha256:805bb21a29c5c4d75aee7bfd35362fb343da04b84016369039891b304162a6e5",
       "homepage": "https://gcccardeals.com/en-qa/insights/best-selling-cars",
       "sources": [
         {
@@ -347,7 +347,7 @@
         }
       ],
       "profile": "tabular-data-resource",
-      "rows": 363,
+      "rows": 364,
       "dialect": {
         "delimiter": ",",
         "doubleQuote": true,
@@ -429,8 +429,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 48456,
-      "hash": "sha256:5ab6eb555f8c0f5977906412f53254c110c087ffea48950be48dba079cf88690",
+      "bytes": 48399,
+      "hash": "sha256:3c48293021ae0508eb764b77bbd9832c9195712adc4b797f5878b6ea706fbeb6",
       "homepage": "https://gcccardeals.com/en-ae/insights/best-selling-cars",
       "sources": [
         {
@@ -521,8 +521,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 22372,
-      "hash": "sha256:f093b17f67937ee34a44b197bce67276e0af5965937b96fe47a47f2c8613430d",
+      "bytes": 23277,
+      "hash": "sha256:465ce81bbcb9950d11139b026e3b5766c3dceacba955f9de787bbb094c091337",
       "homepage": "https://gcccardeals.com/en-sa/insights/best-selling-cars",
       "sources": [
         {
@@ -531,7 +531,7 @@
         }
       ],
       "profile": "tabular-data-resource",
-      "rows": 187,
+      "rows": 195,
       "dialect": {
         "delimiter": ",",
         "doubleQuote": true,
@@ -613,8 +613,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 49852,
-      "hash": "sha256:c7cfc84708e559b708110369c00f7649669ba10c6e460695d0aa1a12a7774445",
+      "bytes": 49870,
+      "hash": "sha256:8a15bb7a8b7af3cf87a3c958de7c77ca4e91e20154c44a3cdcbe46c4be33a2a8",
       "homepage": "https://gcccardeals.com/openapi.json",
       "sources": [
         {
