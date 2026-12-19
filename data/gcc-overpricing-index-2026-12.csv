@@ -1,0 +1,15 @@
+Market,Currency,City,Active Listings,Overpriced >=10% (%),Overpriced >=15% (%),Fair Band +-10% (%),Underpriced >=10% (%),Market Cross-Site Spread (%),Market Cross-Site Gap (Local),Snapshot Date
+AE,AED,dubai,29458,29.8,22.9,,22,15.9,13500,2026-12-19
+AE,AED,sharjah,6791,24.3,17.9,,30.3,15.9,13500,2026-12-19
+AE,AED,abu-dhabi,3553,28.5,21.5,,26.8,15.9,13500,2026-12-19
+AE,AED,ajman,2083,18.8,14.1,,38.7,15.9,13500,2026-12-19
+AE,AED,al-ain,629,23.5,17,,33.4,15.9,13500,2026-12-19
+SA,SAR,riyadh,22275,25.4,18,,23.8,10,8000,2026-12-19
+SA,SAR,jeddah,6963,27.5,20.6,,20.3,10,8000,2026-12-19
+SA,SAR,dammam,2108,29.9,22.3,,21.4,10,8000,2026-12-19
+SA,SAR,makkah,1269,26.6,18.8,,25.6,10,8000,2026-12-19
+SA,SAR,madinah,907,28.6,20.8,,25,10,8000,2026-12-19
+SA,SAR,buraidah,884,19,13.2,,28.8,10,8000,2026-12-19
+QA,QAR,doha,7869,25.2,18.9,,22.2,11.6,9100,2026-12-19
+QA,QAR,al-wakrah,344,25.9,20.1,,26.7,11.6,9100,2026-12-19
+# Source: GCC Car Deals 2026 Fair-Price & Overpricing Index (2026-12-19) — CC BY 4.0 — https://gcccardeals.com/en-ae/insights/overpricing-index,,,,,,,,,,

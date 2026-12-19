@@ -1,0 +1,771 @@
+{
+  "observedAt": "2026-12-19T11:27:43.536Z",
+  "baseYear": 2025,
+  "compareYear": 2022,
+  "minListingsPerYear": 10,
+  "totalListingsCompared": 5755,
+  "top10": [
+    {
+      "make": "toyota",
+      "model": "land cruiser",
+      "segment": "full_size_suv",
+      "genChange": false,
+      "gccAvgDropPct": 21.5,
+      "totalSample2025And2022": 1416,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 181,
+            "med": 276000,
+            "p25": 258000,
+            "p75": 292000,
+            "medKm": 30500
+          },
+          "y2022": {
+            "n": 38,
+            "med": 213500,
+            "p25": 190000,
+            "p75": 245000,
+            "medKm": 114000
+          },
+          "drop25To22Pct": 22.6,
+          "drop26To23Pct": 21.5
+        },
+        "ae": {
+          "y2025": {
+            "n": 381,
+            "med": 289999,
+            "p25": 249000,
+            "p75": 320000,
+            "medKm": 29446
+          },
+          "y2022": {
+            "n": 208,
+            "med": 217000,
+            "p25": 195000,
+            "p75": 235000,
+            "medKm": 38000
+          },
+          "drop25To22Pct": 25.2,
+          "drop26To23Pct": 25.6
+        },
+        "qa": {
+          "y2025": {
+            "n": 352,
+            "med": 239000,
+            "p25": 209000,
+            "p75": 310000,
+            "medKm": 32000
+          },
+          "y2022": {
+            "n": 256,
+            "med": 199000,
+            "p25": 179000,
+            "p75": 225000,
+            "medKm": 124500
+          },
+          "drop25To22Pct": 16.7,
+          "drop26To23Pct": 0.7
+        }
+      }
+    },
+    {
+      "make": "toyota",
+      "model": "fortuner",
+      "segment": "mid_suv",
+      "genChange": false,
+      "gccAvgDropPct": 22.4,
+      "totalSample2025And2022": 334,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 104,
+            "med": 117000,
+            "p25": 110000,
+            "p75": 157000,
+            "medKm": 23540
+          },
+          "y2022": {
+            "n": 49,
+            "med": 97000,
+            "p25": 90000,
+            "p75": 103000,
+            "medKm": 140000
+          },
+          "drop25To22Pct": 17.1,
+          "drop26To23Pct": 25.9
+        },
+        "ae": {
+          "y2025": {
+            "n": 86,
+            "med": 120000,
+            "p25": 110000,
+            "p75": 125000,
+            "medKm": 32703
+          },
+          "y2022": {
+            "n": 58,
+            "med": 89750,
+            "p25": 85000,
+            "p75": 96875,
+            "medKm": 67303
+          },
+          "drop25To22Pct": 25.2,
+          "drop26To23Pct": 26
+        },
+        "qa": {
+          "y2025": {
+            "n": 25,
+            "med": 120000,
+            "p25": 115000,
+            "p75": 143000,
+            "medKm": 18500
+          },
+          "y2022": {
+            "n": 12,
+            "med": 90000,
+            "p25": 81250,
+            "p75": 97625,
+            "medKm": 131000
+          },
+          "drop25To22Pct": 25,
+          "drop26To23Pct": null
+        }
+      }
+    },
+    {
+      "make": "hyundai",
+      "model": "tucson",
+      "segment": "compact_suv",
+      "genChange": false,
+      "gccAvgDropPct": 22.7,
+      "totalSample2025And2022": 413,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 216,
+            "med": 93000,
+            "p25": 91425,
+            "p75": 96485,
+            "medKm": 26000
+          },
+          "y2022": {
+            "n": 48,
+            "med": 68450,
+            "p25": 65000,
+            "p75": 70500,
+            "medKm": 123000
+          },
+          "drop25To22Pct": 26.4,
+          "drop26To23Pct": 24.4
+        },
+        "ae": {
+          "y2025": {
+            "n": 57,
+            "med": 75999,
+            "p25": 72999,
+            "p75": 88500,
+            "medKm": 40304
+          },
+          "y2022": {
+            "n": 64,
+            "med": 61950,
+            "p25": 53000,
+            "p75": 78500,
+            "medKm": 55000
+          },
+          "drop25To22Pct": 18.5,
+          "drop26To23Pct": null
+        },
+        "qa": {
+          "y2025": {
+            "n": 16,
+            "med": 89950,
+            "p25": 89900,
+            "p75": 111250,
+            "medKm": 26000
+          },
+          "y2022": {
+            "n": 12,
+            "med": 69000,
+            "p25": 64500,
+            "p75": 71000,
+            "medKm": 74600
+          },
+          "drop25To22Pct": 23.3,
+          "drop26To23Pct": null
+        }
+      }
+    },
+    {
+      "make": "lexus",
+      "model": "lx 600",
+      "segment": "luxury_suv",
+      "genChange": false,
+      "gccAvgDropPct": 23.1,
+      "totalSample2025And2022": 261,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 88,
+            "med": 520000,
+            "p25": 482250,
+            "p75": 558000,
+            "medKm": 16000
+          },
+          "y2022": {
+            "n": 11,
+            "med": 385000,
+            "p25": 362500,
+            "p75": 390000,
+            "medKm": 126000
+          },
+          "drop25To22Pct": 26,
+          "drop26To23Pct": 29.1
+        },
+        "ae": {
+          "y2025": {
+            "n": 31,
+            "med": 498000,
+            "p25": 482000,
+            "p75": 516000,
+            "medKm": 25000
+          },
+          "y2022": {
+            "n": 15,
+            "med": 370000,
+            "p25": 347500,
+            "p75": 383500,
+            "medKm": 77000
+          },
+          "drop25To22Pct": 25.7,
+          "drop26To23Pct": 22.9
+        },
+        "qa": {
+          "y2025": {
+            "n": 65,
+            "med": 458000,
+            "p25": 440000,
+            "p75": 480000,
+            "medKm": 30000
+          },
+          "y2022": {
+            "n": 51,
+            "med": 377000,
+            "p25": 349000,
+            "p75": 409500,
+            "medKm": 69000
+          },
+          "drop25To22Pct": 17.7,
+          "drop26To23Pct": 24.5
+        }
+      }
+    },
+    {
+      "make": "toyota",
+      "model": "corolla",
+      "segment": "compact_sedan",
+      "genChange": false,
+      "gccAvgDropPct": 28.7,
+      "totalSample2025And2022": 356,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 115,
+            "med": 71000,
+            "p25": 63000,
+            "p75": 77000,
+            "medKm": 47000
+          },
+          "y2022": {
+            "n": 141,
+            "med": 50000,
+            "p25": 44000,
+            "p75": 56000,
+            "medKm": 119000
+          },
+          "drop25To22Pct": 29.6,
+          "drop26To23Pct": 40.1
+        },
+        "ae": {
+          "y2025": {
+            "n": 25,
+            "med": 63000,
+            "p25": 58720,
+            "p75": 68900,
+            "medKm": 1700
+          },
+          "y2022": {
+            "n": 39,
+            "med": 45500,
+            "p25": 40000,
+            "p75": 49450,
+            "medKm": 74000
+          },
+          "drop25To22Pct": 27.8,
+          "drop26To23Pct": 22.1
+        },
+        "qa": {
+          "y2025": {
+            "n": 22,
+            "med": 63000,
+            "p25": 59925,
+            "p75": 70000,
+            "medKm": 21000
+          },
+          "y2022": {
+            "n": 14,
+            "med": 45000,
+            "p25": 39125,
+            "p75": 47750,
+            "medKm": 143766
+          },
+          "drop25To22Pct": 28.6,
+          "drop26To23Pct": 37.3
+        }
+      }
+    },
+    {
+      "make": "gmc",
+      "model": "sierra",
+      "segment": "pickup",
+      "genChange": false,
+      "gccAvgDropPct": 29.1,
+      "totalSample2025And2022": 168,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 23,
+            "med": 198000,
+            "p25": 184000,
+            "p75": 242500,
+            "medKm": 15000
+          },
+          "y2022": {
+            "n": 21,
+            "med": 144000,
+            "p25": 136000,
+            "p75": 148000,
+            "medKm": 112000
+          },
+          "drop25To22Pct": 27.3,
+          "drop26To23Pct": 21.7
+        },
+        "ae": {
+          "y2025": {
+            "n": 22,
+            "med": 172000,
+            "p25": 159075,
+            "p75": 185750,
+            "medKm": 30000
+          },
+          "y2022": {
+            "n": 49,
+            "med": 130000,
+            "p25": 119000,
+            "p75": 149000,
+            "medKm": 77000
+          },
+          "drop25To22Pct": 24.4,
+          "drop26To23Pct": 12.1
+        },
+        "qa": {
+          "y2025": {
+            "n": 19,
+            "med": 210000,
+            "p25": 179500,
+            "p75": 224000,
+            "medKm": 34000
+          },
+          "y2022": {
+            "n": 34,
+            "med": 135000,
+            "p25": 109250,
+            "p75": 149000,
+            "medKm": 83500
+          },
+          "drop25To22Pct": 35.7,
+          "drop26To23Pct": 27.4
+        }
+      }
+    },
+    {
+      "make": "toyota",
+      "model": "prado",
+      "segment": "mid_suv",
+      "genChange": true,
+      "genNoteEn": "Includes the 2024-2025 J250 redesign vs 2022 J150",
+      "genNoteAr": "يشمل الجيل الجديد J250 (2024-2025) مقارنة بجيل J150 لعام 2022",
+      "gccAvgDropPct": 29.3,
+      "totalSample2025And2022": 464,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 21,
+            "med": 205000,
+            "p25": 180000,
+            "p75": 210000,
+            "medKm": 50000
+          },
+          "y2022": {
+            "n": 35,
+            "med": 145000,
+            "p25": 134000,
+            "p75": 155000,
+            "medKm": 99000
+          },
+          "drop25To22Pct": 29.3,
+          "drop26To23Pct": 27.3
+        },
+        "ae": {
+          "y2025": {
+            "n": 250,
+            "med": 210000,
+            "p25": 188000,
+            "p75": 228999,
+            "medKm": 19038
+          },
+          "y2022": {
+            "n": 111,
+            "med": 135000,
+            "p25": 129000,
+            "p75": 141500,
+            "medKm": 41291
+          },
+          "drop25To22Pct": 35.7,
+          "drop26To23Pct": 37.8
+        },
+        "qa": {
+          "y2025": {
+            "n": 20,
+            "med": 167500,
+            "p25": 155000,
+            "p75": 192250,
+            "medKm": 23950
+          },
+          "y2022": {
+            "n": 27,
+            "med": 129000,
+            "p25": 115000,
+            "p75": 135500,
+            "medKm": 86000
+          },
+          "drop25To22Pct": 23,
+          "drop26To23Pct": 23
+        }
+      }
+    },
+    {
+      "make": "toyota",
+      "model": "hilux",
+      "segment": "pickup",
+      "genChange": false,
+      "gccAvgDropPct": 33.2,
+      "totalSample2025And2022": 687,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 128,
+            "med": 120000,
+            "p25": 96375,
+            "p75": 138625,
+            "medKm": 38000
+          },
+          "y2022": {
+            "n": 43,
+            "med": 82000,
+            "p25": 70000,
+            "p75": 95750,
+            "medKm": 187000
+          },
+          "drop25To22Pct": 31.7,
+          "drop26To23Pct": 17.5
+        },
+        "ae": {
+          "y2025": {
+            "n": 290,
+            "med": 115000,
+            "p25": 105000,
+            "p75": 148750,
+            "medKm": 42272
+          },
+          "y2022": {
+            "n": 45,
+            "med": 81000,
+            "p25": 72000,
+            "p75": 92500,
+            "medKm": 85059
+          },
+          "drop25To22Pct": 29.6,
+          "drop26To23Pct": 36.6
+        },
+        "qa": {
+          "y2025": {
+            "n": 90,
+            "med": 123000,
+            "p25": 102250,
+            "p75": 149100,
+            "medKm": 21000
+          },
+          "y2022": {
+            "n": 91,
+            "med": 76000,
+            "p25": 72500,
+            "p75": 85000,
+            "medKm": 86000
+          },
+          "drop25To22Pct": 38.2,
+          "drop26To23Pct": 36.3
+        }
+      }
+    },
+    {
+      "make": "toyota",
+      "model": "camry",
+      "segment": "mid_sedan",
+      "genChange": true,
+      "genNoteEn": "Includes the 2025 XV80 redesign vs 2022 XV70; Qatar 2022 sample has high fleet mileage (283k km median)",
+      "genNoteAr": "يشمل الجيل الجديد XV80 لعام 2025 مقارنة بـ XV70 لعام 2022؛ وعينة قطر 2022 ذات ممشى مرتفع (وسيط 283 ألف كم)",
+      "gccAvgDropPct": 37.5,
+      "totalSample2025And2022": 536,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 302,
+            "med": 107731,
+            "p25": 95000,
+            "p75": 116000,
+            "medKm": 53000
+          },
+          "y2022": {
+            "n": 101,
+            "med": 80000,
+            "p25": 72000,
+            "p75": 87000,
+            "medKm": 134000
+          },
+          "drop25To22Pct": 25.7,
+          "drop26To23Pct": 29.3
+        },
+        "ae": {
+          "y2025": {
+            "n": 63,
+            "med": 109999,
+            "p25": 103000,
+            "p75": 115000,
+            "medKm": 35136
+          },
+          "y2022": {
+            "n": 20,
+            "med": 75000,
+            "p25": 57925,
+            "p75": 79999,
+            "medKm": 105459
+          },
+          "drop25To22Pct": 31.8,
+          "drop26To23Pct": 34.9
+        },
+        "qa": {
+          "y2025": {
+            "n": 19,
+            "med": 100000,
+            "p25": 95000,
+            "p75": 108500,
+            "medKm": 31000
+          },
+          "y2022": {
+            "n": 31,
+            "med": 45000,
+            "p25": 40000,
+            "p75": 68500,
+            "medKm": 283000
+          },
+          "drop25To22Pct": 55,
+          "drop26To23Pct": null
+        }
+      }
+    },
+    {
+      "make": "nissan",
+      "model": "patrol",
+      "segment": "full_size_suv",
+      "genChange": true,
+      "genNoteEn": "Includes the all-new 2025 Y63 Patrol vs 2022 Y62 generation",
+      "genNoteAr": "يشمل الجيل الجديد كلياً Y63 لعام 2025 مقارنة بجيل Y62 لعام 2022",
+      "gccAvgDropPct": 46.6,
+      "totalSample2025And2022": 460,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 46,
+            "med": 290000,
+            "p25": 269100,
+            "p75": 310000,
+            "medKm": 38000
+          },
+          "y2022": {
+            "n": 35,
+            "med": 183000,
+            "p25": 137500,
+            "p75": 197500,
+            "medKm": 121000
+          },
+          "drop25To22Pct": 36.9,
+          "drop26To23Pct": 48.4
+        },
+        "ae": {
+          "y2025": {
+            "n": 99,
+            "med": 299750,
+            "p25": 277250,
+            "p75": 321000,
+            "medKm": 43240
+          },
+          "y2022": {
+            "n": 129,
+            "med": 168000,
+            "p25": 147500,
+            "p75": 180000,
+            "medKm": 87000
+          },
+          "drop25To22Pct": 44,
+          "drop26To23Pct": 49.1
+        },
+        "qa": {
+          "y2025": {
+            "n": 128,
+            "med": 309000,
+            "p25": 259000,
+            "p75": 369000,
+            "medKm": 17000
+          },
+          "y2022": {
+            "n": 23,
+            "med": 127000,
+            "p25": 126000,
+            "p75": 132500,
+            "medKm": 78121
+          },
+          "drop25To22Pct": 58.9,
+          "drop26To23Pct": 30.4
+        }
+      }
+    }
+  ],
+  "budgetSedanSpotlight": [
+    {
+      "make": "hyundai",
+      "model": "accent",
+      "segment": "budget_sedan",
+      "genChange": true,
+      "genNoteEn": "Includes the 2024-2025 BN7 redesign vs 2022 HC generation (Qatar omitted: <10 listings in 2025)",
+      "genNoteAr": "يشمل الجيل الجديد BN7 (2024-2025) مقارنة بجيل 2022 (استُبعدت قطر لقلة العينة <10 إعلانات في 2025)",
+      "gccAvgDropPct": 34.8,
+      "totalSample2025And2022": 383,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 261,
+            "med": 52800,
+            "p25": 47700,
+            "p75": 61400,
+            "medKm": 79000
+          },
+          "y2022": {
+            "n": 88,
+            "med": 35750,
+            "p25": 32000,
+            "p75": 38625,
+            "medKm": 158000
+          },
+          "drop25To22Pct": 32.3,
+          "drop26To23Pct": 41.2
+        },
+        "ae": {
+          "y2025": {
+            "n": 19,
+            "med": 47900,
+            "p25": 43399,
+            "p75": 49000,
+            "medKm": 61477
+          },
+          "y2022": {
+            "n": 15,
+            "med": 29999,
+            "p25": 29250,
+            "p75": 35500,
+            "medKm": 81000
+          },
+          "drop25To22Pct": 37.4,
+          "drop26To23Pct": null
+        },
+        "qa": {
+          "y2025": null,
+          "y2022": null,
+          "drop25To22Pct": null,
+          "drop26To23Pct": null
+        }
+      }
+    },
+    {
+      "make": "nissan",
+      "model": "sunny",
+      "segment": "budget_sedan",
+      "genChange": false,
+      "genNoteEn": "Qatar omitted from 3-year delta: <10 priced 2025 listings",
+      "genNoteAr": "استُبعدت قطر من فارق 3 سنوات لوجود أقل من 10 إعلانات مسعّرة لموديل 2025",
+      "gccAvgDropPct": 34.8,
+      "totalSample2025And2022": 277,
+      "markets": {
+        "sa": {
+          "y2025": {
+            "n": 27,
+            "med": 47500,
+            "p25": 44500,
+            "p75": 49100,
+            "medKm": 32600
+          },
+          "y2022": {
+            "n": 136,
+            "med": 28250,
+            "p25": 26875,
+            "p75": 32000,
+            "medKm": 150000
+          },
+          "drop25To22Pct": 40.5,
+          "drop26To23Pct": 30.6
+        },
+        "ae": {
+          "y2025": {
+            "n": 18,
+            "med": 36650,
+            "p25": 33999,
+            "p75": 38499,
+            "medKm": 21527
+          },
+          "y2022": {
+            "n": 67,
+            "med": 26000,
+            "p25": 22500,
+            "p75": 31000,
+            "medKm": 78000
+          },
+          "drop25To22Pct": 29.1,
+          "drop26To23Pct": null
+        },
+        "qa": {
+          "y2025": null,
+          "y2022": {
+            "n": 29,
+            "med": 25500,
+            "p25": 22000,
+            "p75": 26000,
+            "medKm": 142000
+          },
+          "drop25To22Pct": null,
+          "drop26To23Pct": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "observedAt": "2026-12-19T11:27:43.536Z",
+  "yearRange": "2015-2024",
+  "spreadYearRange": "2018-2024",
+  "minCohortListings": 5,
+  "minCohortSources": 2,
+  "totals": {
+    "listings": 97621,
+    "cohorts": 4903,
+    "marketplacesTracked": 21,
+    "publishedMarketplaces": 17,
+    "overpriced10Pct": 26.9,
+    "overpriced15Pct": 19.9,
+    "underpriced10Pct": 23.9,
+    "fairBandPct": 49.2,
+    "crossSiteCohorts": 2200,
+    "crossSiteListings": 60681
+  },
+  "markets": {
+    "ae": {
+      "currency": "AED",
+      "fxUsd": 3.6725,
+      "summary": {
+        "total_listings": 42953,
+        "cohorts": 2546,
+        "sources": 7,
+        "overpriced_10_pct": 28.1,
+        "overpriced_15_pct": 21.4,
+        "underpriced_10_pct": 24.8,
+        "fair_band_pct": 47.1,
+        "median_abs_dev_pct": 10.9,
+        "p75_diff_pct": 12.2,
+        "p25_diff_pct": -9.9
+      },
+      "spread": {
+        "cross_site_cohorts": 1241,
+        "cross_site_listings": 26486,
+        "median_site_spread_pct": 15.9,
+        "p75_site_spread_pct": 29.8,
+        "median_site_gap_local": 13500
+      },
+      "cities": [
+        {
+          "city_slug": "dubai",
+          "listings": 29458,
+          "overpriced_10_pct": 29.8,
+          "overpriced_15_pct": 22.9,
+          "underpriced_10_pct": 22,
+          "median_diff_pct": 0
+        },
+        {
+          "city_slug": "sharjah",
+          "listings": 6791,
+          "overpriced_10_pct": 24.3,
+          "overpriced_15_pct": 17.9,
+          "underpriced_10_pct": 30.3,
+          "median_diff_pct": -0.8
+        },
+        {
+          "city_slug": "abu-dhabi",
+          "listings": 3553,
+          "overpriced_10_pct": 28.5,
+          "overpriced_15_pct": 21.5,
+          "underpriced_10_pct": 26.8,
+          "median_diff_pct": 0
+        },
+        {
+          "city_slug": "ajman",
+          "listings": 2083,
+          "overpriced_10_pct": 18.8,
+          "overpriced_15_pct": 14.1,
+          "underpriced_10_pct": 38.7,
+          "median_diff_pct": -4.3
+        },
+        {
+          "city_slug": "al-ain",
+          "listings": 629,
+          "overpriced_10_pct": 23.5,
+          "overpriced_15_pct": 17,
+          "underpriced_10_pct": 33.4,
+          "median_diff_pct": -2.9
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "dubizzle",
+          "source_name": "Dubizzle",
+          "listings": 13791,
+          "cohorts": 2408,
+          "overpriced_10_pct": 22.8,
+          "underpriced_10_pct": 28.3,
+          "median_vs_market_pct": -0.9
+        },
+        {
+          "source_key": "dubicars",
+          "source_name": "DubiCars",
+          "listings": 10107,
+          "cohorts": 2148,
+          "overpriced_10_pct": 27.2,
+          "underpriced_10_pct": 19.9,
+          "median_vs_market_pct": 0
+        },
+        {
+          "source_key": "autotraders",
+          "source_name": "Auto Trader UAE",
+          "listings": 8437,
+          "cohorts": 1945,
+          "overpriced_10_pct": 32.9,
+          "underpriced_10_pct": 26.8,
+          "median_vs_market_pct": 0
+        },
+        {
+          "source_key": "oneclickdrive",
+          "source_name": "OneClickDrive",
+          "listings": 6702,
+          "cohorts": 1892,
+          "overpriced_10_pct": 41.6,
+          "underpriced_10_pct": 14.2,
+          "median_vs_market_pct": 5.5
+        },
+        {
+          "source_key": "opensooq",
+          "source_name": "OpenSooq",
+          "listings": 3388,
+          "cohorts": 1360,
+          "overpriced_10_pct": 16.5,
+          "underpriced_10_pct": 40.4,
+          "median_vs_market_pct": -5.6
+        },
+        {
+          "source_key": "kavak",
+          "source_name": "Kavak",
+          "listings": 526,
+          "cohorts": 361,
+          "overpriced_10_pct": 10.8,
+          "underpriced_10_pct": 30.2,
+          "median_vs_market_pct": -3.2
+        }
+      ],
+      "models": [
+        {
+          "make": "nissan",
+          "model": "patrol",
+          "listings": 1344,
+          "overpriced_10_pct": 28.1,
+          "underpriced_10_pct": 26.7,
+          "median_price_local": 125000
+        },
+        {
+          "make": "toyota",
+          "model": "land cruiser",
+          "listings": 1025,
+          "overpriced_10_pct": 22.3,
+          "underpriced_10_pct": 20.2,
+          "median_price_local": 187000
+        },
+        {
+          "make": "mercedes-benz",
+          "model": "s class",
+          "listings": 849,
+          "overpriced_10_pct": 35.1,
+          "underpriced_10_pct": 35.6,
+          "median_price_local": 159000
+        },
+        {
+          "make": "jeep",
+          "model": "wrangler",
+          "listings": 794,
+          "overpriced_10_pct": 28.8,
+          "underpriced_10_pct": 25.6,
+          "median_price_local": 89000
+        },
+        {
+          "make": "mercedes-benz",
+          "model": "c class",
+          "listings": 794,
+          "overpriced_10_pct": 38.3,
+          "underpriced_10_pct": 30.4,
+          "median_price_local": 77000
+        },
+        {
+          "make": "land rover",
+          "model": "range rover",
+          "listings": 711,
+          "overpriced_10_pct": 34.9,
+          "underpriced_10_pct": 30.2,
+          "median_price_local": 172000
+        },
+        {
+          "make": "land rover",
+          "model": "range rover sport",
+          "listings": 705,
+          "overpriced_10_pct": 31.5,
+          "underpriced_10_pct": 30.2,
+          "median_price_local": 112780
+        },
+        {
+          "make": "mercedes-benz",
+          "model": "g class",
+          "listings": 699,
+          "overpriced_10_pct": 29.2,
+          "underpriced_10_pct": 18,
+          "median_price_local": 515000
+        },
+        {
+          "make": "ford",
+          "model": "mustang",
+          "listings": 697,
+          "overpriced_10_pct": 40.6,
+          "underpriced_10_pct": 29.3,
+          "median_price_local": 72000
+        },
+        {
+          "make": "mercedes-benz",
+          "model": "e class",
+          "listings": 648,
+          "overpriced_10_pct": 34.3,
+          "underpriced_10_pct": 32.1,
+          "median_price_local": 99000
+        },
+        {
+          "make": "toyota",
+          "model": "prado",
+          "listings": 636,
+          "overpriced_10_pct": 13.8,
+          "underpriced_10_pct": 12.3,
+          "median_price_local": 125000
+        },
+        {
+          "make": "dodge",
+          "model": "charger",
+          "listings": 620,
+          "overpriced_10_pct": 37.1,
+          "underpriced_10_pct": 29.2,
+          "median_price_local": 62000
+        }
+      ]
+    },
+    "sa": {
+      "currency": "SAR",
+      "fxUsd": 3.75,
+      "summary": {
+        "total_listings": 39516,
+        "cohorts": 1327,
+        "sources": 6,
+        "overpriced_10_pct": 26.4,
+        "overpriced_15_pct": 19,
+        "underpriced_10_pct": 23.5,
+        "fair_band_pct": 50.2,
+        "median_abs_dev_pct": 9.9,
+        "p75_diff_pct": 10.7,
+        "p25_diff_pct": -9.1
+      },
+      "spread": {
+        "cross_site_cohorts": 626,
+        "cross_site_listings": 26782,
+        "median_site_spread_pct": 10,
+        "p75_site_spread_pct": 19.3,
+        "median_site_gap_local": 8000
+      },
+      "cities": [
+        {
+          "city_slug": "riyadh",
+          "listings": 22275,
+          "overpriced_10_pct": 25.4,
+          "overpriced_15_pct": 18,
+          "underpriced_10_pct": 23.8,
+          "median_diff_pct": 0
+        },
+        {
+          "city_slug": "jeddah",
+          "listings": 6963,
+          "overpriced_10_pct": 27.5,
+          "overpriced_15_pct": 20.6,
+          "underpriced_10_pct": 20.3,
+          "median_diff_pct": 0
+        },
+        {
+          "city_slug": "dammam",
+          "listings": 2108,
+          "overpriced_10_pct": 29.9,
+          "overpriced_15_pct": 22.3,
+          "underpriced_10_pct": 21.4,
+          "median_diff_pct": 0.1
+        },
+        {
+          "city_slug": "makkah",
+          "listings": 1269,
+          "overpriced_10_pct": 26.6,
+          "overpriced_15_pct": 18.8,
+          "underpriced_10_pct": 25.6,
+          "median_diff_pct": 0
+        },
+        {
+          "city_slug": "madinah",
+          "listings": 907,
+          "overpriced_10_pct": 28.6,
+          "overpriced_15_pct": 20.8,
+          "underpriced_10_pct": 25,
+          "median_diff_pct": 0
+        },
+        {
+          "city_slug": "buraidah",
+          "listings": 884,
+          "overpriced_10_pct": 19,
+          "overpriced_15_pct": 13.2,
+          "underpriced_10_pct": 28.8,
+          "median_diff_pct": -3
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "haraj",
+          "source_name": "Haraj",
+          "listings": 29480,
+          "cohorts": 1315,
+          "overpriced_10_pct": 25.4,
+          "underpriced_10_pct": 24.8,
+          "median_vs_market_pct": 0
+        },
+        {
+          "source_key": "dubizzlesa",
+          "source_name": "Dubizzle Saudi",
+          "listings": 6775,
+          "cohorts": 1181,
+          "overpriced_10_pct": 31.4,
+          "underpriced_10_pct": 19.3,
+          "median_vs_market_pct": 1.4
+        },
+        {
+          "source_key": "syarah",
+          "source_name": "Syarah",
+          "listings": 2410,
+          "cohorts": 542,
+          "overpriced_10_pct": 26.3,
+          "underpriced_10_pct": 14.7,
+          "median_vs_market_pct": 1.3
+        },
+        {
+          "source_key": "opensooq",
+          "source_name": "OpenSooq",
+          "listings": 682,
+          "cohorts": 436,
+          "overpriced_10_pct": 20.8,
+          "underpriced_10_pct": 32.8,
+          "median_vs_market_pct": -2
+        },
+        {
+          "source_key": "hatla2ee",
+          "source_name": "Hatla2ee",
+          "listings": 168,
+          "cohorts": 130,
+          "overpriced_10_pct": 24.4,
+          "underpriced_10_pct": 35.1,
+          "median_vs_market_pct": -2.8
+        }
+      ],
+      "models": [
+        {
+          "make": "hyundai",
+          "model": "elantra",
+          "listings": 1363,
+          "overpriced_10_pct": 27.7,
+          "underpriced_10_pct": 29.4,
+          "median_price_local": 43800
+        },
+        {
+          "make": "hyundai",
+          "model": "accent",
+          "listings": 1314,
+          "overpriced_10_pct": 28.1,
+          "underpriced_10_pct": 27.1,
+          "median_price_local": 27000
+        },
+        {
+          "make": "mercedes-benz",
+          "model": "e class",
+          "listings": 1146,
+          "overpriced_10_pct": 28.9,
+          "underpriced_10_pct": 18.8,
+          "median_price_local": 160389
+        },
+        {
+          "make": "toyota",
+          "model": "yaris",
+          "listings": 1064,
+          "overpriced_10_pct": 26.6,
+          "underpriced_10_pct": 23.3,
+          "median_price_local": 37000
+        },
+        {
+          "make": "nissan",
+          "model": "sunny",
+          "listings": 919,
+          "overpriced_10_pct": 32.2,
+          "underpriced_10_pct": 25.1,
+          "median_price_local": 33500
+        },
+        {
+          "make": "toyota",
+          "model": "camry",
+          "listings": 900,
+          "overpriced_10_pct": 28.3,
+          "underpriced_10_pct": 27.2,
+          "median_price_local": 75000
+        },
+        {
+          "make": "toyota",
+          "model": "corolla",
+          "listings": 899,
+          "overpriced_10_pct": 29.9,
+          "underpriced_10_pct": 26.3,
+          "median_price_local": 45000
+        },
+        {
+          "make": "mercedes-benz",
+          "model": "s class",
+          "listings": 772,
+          "overpriced_10_pct": 33.7,
+          "underpriced_10_pct": 27.7,
+          "median_price_local": 268522
+        },
+        {
+          "make": "genesis",
+          "model": "g80",
+          "listings": 742,
+          "overpriced_10_pct": 25.1,
+          "underpriced_10_pct": 24.7,
+          "median_price_local": 123000
+        },
+        {
+          "make": "hyundai",
+          "model": "sonata",
+          "listings": 738,
+          "overpriced_10_pct": 28.9,
+          "underpriced_10_pct": 30.9,
+          "median_price_local": 45000
+        },
+        {
+          "make": "toyota",
+          "model": "land cruiser",
+          "listings": 700,
+          "overpriced_10_pct": 19.9,
+          "underpriced_10_pct": 27.9,
+          "median_price_local": 205000
+        },
+        {
+          "make": "chevrolet",
+          "model": "tahoe",
+          "listings": 663,
+          "overpriced_10_pct": 32.6,
+          "underpriced_10_pct": 23.5,
+          "median_price_local": 125000
+        }
+      ]
+    },
+    "qa": {
+      "currency": "QAR",
+      "fxUsd": 3.64,
+      "summary": {
+        "total_listings": 15152,
+        "cohorts": 1030,
+        "sources": 8,
+        "overpriced_10_pct": 24.6,
+        "overpriced_15_pct": 17.7,
+        "underpriced_10_pct": 22.1,
+        "fair_band_pct": 53.3,
+        "median_abs_dev_pct": 8.9,
+        "p75_diff_pct": 9.8,
+        "p25_diff_pct": -8.3
+      },
+      "spread": {
+        "cross_site_cohorts": 333,
+        "cross_site_listings": 7413,
+        "median_site_spread_pct": 11.6,
+        "p75_site_spread_pct": 23.5,
+        "median_site_gap_local": 9100
+      },
+      "cities": [
+        {
+          "city_slug": "doha",
+          "listings": 7869,
+          "overpriced_10_pct": 25.2,
+          "overpriced_15_pct": 18.9,
+          "underpriced_10_pct": 22.2,
+          "median_diff_pct": 0
+        },
+        {
+          "city_slug": "al-wakrah",
+          "listings": 344,
+          "overpriced_10_pct": 25.9,
+          "overpriced_15_pct": 20.1,
+          "underpriced_10_pct": 26.7,
+          "median_diff_pct": 0
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "qatarsale",
+          "source_name": "QatarSale",
+          "listings": 3490,
+          "cohorts": 787,
+          "overpriced_10_pct": 26.2,
+          "underpriced_10_pct": 20.2,
+          "median_vs_market_pct": 0
+        },
+        {
+          "source_key": "mzadqatar",
+          "source_name": "MzadQatar",
+          "listings": 3300,
+          "cohorts": 851,
+          "overpriced_10_pct": 26.8,
+          "underpriced_10_pct": 25.6,
+          "median_vs_market_pct": 0
+        },
+        {
+          "source_key": "qatarliving",
+          "source_name": "QatarLiving",
+          "listings": 2737,
+          "cohorts": 869,
+          "overpriced_10_pct": 22.3,
+          "underpriced_10_pct": 21.2,
+          "median_vs_market_pct": 0
+        },
+        {
+          "source_key": "mawatercity",
+          "source_name": "Mawater City",
+          "listings": 2235,
+          "cohorts": 571,
+          "overpriced_10_pct": 21,
+          "underpriced_10_pct": 23.4,
+          "median_vs_market_pct": 0
+        },
+        {
+          "source_key": "qic",
+          "source_name": "QIC Car Market",
+          "listings": 2053,
+          "cohorts": 713,
+          "overpriced_10_pct": 31.2,
+          "underpriced_10_pct": 17.6,
+          "median_vs_market_pct": 1.6
+        },
+        {
+          "source_key": "carsemsar",
+          "source_name": "CarSemsar",
+          "listings": 1265,
+          "cohorts": 423,
+          "overpriced_10_pct": 15.4,
+          "underpriced_10_pct": 24.4,
+          "median_vs_market_pct": -0.5
+        }
+      ],
+      "models": [
+        {
+          "make": "toyota",
+          "model": "land cruiser",
+          "listings": 3150,
+          "overpriced_10_pct": 30.8,
+          "underpriced_10_pct": 16.9,
+          "median_price_local": 219000
+        },
+        {
+          "make": "nissan",
+          "model": "patrol",
+          "listings": 739,
+          "overpriced_10_pct": 30.6,
+          "underpriced_10_pct": 24.4,
+          "median_price_local": 75000
+        },
+        {
+          "make": "lexus",
+          "model": "lx 570",
+          "listings": 413,
+          "overpriced_10_pct": 21.3,
+          "underpriced_10_pct": 21.1,
+          "median_price_local": 179000
+        },
+        {
+          "make": "toyota",
+          "model": "hilux",
+          "listings": 390,
+          "overpriced_10_pct": 25.6,
+          "underpriced_10_pct": 25.4,
+          "median_price_local": 77000
+        },
+        {
+          "make": "land rover",
+          "model": "range rover",
+          "listings": 332,
+          "overpriced_10_pct": 22.6,
+          "underpriced_10_pct": 17.5,
+          "median_price_local": 129000
+        },
+        {
+          "make": "mitsubishi",
+          "model": "pajero",
+          "listings": 307,
+          "overpriced_10_pct": 21.2,
+          "underpriced_10_pct": 32.9,
+          "median_price_local": 42000
+        },
+        {
+          "make": "gmc",
+          "model": "sierra",
+          "listings": 241,
+          "overpriced_10_pct": 27.8,
+          "underpriced_10_pct": 25.7,
+          "median_price_local": 96000
+        },
+        {
+          "make": "lexus",
+          "model": "lx 600",
+          "listings": 229,
+          "overpriced_10_pct": 3.9,
+          "underpriced_10_pct": 5.2,
+          "median_price_local": 397000
+        },
+        {
+          "make": "nissan",
+          "model": "sunny",
+          "listings": 200,
+          "overpriced_10_pct": 26,
+          "underpriced_10_pct": 27.5,
+          "median_price_local": 18001
+        },
+        {
+          "make": "land rover",
+          "model": "range rover sport",
+          "listings": 173,
+          "overpriced_10_pct": 25.4,
+          "underpriced_10_pct": 26,
+          "median_price_local": 89000
+        },
+        {
+          "make": "mercedes-benz",
+          "model": "s class",
+          "listings": 168,
+          "overpriced_10_pct": 29.8,
+          "underpriced_10_pct": 33.9,
+          "median_price_local": 120000
+        },
+        {
+          "make": "dodge",
+          "model": "ram 1500",
+          "listings": 166,
+          "overpriced_10_pct": 28.9,
+          "underpriced_10_pct": 28.3,
+          "median_price_local": 89500
+        }
+      ]
+    }
+  }
+}

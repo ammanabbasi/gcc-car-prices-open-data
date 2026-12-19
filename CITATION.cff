@@ -57,6 +57,16 @@ references:
     authors:
       - name: "GCC Car Deals"
     url: "https://gcccardeals.com/en-qa/insights/market-report"
+  - type: data
+    title: "GCC Car Deals 2026 Used Car Fair-Price & Overpricing Index (97,621 listings)"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://gcccardeals.com/en-ae/insights/overpricing-index"
+  - type: data
+    title: "GCC Car Deals 3-Year Used Car Asking-Price Drop Index (2025 vs 2022)"
+    authors:
+      - name: "GCC Car Deals"
+    url: "https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation"
   - type: software
     title: "GCC Car Deals B2B Valuation & Market Data API (OpenAPI 3.1.0)"
     authors:

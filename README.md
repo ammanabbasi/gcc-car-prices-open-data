@@ -26,6 +26,8 @@ Every CSV endpoint supports `Access-Control-Allow-Origin: *` (`CORS=*`) for dire
 | 5 | [`data/gcc-sales-velocity-ae.csv`](data/gcc-sales-velocity-ae.csv) | **UAE Sales Velocity & Days to Sell** (estimate) | AE (AED) | **400** (402) | 12 | Computed `2026-11-22` (62 makes) | [`/api/data/sales-velocity?market=ae`](https://gcccardeals.com/api/data/sales-velocity?market=ae) | [UAE Best-Selling Cars](https://gcccardeals.com/en-ae/insights/best-selling-cars) |
 | 6 | [`data/gcc-sales-velocity-sa.csv`](data/gcc-sales-velocity-sa.csv) | **Saudi Arabia Sales Velocity & Days to Sell** (estimate) | SA (SAR) | **202** (204) | 12 | Computed `2026-11-22` (40 makes) | [`/api/data/sales-velocity?market=sa`](https://gcccardeals.com/api/data/sales-velocity?market=sa) | [Saudi Best-Selling Cars](https://gcccardeals.com/en-sa/insights/best-selling-cars) |
 | 7 | [`openapi.json`](openapi.json) | **B2B Valuation & Market Data API Spec** | QA, AE, SA | 5 endpoints | OpenAPI 3.1.0 | API `v1.0.0` (49.9 KB) | [`/openapi.json`](https://gcccardeals.com/openapi.json) | [Data API Portal](https://dealers.gcccardeals.com/en/data-api) |
+| 8 | [`data/gcc-overpricing-index-2026-12.csv`](data/gcc-overpricing-index-2026-12.csv) ([JSON](data/gcc-overpricing-index-2026-12.json)) | **2026 GCC Used Car Fair-Price & Overpricing Index** (CC BY 4.0) | AE (AED), SA (SAR), QA (QAR) | **13** cities (`97,621` ads) | 11 | Snapshot `2026-12-19` (`17` Gulf marketplaces) | Static CC BY 4.0 snapshot | [UAE](https://gcccardeals.com/en-ae/insights/overpricing-index) · [SA](https://gcccardeals.com/en-sa/insights/overpricing-index) · [QA](https://gcccardeals.com/en-qa/insights/overpricing-index) |
+| 9 | [`data/gcc-3-year-depreciation-2026-12.csv`](data/gcc-3-year-depreciation-2026-12.csv) ([JSON](data/gcc-3-year-depreciation-2026-12.json)) | **3-Year GCC Used Car Asking-Price Drop Index (2025 vs 2022)** (CC BY 4.0) | SA (SAR), AE (AED), QA (QAR) | **12** models (`5,755` ads) | 18 | Snapshot `2026-12-19` (`Top 10 + 2 budget sedans`) | Static CC BY 4.0 snapshot | [SA](https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation) · [AE](https://gcccardeals.com/en-ae/insights/gcc-3-year-depreciation) · [QA](https://gcccardeals.com/en-qa/insights/gcc-3-year-depreciation) |
 
 ---
 
@@ -163,10 +165,15 @@ curl -fsSL "https://gcccardeals.com/api/data/sales-velocity?market=sa" | head -n
 curl -fsSL https://gcccardeals.com/openapi.json | jq '.info.title, (.paths | keys)'
 ```
 
+- **2026 GCC Fair-Price & Overpricing Index (`2026-12-19`, `97,621` multi-site used ads across `17` Gulf marketplaces):** `26.9%` ask `≥10%` above cohort median (Dubai `29.8%`, Riyadh `25.4%`, Doha `25.2%`); same-car cross-marketplace spread reaches `15.9%` (`AED 13,500`) in the UAE, `11.6%` (`QAR 9,100`) in Qatar, and `10.0%` (`SAR 8,000`) in Saudi Arabia. Full interactive report & reproducible SQL: [gcccardeals.com/en-ae/insights/overpricing-index](https://gcccardeals.com/en-ae/insights/overpricing-index).
+- **3-Year Used Car Asking-Price Drop (`2025 vs 2022`, `5,755` active ads across SA/AE/QA):** Smallest 3-market average drop: Toyota Land Cruiser (`21.5%`), Toyota Fortuner (`22.4%`), Hyundai Tucson (`22.7%`), Lexus LX 600 (`23.1%`); generation redesigns flagged explicitly for Patrol Y63 (`46.6%`), Camry XV80 (`37.5%`), and Prado J250 (`29.3%`). Full report & SQL: [gcccardeals.com/en-sa/insights/gcc-3-year-depreciation](https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation).
+
 ---
 
 ## Canonical Links & Developer Tools
 
+- **2026 Fair-Price & Overpricing Index:** [UAE](https://gcccardeals.com/en-ae/insights/overpricing-index) · [Saudi Arabia](https://gcccardeals.com/en-sa/insights/overpricing-index) · [Qatar](https://gcccardeals.com/en-qa/insights/overpricing-index)
+- **3-Year Asking-Price Drop Index (2025 vs 2022):** [Saudi Arabia](https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation) · [UAE](https://gcccardeals.com/en-ae/insights/gcc-3-year-depreciation) · [Qatar](https://gcccardeals.com/en-qa/insights/gcc-3-year-depreciation)
 - **Used-Car Price Index:** [Qatar](https://gcccardeals.com/en-qa/insights/price-index) · [UAE](https://gcccardeals.com/en-ae/insights/price-index) · [Saudi Arabia](https://gcccardeals.com/en-sa/insights/price-index)
 - **Gulf Cross-Market Car Price Study (USD):** [Qatar](https://gcccardeals.com/en-qa/insights/gulf-car-prices) · [UAE](https://gcccardeals.com/en-ae/insights/gulf-car-prices) · [Saudi Arabia](https://gcccardeals.com/en-sa/insights/gulf-car-prices)
 - **Monthly Used-Car Market Reports:** [Qatar](https://gcccardeals.com/en-qa/insights/market-report) · [UAE](https://gcccardeals.com/en-ae/insights/market-report) · [Saudi Arabia](https://gcccardeals.com/en-sa/insights/market-report)

@@ -484,6 +484,8 @@ async function main() {
       { title: "GCC Car Deals — Used-Car Price Index (UAE)", path: `${BASE}/en-ae/insights/price-index` },
       { title: "GCC Car Deals — Used-Car Price Index (Saudi Arabia)", path: `${BASE}/en-sa/insights/price-index` },
       { title: "GCC Car Deals — Gulf Cross-Market Car Price Study", path: `${BASE}/en-qa/insights/gulf-car-prices` },
+      { title: "GCC Car Deals — 2026 Fair-Price & Overpricing Index", path: `${BASE}/en-ae/insights/overpricing-index` },
+      { title: "GCC Car Deals — 3-Year Used Car Asking-Price Drop Index", path: `${BASE}/en-sa/insights/gcc-3-year-depreciation` },
       { title: "GCC Car Deals — Monthly Used-Car Market Reports", path: `${BASE}/en-qa/insights/market-report` },
       { title: "GCC Car Deals — B2B Data API & OpenAPI 3.1.0 Spec", path: "https://dealers.gcccardeals.com/en/data-api" },
     ],

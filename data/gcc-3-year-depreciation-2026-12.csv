@@ -1,0 +1,14 @@
+Segment,Make,Model,Generation Change,GCC Avg Drop (%),SA 2025 Median (SAR),SA 2022 Median (SAR),SA Drop (%),SA Sample,AE 2025 Median (AED),AE 2022 Median (AED),AE Drop (%),AE Sample,QA 2025 Median (QAR),QA 2022 Median (QAR),QA Drop (%),QA Sample,Snapshot Date
+top10,toyota,land cruiser,false,21.5,,,22.6,219,,,25.2,589,,,16.7,608,2026-12-19
+top10,toyota,fortuner,false,22.4,,,17.1,153,,,25.2,144,,,25,37,2026-12-19
+top10,hyundai,tucson,false,22.7,,,26.4,264,,,18.5,121,,,23.3,28,2026-12-19
+top10,lexus,lx 600,false,23.1,,,26,99,,,25.7,46,,,17.7,116,2026-12-19
+top10,toyota,corolla,false,28.7,,,29.6,256,,,27.8,64,,,28.6,36,2026-12-19
+top10,gmc,sierra,false,29.1,,,27.3,44,,,24.4,71,,,35.7,53,2026-12-19
+top10,toyota,prado,true,29.3,,,29.3,56,,,35.7,361,,,23,47,2026-12-19
+top10,toyota,hilux,false,33.2,,,31.7,171,,,29.6,335,,,38.2,181,2026-12-19
+top10,toyota,camry,true,37.5,,,25.7,403,,,31.8,83,,,55,50,2026-12-19
+top10,nissan,patrol,true,46.6,,,36.9,81,,,44,228,,,58.9,151,2026-12-19
+budget_sedan,hyundai,accent,true,34.8,,,32.3,349,,,37.4,34,,,,0,2026-12-19
+budget_sedan,nissan,sunny,false,34.8,,,40.5,163,,,29.1,85,,,,29,2026-12-19
+# Source: GCC Car Deals 3-Year Used Car Asking-Price Drop Index (2026-12-19) — CC BY 4.0 — https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation,,,,,,,,,,,,,,,,,

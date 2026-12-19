@@ -67,7 +67,7 @@
       },
       {
         "id": "pro",
-        "monthlyQuotaPerMarket": 3000,
+        "monthlyQuotaPerMarket": 5000,
         "marketsIncluded": 3,
         "historyDays": null,
         "fullTableCsv": true,
@@ -184,7 +184,7 @@
           "Valuation"
         ],
         "summary": "Estimate a vehicle's market asking price on a date with comparable listings",
-        "description": "Returns an asking-price estimate (method `adjusted-comparables-v2`) derived from comparable public listings in the key's market, adjusted to the subject's model year and odometer, alongside its measured typical error, range and up to 25 comparable ads. Returns no seller names, phone numbers or personal data. Available on every plan.",
+        "description": "Returns an asking-price estimate (method `adjusted-comparables-v3`) derived from comparable public listings in the key's market, adjusted to the subject's model year and odometer, alongside its measured typical error, range and up to 25 comparable ads. Returns no seller names, phone numbers or personal data. Available on every plan.",
         "x-plans": [
           "starter",
           "pro",
@@ -249,6 +249,24 @@
               "maximum": 2000000
             },
             "example": 90000
+          },
+          {
+            "name": "spec",
+            "in": "query",
+            "required": false,
+            "description": "Optional regional specification of the car, for used cars in the UAE (`ae`) only, where imported cars ask less than Gulf-spec ones. When omitted the car is valued as `gcc` and `valuation.valued_spec` says so. Sent for Qatar, Saudi Arabia or `condition=new` it returns `400 bad_request`.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "gcc",
+                "american",
+                "canadian",
+                "european",
+                "japanese",
+                "korean",
+                "chinese"
+              ]
+            }
           },
           {
             "name": "as_of",
@@ -326,7 +344,7 @@
             }
           },
           "400": {
-            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "description": "Malformed, out-of-range or unknown query parameter (`bad_request`): a parameter name the endpoint does not take is refused, never ignored. Does not consume quota.",
             "content": {
               "application/json": {
                 "schema": {
@@ -357,6 +375,155 @@
           },
           "422": {
             "description": "Unrecognised make or model in this market (`unknown_vehicle`); may include `error.known_models` suggestions.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnknownVehicleErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Per-IP burst limit (`rate_limited`), concurrent request in flight (`busy`), or monthly/daily key quota exhausted (`quota_exceeded`).",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Market data or table snapshot temporarily unavailable (`unavailable`). Retry after `Retry-After` seconds.",
+            "headers": {
+              "Retry-After": {
+                "$ref": "#/components/headers/Retry-After"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/valuations": {
+      "post": {
+        "operationId": "bulkValuateVehicles",
+        "tags": [
+          "Valuation"
+        ],
+        "summary": "Estimate market asking prices for up to 25 vehicles in one request",
+        "description": "Evaluates 1 to 25 vehicles sequentially using the same `adjusted-comparables-v3` valuation model as `GET /valuation`. All inputs and vehicle identities are pre-validated before any database call, so malformed requests return `400` or `422` without consuming quota. Counts one quota call per vehicle answered. Defaults `comparables` to 0 (max 10) to keep batch payloads compact. Available on every plan.",
+        "x-plans": [
+          "starter",
+          "pro",
+          "business",
+          "dataset",
+          "trial"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/market"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BulkValuationRequest"
+              },
+              "example": {
+                "market": "ae",
+                "items": [
+                  {
+                    "id": "claim-101",
+                    "make": "Toyota",
+                    "model": "Camry",
+                    "year": 2019,
+                    "km": 90000,
+                    "spec": "gcc"
+                  },
+                  {
+                    "id": "claim-102",
+                    "make": "Nissan",
+                    "model": "Patrol",
+                    "year": 2021,
+                    "trim": "Platinum",
+                    "km": 65000
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Batch valuation results, including per-item valuations and final key quota.",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BulkValuationResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed, out-of-range or unknown query parameter (`bad_request`): a parameter name the endpoint does not take is refused, never ignored. Does not consume quota.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, malformed, expired or revoked API key (`unauthorized`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Request is outside the key's plan entitlements, such as a CSV endpoint or `as_of` date older than the plan's history window (`plan_limit`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorResponse"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method not allowed (`Allow: POST`). Non-POST methods are rejected without reading the database."
+          },
+          "422": {
+            "description": "Unrecognised make or model in pre-validation (`unknown_vehicle`), before any quota is spent.",
             "content": {
               "application/json": {
                 "schema": {
@@ -491,7 +658,7 @@
             }
           },
           "400": {
-            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "description": "Malformed, out-of-range or unknown query parameter (`bad_request`): a parameter name the endpoint does not take is refused, never ignored. Does not consume quota.",
             "content": {
               "application/json": {
                 "schema": {
@@ -627,7 +794,7 @@
             }
           },
           "400": {
-            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "description": "Malformed, out-of-range or unknown query parameter (`bad_request`): a parameter name the endpoint does not take is refused, never ignored. Does not consume quota.",
             "content": {
               "application/json": {
                 "schema": {
@@ -752,7 +919,7 @@
             }
           },
           "400": {
-            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "description": "Malformed, out-of-range or unknown query parameter (`bad_request`): a parameter name the endpoint does not take is refused, never ignored. Does not consume quota.",
             "content": {
               "application/json": {
                 "schema": {
@@ -869,7 +1036,7 @@
             }
           },
           "400": {
-            "description": "Malformed or out-of-range query parameter (`bad_request`). Does not consume quota.",
+            "description": "Malformed, out-of-range or unknown query parameter (`bad_request`): a parameter name the endpoint does not take is refused, never ignored. Does not consume quota.",
             "content": {
               "application/json": {
                 "schema": {
@@ -1058,6 +1225,23 @@
               "null"
             ]
           },
+          "spec": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "gcc",
+              "american",
+              "canadian",
+              "european",
+              "japanese",
+              "korean",
+              "chinese",
+              null
+            ],
+            "description": "The regional specification you sent; null when you sent none."
+          },
           "condition": {
             "type": "string",
             "enum": [
@@ -1148,6 +1332,23 @@
           },
           "mileage_matched": {
             "type": "boolean"
+          },
+          "valued_spec": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "gcc",
+              "american",
+              "canadian",
+              "european",
+              "japanese",
+              "korean",
+              "chinese",
+              null
+            ],
+            "description": "The regional specification the value is for: the one you sent, or `gcc` when you sent none. Null where the value does not tell specifications apart (Qatar, Saudi Arabia and new cars)."
           }
         }
       },
@@ -1180,6 +1381,13 @@
           },
           "same_year": {
             "type": "integer"
+          },
+          "same_spec": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "How many of the same_year cars are comparable to yours in regional specification; null when valued_spec is null."
           }
         }
       },
@@ -1243,6 +1451,23 @@
               "null"
             ]
           },
+          "spec": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "gcc",
+              "american",
+              "canadian",
+              "european",
+              "japanese",
+              "korean",
+              "chinese",
+              null
+            ],
+            "description": "The regional specification the ad states, when it states one."
+          },
           "asking_price": {
             "type": "number"
           },
@@ -1284,7 +1509,7 @@
           },
           "method": {
             "type": "string",
-            "example": "adjusted-comparables-v2"
+            "example": "adjusted-comparables-v3"
           },
           "market": {
             "type": "string",
@@ -1368,6 +1593,312 @@
           "pool",
           "comparables",
           "reason",
+          "quota",
+          "notes"
+        ]
+      },
+      "BulkValuationItemRequest": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 64,
+            "description": "Optional caller correlation ID echoed back on the matching result item."
+          },
+          "make": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "example": "Toyota"
+          },
+          "model": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "example": "Camry"
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1950,
+            "example": 2019
+          },
+          "trim": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 40
+          },
+          "km": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 2000000,
+            "example": 90000
+          },
+          "spec": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "gcc",
+              "american",
+              "canadian",
+              "european",
+              "japanese",
+              "korean",
+              "chinese",
+              null
+            ],
+            "description": "Regional specification (used cars in UAE market ae only)."
+          },
+          "as_of": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "used",
+              "new"
+            ],
+            "default": "used"
+          },
+          "window_days": {
+            "type": "integer",
+            "minimum": 30,
+            "maximum": 180,
+            "default": 90
+          },
+          "comparables": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10,
+            "default": 0
+          }
+        },
+        "required": [
+          "make",
+          "model",
+          "year"
+        ]
+      },
+      "BulkValuationRequest": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 25,
+            "items": {
+              "$ref": "#/components/schemas/BulkValuationItemRequest"
+            }
+          },
+          "market": {
+            "type": "string",
+            "enum": [
+              "qa",
+              "ae",
+              "sa"
+            ],
+            "description": "Optional market confirmation matching the API key's market."
+          }
+        },
+        "required": [
+          "items"
+        ]
+      },
+      "BulkValuationItemError": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "known_models": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "code",
+          "message"
+        ]
+      },
+      "BulkValuationItemResult": {
+        "type": "object",
+        "properties": {
+          "index": {
+            "type": "integer",
+            "description": "Zero-based position matching the request items array."
+          },
+          "id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Caller-supplied item id, or null if omitted."
+          },
+          "as_of": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "window_days": {
+            "type": "integer"
+          },
+          "history_since": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "subject": {
+            "$ref": "#/components/schemas/ValuationSubject"
+          },
+          "valuation": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ValuationSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "counts": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ValuationCounts"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "year_counts": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": {
+              "type": "integer"
+            }
+          },
+          "pool": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ValuationPool"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "comparables": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComparableListing"
+            }
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "error": {
+            "$ref": "#/components/schemas/BulkValuationItemError"
+          }
+        },
+        "required": [
+          "index",
+          "id",
+          "as_of",
+          "window_days",
+          "history_since",
+          "subject",
+          "valuation",
+          "counts",
+          "year_counts",
+          "pool",
+          "comparables",
+          "reason",
+          "error"
+        ]
+      },
+      "BulkValuationResponse": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "method": {
+            "type": "string",
+            "example": "adjusted-comparables-v3"
+          },
+          "market": {
+            "type": "string",
+            "enum": [
+              "qa",
+              "ae",
+              "sa"
+            ]
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "QAR",
+              "AED",
+              "SAR"
+            ]
+          },
+          "count": {
+            "type": "integer"
+          },
+          "results": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BulkValuationItemResult"
+            }
+          },
+          "quota": {
+            "$ref": "#/components/schemas/QuotaSummary"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "method",
+          "market",
+          "currency",
+          "count",
+          "results",
           "quota",
           "notes"
         ]
