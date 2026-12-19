@@ -4,11 +4,7 @@
   "title": "GCC Used-Car Price Index & Cross-Market Dataset (Qatar, UAE, Saudi Arabia)",
   "description": "Open automotive pricing and market velocity dataset published by GCC Car Deals covering Qatar (QAR), the United Arab Emirates (AED), and Saudi Arabia (SAR): monthly like-for-like Used-Car Price Index, USD-normalized cross-market model pricing, monthly market trends, per-market estimated sales velocity, and the B2B Data API OpenAPI 3.1.0 specification.",
   "version": "2026-12-19",
-<<<<<<< Updated upstream
-  "created": "2026-12-19T12:37:59.261Z",
-=======
-  "created": "2026-12-19T13:12:18.941Z",
->>>>>>> Stashed changes
+  "created": "2026-12-19T13:14:36.299Z",
   "homepage": "https://gcccardeals.com/en-qa/insights/price-index",
   "keywords": [
     "automotive",
@@ -57,11 +53,7 @@
       "path": "https://gcccardeals.com/en-ae/insights/overpricing-index"
     },
     {
-<<<<<<< Updated upstream
       "title": "GCC Car Deals — 3-Year Used Car Asking-Price Drop Index",
-=======
-      "title": "GCC Car Deals — 3-Year Used-Car Asking-Price Drop Index",
->>>>>>> Stashed changes
       "path": "https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation"
     },
     {
