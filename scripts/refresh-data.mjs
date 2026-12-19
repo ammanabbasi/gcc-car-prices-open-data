@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * Fetches all 7 live open-data endpoints from https://gcccardeals.com
- * (6 CSV datasets + OpenAPI 3.1.0 specification), validates HTTP 200,
+ * Fetches all 9 live open-data endpoints from https://gcccardeals.com
+ * (8 CSV datasets + OpenAPI 3.1.0 specification), validates HTTP 200,
  * CORS headers, minimum row counts, and distinct QA/AE/SA market data,
  * and regenerates datapackage.json at repository root.
  *
@@ -217,6 +217,93 @@ const SOURCES = [
     expectedMarket: "SA",
     expectedCurrency: "SAR",
     velocityMarket: "sa",
+  },
+  {
+    name: "gcc-overpricing-index",
+    relPath: "data/gcc-overpricing-index.csv",
+    url: `${BASE}/api/data/overpricing-index`,
+    title: "2026 GCC Used-Car Fair-Price & Overpricing Index",
+    description:
+      "Share of used-car listings priced 10%+ and 15%+ above exact cohort median, fair-band share (+-10%), and same-car cross-marketplace spreads across the UAE, Saudi Arabia, and Qatar by country, city, marketplace, and model. Published under CC BY 4.0.",
+    canonical: `${BASE}/en-ae/insights/overpricing-index`,
+    format: "csv",
+    minLines: 40,
+    minDataRows: 35,
+    requiredColumns: [
+      "Section",
+      "Market",
+      "Currency",
+      "Entity",
+      "Listings",
+      "Overpriced >=10% (%)",
+      "Underpriced >=10% (%)",
+      "Observed Date",
+    ],
+    requiredMarkets: ["QA", "AE", "SA"],
+    marketColumn: "Market",
+    schema: {
+      fields: [
+        { name: "Section", type: "string", description: "Breakdown level (market, city, marketplace, or model)." },
+        { name: "Market", type: "string", description: "Two-letter market code (AE, SA, QA)." },
+        { name: "Currency", type: "string", description: "ISO 4217 local currency code (AED, SAR, QAR)." },
+        { name: "Entity", type: "string", description: "Country aggregate ('all'), city slug, marketplace name, or canonical make/model." },
+        { name: "Listings", type: "integer", description: "Eligible multi-site used listings audited." },
+        { name: "Overpriced >=10% (%)", type: "number", description: "Share of listings asking 10% or more above exact cohort median." },
+        { name: "Overpriced >=15% (%)", type: "number", description: "Share of listings asking 15% or more above exact cohort median (market & city rows)." },
+        { name: "Fair Band +-10% (%)", type: "number", description: "Share of listings within +-10% of exact cohort median (market rows)." },
+        { name: "Underpriced >=10% (%)", type: "number", description: "Share of listings asking 10% or more below exact cohort median." },
+        { name: "Median Spread / Deviation / Price", type: "number", description: "Median cross-site spread % (market), median diff % (city/marketplace), or median local asking price (model)." },
+        { name: "Observed Date", type: "date", description: "UTC snapshot observation date (YYYY-MM-DD)." },
+      ],
+    },
+  },
+  {
+    name: "gcc-3-year-depreciation",
+    relPath: "data/gcc-3-year-depreciation.csv",
+    url: `${BASE}/api/data/gcc-3-year-depreciation`,
+    title: "GCC 3-Year Used-Car Asking-Price Drop Index (2025 vs 2022)",
+    description:
+      "Cross-sectional 2025 vs 2022 median asking prices, sample sizes, median odometer readings, and 3-year asking-price drops across top 10 flagship GCC models plus budget sedans in Saudi Arabia, the UAE, and Qatar (generation redesigns flagged). Published under CC BY 4.0.",
+    canonical: `${BASE}/en-sa/insights/gcc-3-year-depreciation`,
+    format: "csv",
+    minLines: 25,
+    minDataRows: 20,
+    requiredColumns: [
+      "Group",
+      "Make",
+      "Model",
+      "Generation Redesign",
+      "Market",
+      "Currency",
+      "Listings 2025",
+      "Median Ask 2025",
+      "Listings 2022",
+      "Median Ask 2022",
+      "3-Year Drop 2025->2022 (%)",
+      "Observed Date",
+    ],
+    requiredMarkets: ["QA", "AE", "SA"],
+    marketColumn: "Market",
+    schema: {
+      fields: [
+        { name: "Group", type: "string", description: "Study group (top_10_gcc or budget_sedan_spotlight)." },
+        { name: "Make", type: "string", description: "Canonical vehicle make." },
+        { name: "Model", type: "string", description: "Canonical vehicle model." },
+        { name: "Segment", type: "string", description: "Vehicle segment." },
+        { name: "Generation Redesign", type: "boolean", description: "True if a major generation redesign occurred between 2022 and 2025." },
+        { name: "GCC Avg Drop (%)", type: "number", description: "3-market mean 3-year asking-price drop %." },
+        { name: "Market", type: "string", description: "Two-letter market code (SA, AE, QA)." },
+        { name: "Currency", type: "string", description: "Local currency code (SAR, AED, QAR)." },
+        { name: "Listings 2025", type: "integer", description: "Active 2025 listings in the sample (>=10 gate)." },
+        { name: "Median Ask 2025", type: "number", description: "2025 median asking price in local currency." },
+        { name: "Median Km 2025", type: "number", description: "2025 median odometer reading in km." },
+        { name: "Listings 2022", type: "integer", description: "Active 2022 listings in the sample (>=10 gate)." },
+        { name: "Median Ask 2022", type: "number", description: "2022 median asking price in local currency." },
+        { name: "Median Km 2022", type: "number", description: "2022 median odometer reading in km." },
+        { name: "3-Year Drop 2025->2022 (%)", type: "number", description: "Observed percentage drop from 2025 median asking price to 2022 median asking price." },
+        { name: "Observed Date", type: "date", description: "UTC snapshot observation date (YYYY-MM-DD)." },
+      ],
+    },
   },
   {
     name: "openapi-spec",
@@ -485,7 +572,11 @@ async function main() {
       { title: "GCC Car Deals — Used-Car Price Index (Saudi Arabia)", path: `${BASE}/en-sa/insights/price-index` },
       { title: "GCC Car Deals — Gulf Cross-Market Car Price Study", path: `${BASE}/en-qa/insights/gulf-car-prices` },
       { title: "GCC Car Deals — 2026 Fair-Price & Overpricing Index", path: `${BASE}/en-ae/insights/overpricing-index` },
+<<<<<<< Updated upstream
       { title: "GCC Car Deals — 3-Year Used Car Asking-Price Drop Index", path: `${BASE}/en-sa/insights/gcc-3-year-depreciation` },
+=======
+      { title: "GCC Car Deals — 3-Year Used-Car Asking-Price Drop Index", path: `${BASE}/en-sa/insights/gcc-3-year-depreciation` },
+>>>>>>> Stashed changes
       { title: "GCC Car Deals — Monthly Used-Car Market Reports", path: `${BASE}/en-qa/insights/market-report` },
       { title: "GCC Car Deals — B2B Data API & OpenAPI 3.1.0 Spec", path: "https://dealers.gcccardeals.com/en/data-api" },
     ],

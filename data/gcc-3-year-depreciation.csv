@@ -1,0 +1,36 @@
+Group,Make,Model,Segment,Generation Redesign,GCC Avg Drop (%),Market,Currency,Listings 2025,Median Ask 2025,Median Km 2025,Listings 2022,Median Ask 2022,Median Km 2022,3-Year Drop 2025->2022 (%),Observed Date
+top_10_gcc,toyota,land cruiser,full_size_suv,false,21.5,SA,SAR,181,276000,30500,38,213500,114000,22.6,2026-12-19
+top_10_gcc,toyota,land cruiser,full_size_suv,false,21.5,AE,AED,381,289999,29446,208,217000,38000,25.2,2026-12-19
+top_10_gcc,toyota,land cruiser,full_size_suv,false,21.5,QA,QAR,352,239000,32000,256,199000,124500,16.7,2026-12-19
+top_10_gcc,toyota,fortuner,mid_suv,false,22.4,SA,SAR,104,117000,23540,49,97000,140000,17.1,2026-12-19
+top_10_gcc,toyota,fortuner,mid_suv,false,22.4,AE,AED,86,120000,32703,58,89750,67303,25.2,2026-12-19
+top_10_gcc,toyota,fortuner,mid_suv,false,22.4,QA,QAR,25,120000,18500,12,90000,131000,25,2026-12-19
+top_10_gcc,hyundai,tucson,compact_suv,false,22.7,SA,SAR,216,93000,26000,48,68450,123000,26.4,2026-12-19
+top_10_gcc,hyundai,tucson,compact_suv,false,22.7,AE,AED,57,75999,40304,64,61950,55000,18.5,2026-12-19
+top_10_gcc,hyundai,tucson,compact_suv,false,22.7,QA,QAR,16,89950,26000,12,69000,74600,23.3,2026-12-19
+top_10_gcc,lexus,lx 600,luxury_suv,false,23.1,SA,SAR,88,520000,16000,11,385000,126000,26,2026-12-19
+top_10_gcc,lexus,lx 600,luxury_suv,false,23.1,AE,AED,31,498000,25000,15,370000,77000,25.7,2026-12-19
+top_10_gcc,lexus,lx 600,luxury_suv,false,23.1,QA,QAR,65,458000,30000,51,377000,69000,17.7,2026-12-19
+top_10_gcc,toyota,corolla,compact_sedan,false,28.7,SA,SAR,115,71000,47000,141,50000,119000,29.6,2026-12-19
+top_10_gcc,toyota,corolla,compact_sedan,false,28.7,AE,AED,25,63000,1700,39,45500,74000,27.8,2026-12-19
+top_10_gcc,toyota,corolla,compact_sedan,false,28.7,QA,QAR,22,63000,21000,14,45000,143766,28.6,2026-12-19
+top_10_gcc,gmc,sierra,pickup,false,29.1,SA,SAR,23,198000,15000,21,144000,112000,27.3,2026-12-19
+top_10_gcc,gmc,sierra,pickup,false,29.1,AE,AED,22,172000,30000,49,130000,77000,24.4,2026-12-19
+top_10_gcc,gmc,sierra,pickup,false,29.1,QA,QAR,19,210000,34000,34,135000,83500,35.7,2026-12-19
+top_10_gcc,toyota,prado,mid_suv,true,29.3,SA,SAR,21,205000,50000,35,145000,99000,29.3,2026-12-19
+top_10_gcc,toyota,prado,mid_suv,true,29.3,AE,AED,250,210000,19038,111,135000,41291,35.7,2026-12-19
+top_10_gcc,toyota,prado,mid_suv,true,29.3,QA,QAR,20,167500,23950,27,129000,86000,23,2026-12-19
+top_10_gcc,toyota,hilux,pickup,false,33.2,SA,SAR,128,120000,38000,43,82000,187000,31.7,2026-12-19
+top_10_gcc,toyota,hilux,pickup,false,33.2,AE,AED,290,115000,42272,45,81000,85059,29.6,2026-12-19
+top_10_gcc,toyota,hilux,pickup,false,33.2,QA,QAR,90,123000,21000,91,76000,86000,38.2,2026-12-19
+top_10_gcc,toyota,camry,mid_sedan,true,37.5,SA,SAR,302,107731,53000,101,80000,134000,25.7,2026-12-19
+top_10_gcc,toyota,camry,mid_sedan,true,37.5,AE,AED,63,109999,35136,20,75000,105459,31.8,2026-12-19
+top_10_gcc,toyota,camry,mid_sedan,true,37.5,QA,QAR,19,100000,31000,31,45000,283000,55,2026-12-19
+top_10_gcc,nissan,patrol,full_size_suv,true,46.6,SA,SAR,46,290000,38000,35,183000,121000,36.9,2026-12-19
+top_10_gcc,nissan,patrol,full_size_suv,true,46.6,AE,AED,99,299750,43240,129,168000,87000,44,2026-12-19
+top_10_gcc,nissan,patrol,full_size_suv,true,46.6,QA,QAR,128,309000,17000,23,127000,78121,58.9,2026-12-19
+budget_sedan_spotlight,hyundai,accent,budget_sedan,true,34.8,SA,SAR,261,52800,79000,88,35750,158000,32.3,2026-12-19
+budget_sedan_spotlight,hyundai,accent,budget_sedan,true,34.8,AE,AED,19,47900,61477,15,29999,81000,37.4,2026-12-19
+budget_sedan_spotlight,nissan,sunny,budget_sedan,false,34.8,SA,SAR,27,47500,32600,136,28250,150000,40.5,2026-12-19
+budget_sedan_spotlight,nissan,sunny,budget_sedan,false,34.8,AE,AED,18,36650,21527,67,26000,78000,29.1,2026-12-19
+# Source: GCC Car Deals 3-year GCC used-car asking-price drop index - https://gcccardeals.com/en-qa/insights/gcc-3-year-depreciation https://gcccardeals.com/en-ae/insights/gcc-3-year-depreciation https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation - Licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ - free to reuse with credit to GCC Car Deals and a link to the source page.,,,,,,,,,,,,,,,
