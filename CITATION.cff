@@ -29,8 +29,8 @@ keywords:
   - cc-by-4
 license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
-version: "2026.11"
-date-released: "2026-11-23"
+version: "2026.12"
+date-released: "2026-12-20"
 references:
   - type: data
     title: "GCC Car Deals Used-Car Price Index (Qatar)"
@@ -61,11 +61,13 @@ references:
     title: "GCC Car Deals 2026 Used Car Fair-Price & Overpricing Index (97,621 listings)"
     authors:
       - name: "GCC Car Deals"
+    doi: "10.5281/zenodo.25419762"
     url: "https://gcccardeals.com/en-ae/insights/overpricing-index"
   - type: data
     title: "GCC Car Deals 3-Year Used Car Asking-Price Drop Index (2025 vs 2022)"
     authors:
       - name: "GCC Car Deals"
+    doi: "10.5281/zenodo.25419764"
     url: "https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation"
   - type: software
     title: "GCC Car Deals B2B Valuation & Market Data API (OpenAPI 3.1.0)"

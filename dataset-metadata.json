@@ -44,6 +44,14 @@
       "description": "Saudi Arabia (SAR) estimated 30-day and 90-day confirmed-or-likely-sold counts, median days to sell, and exit asking-price IQR by model."
     },
     {
+      "path": "data/gcc-overpricing-index.csv",
+      "description": "2026 GCC Used-Car Fair-Price & Overpricing Index across 97,621 active listings and 17 marketplaces in UAE, Saudi Arabia, and Qatar (DOI: 10.5281/zenodo.25419762)."
+    },
+    {
+      "path": "data/gcc-3-year-depreciation.csv",
+      "description": "3-Year Used-Car Asking-Price Drop Index (2025 vs 2022) across Top 10 GCC models plus 2 budget sedans in SA, AE, and QA (DOI: 10.5281/zenodo.25419764)."
+    },
+    {
       "path": "openapi.json",
       "description": "OpenAPI 3.1.0 specification for the GCC Car Deals B2B Valuation & Market Data API."
     }
