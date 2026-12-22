@@ -1,363 +1,360 @@
 Market,Currency,Make,Model,Confirmed or Likely Sold (30 Days),Confirmed or Likely Sold (90 Days),Median Days to Sell,Exit Asking Price P25,Exit Asking Price P75,Demand Tier,Sale Classification,Computed At
-QA,QAR,toyota,land cruiser,973,2606,20.4,68000,229000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,patrol,279,838,18.5,39000,115000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,lx 570,158,434,16.4,71000,189900,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gmc,sierra,118,346,18,40000,138000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,prado,114,332,13.1,51000,123000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,sunny,112,334,8.6,9000,21875,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,corolla,111,307,8.4,17000,36500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,t2,108,263,18.4,85000,108000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,range rover,105,319,21.4,62000,418000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,camry,98,325,7.8,14250,45000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,pajero,95,308,15,23000,46250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,hilux,89,227,10,49800,114000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,lx 600,88,234,21.4,379250,449750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,dodge,ram 1500,70,219,20.8,52500,226500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,defender 110,67,212,21,225000,310000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gmc,yukon,62,164,18.8,22000,148000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,s class,62,157,20.9,59500,175500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,yaris,61,160,13.1,21000,40500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,porsche,cayenne,57,188,23,31500,126000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,byd,leopard 5,57,176,25.1,158750,189000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,tank,500,56,182,21.2,136000,164000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,range rover sport,56,176,24.4,49000,139000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,altima,55,147,11.3,9000,20500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,city,52,161,6.5,12500,25375,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,7 series,51,144,18.5,34500,164500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,c class,51,111,22.3,26000,145000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,x trail,50,135,17.1,25000,63000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,x5,49,130,21,35000,166000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jeep,grand cherokee,49,111,23.1,29000,95000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,fortuner,48,137,13.2,48000,105000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,silverado,48,121,17.3,44900,119000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jeep,wrangler,45,152,21.5,35000,123750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mini,cooper,45,138,20.8,35000,79000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,tahoe,45,124,16.4,33500,122000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,jimny,45,97,18.8,47250,69000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,accord,43,143,10.4,9000,23250,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,tank,700,43,132,17.3,189000,217000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,x6,42,115,20.4,45750,153750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,civic,41,128,9.5,9000,21800,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,lancer,41,126,9.1,7300,17500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,accent,39,87,8.2,14900,29000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,pathfinder,38,121,21.2,11000,26625,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,fj cruiser,38,101,19.4,39000,65000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,f 150,37,95,19.9,34500,122000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,cadillac,escalade,36,108,15.8,49750,248750,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,rox,01,35,91,21.2,200000,239000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,cerato,35,88,13.4,13000,20500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,e class,34,109,22.3,29000,95000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,outlander,34,101,24.3,25000,69000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,xterra,34,94,18.4,18000,62000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,picanto,34,88,11.1,12500,21500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,pickup,33,100,8.6,11000,18750,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,zs,33,94,24.6,30250,44746,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,sportage,32,114,15.1,25000,56000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,rio,32,106,6.5,11000,16125,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,dodge,charger,32,70,19.8,27500,68750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,cr v,31,99,9.4,14750,37500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,sequoia,31,80,25.4,32750,49000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,mustang,31,80,22.5,46000,97875,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,creta,30,66,19.1,34000,51000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,x4,29,74,19.2,57000,139000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,raptor,27,101,17.2,65000,170000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,g class,27,98,23.4,248500,754500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,land cruiser lx,27,94,84.3,102750,196250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,patrol super safari,27,62,23.1,94000,185000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,gle,26,77,44.4,109000,299590,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,rav4,25,94,11,37375,83000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,glc,25,61,42.3,92000,235000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,cla,25,58,25.6,62250,178000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,geely,coolray,24,89,25.3,34500,49000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,patrol safari,24,64,20.2,75750,175000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,dashing,24,61,13.1,54000,65000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,5 series,23,56,17.4,19725,73375,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,sentra,22,81,13.2,9725,16000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,captiva,22,68,36.9,22750,48995,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,swift,22,67,10.1,10500,27625,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,rx 350,21,64,20.3,35000,111000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,byd,leopard 8,21,63,18.4,216500,249000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,range rover velar,21,62,26.7,73500,99000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,pilot,21,57,13.9,22000,62500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,asx,20,68,12.4,28000,42375,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,renault,duster,20,49,17.2,9000,17750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,avalon,19,61,9.4,22000,38000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mazda,3,19,52,10.4,11000,26250,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jeep,cherokee,19,44,27.1,15000,43000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,haval,h9,18,55,17.4,112000,129000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,ml,18,54,31.9,30000,48000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,5,18,50,15.2,17625,29999,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,t1,18,42,12.5,82000,90000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,tiggo 7 pro,18,37,13.3,34975,48125,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,defender 90,18,35,21.2,187000,239500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,kicks,17,57,20.6,26500,44999,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,range rover evoque,17,51,26.9,32500,75000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,x7,17,47,16.1,122000,262450,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,q5,17,46,18,33375,115500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mazda,cx 5,17,46,22.3,40000,84125,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,armada,17,45,16.4,10950,25000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mazda,cx 9,17,41,19.1,17625,34250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,seltos,17,38,12,33000,60000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,rx 8,17,34,17.1,39250,51500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,rx 5,16,34,35.2,27500,43875,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,pegas,15,66,14.1,18500,27000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,geely,emgrand,15,54,18,31000,37000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,dzire,15,53,9,15375,27250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,porsche,911,15,50,38.5,392250,928750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,maxima,15,46,11.2,12000,27000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,haval,v7,15,38,21.4,92000,103000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,a8,15,38,34.6,48250,128000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bestune,b70,15,27,13.5,44000,49000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,tiida,14,66,12.2,7975,12500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,dodge,challenger,14,55,14.6,32250,78000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,rush,14,54,7.1,28000,39900,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,montero sport,14,53,19.6,43000,75000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,a class,14,51,23.7,59000,135950,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,navara,14,48,16.5,20375,32000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mazda,6,14,47,8.3,26500,50000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,hiace,14,45,10.4,32500,79000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,ecosport,14,44,21,12500,22950,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,optima,14,43,8.2,14000,20000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,grand vitara,14,43,10,13000,48500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,geely,tugella,14,43,24.3,47500,68750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,sorento,14,39,16.8,17500,66750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,santa fe,14,39,13.4,20000,60500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,3 series,14,38,26.4,26875,99000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,infiniti,qx80,13,44,37.8,52750,300500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,explorer,13,43,20.1,26000,49000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,urvan,13,42,13.2,23000,38000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,x70 plus,13,42,16.1,53000,69000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,q7,13,41,20.5,30000,85750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,raize,13,38,14.5,40500,49000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bestune,t77,13,38,32.8,39000,41999,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,q8,13,27,45.3,149000,322500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,tucson,12,50,11.2,30000,75000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,defender,12,44,25.1,226749,433000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,porsche,macan,12,40,24.9,58750,122250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,figo,12,38,28.1,8000,15500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,ciaz,12,30,21.2,22125,29375,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lamborghini,urus,12,28,21.9,631250,914750,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,baleno,12,24,16.1,33250,36000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gmc,acadia,12,24,21.4,23125,83500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,corvette,12,21,31.4,110000,290000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,touareg,11,42,20.4,22000,51500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,elantra,11,38,8.4,21250,44000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,tundra,11,38,22.4,60000,95000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,sonet,11,36,13.5,34750,49995,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bentley,bentayga,11,34,35.5,169250,253750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,g700,11,34,17.5,171250,203500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,xpander,11,32,12.3,39275,54250,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,4 series,10,38,17,43250,118000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,eclipse cross,10,36,24,39375,61875,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,passat,10,33,20.3,13500,26000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,x1,10,30,48,45750,116000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,baic,bj40,10,29,12.1,75000,105000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,genesis,gv70,10,26,32,139000,195000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,hs,10,26,25.4,35000,54750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,golf gti,10,24,21.4,22750,82750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,a6,10,20,25.1,23000,52000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,tiggo 4 pro,10,16,18,34750,39000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,supra,10,12,46.5,160750,216750,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,es 350,9,41,11.1,22000,64000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,tiguan,9,37,33.3,25000,64900,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,suburban,9,36,19.5,39500,75000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,urban cruiser,9,31,11.1,59500,71750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,teramont,9,31,41,65000,133450,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,carnival,9,27,12.4,30625,78250,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,cls,9,23,25.8,29500,82000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,territory,9,23,19,62875,81000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,maserati,levante,9,19,27.3,78000,135000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,nativa,9,17,21.5,7500,10000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,icaur,v27,9,17,17.6,125000,135000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,nx 300,9,17,22,63500,77500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,juke,8,32,9.4,17250,24250,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,lx 470,8,32,17.4,21750,35000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,traverse,8,27,17,11000,31750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,veloz,8,27,24.2,51250,62500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,soul,8,26,10.1,13125,25250,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,cruze,8,25,10.1,8500,11800,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,expedition,8,24,16.2,17750,62750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,groove,8,24,24.3,29000,36000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,coaster,8,23,36.4,125000,155000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,micra,8,23,10.1,10000,15000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,porsche,panamera,8,20,32.3,50000,140250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,x3,8,18,31,40000,128000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,byd,ti7,8,17,16.2,145000,165000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,focus,8,17,11.3,8500,17000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volvo,xc 60,8,17,34.2,24300,109000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,sonic,8,15,19.1,6500,8375,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,palisade,8,11,18.8,124948,157000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,malibu,7,38,21,10000,26500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gmc,terrain,7,31,19.7,15250,36500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,geely,gx3,7,31,40.5,34995,41000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,jetta,7,30,17.6,10500,23750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,bronco,7,24,16.5,167499,275500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,camaro,7,24,18.3,37500,66750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,geely,monjaro,7,22,30.6,69000,89000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,trailblazer,7,22,21.3,9000,32250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,innova,7,21,14.5,23700,58000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,changan,cs 35 plus,7,21,19.3,31000,45000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,gl,7,21,27,25000,59500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,escape,7,21,11.3,9800,19000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,one,7,17,23.1,49500,68900,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,fiat,500,7,17,24.2,30995,45000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,tiggo 8 pro max,7,17,40.5,48000,79900,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,fronx,7,17,26.5,43000,45000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,infiniti,qx50,7,16,56,30000,101250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,infiniti,qx70,7,16,9,32500,39000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,a4,7,13,14.3,21000,32000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,trax,7,13,14.3,15250,25375,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,xforce,7,12,,62750,69900,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gac,emkoo,7,12,19.9,43746,47175,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,ranger,6,30,14.3,29750,174500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gmc,sierra 2500,6,28,23,45000,132500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,baw,212,6,28,23.6,83750,95000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gac,gs3,6,27,14.8,25500,33000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,aveo,6,26,25.5,8100,15250,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,tesla,model y,6,25,20.4,136000,175000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bentley,flying spur,6,22,40.8,93750,145500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,a3,6,22,35,26300,84250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jaguar,f pace,6,21,51.4,48000,141500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,vitara,6,21,15.4,23125,36500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,hr v,6,20,14.1,35000,64000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,k5,6,20,5.4,33375,62000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,tesla,model 3,6,19,39.9,122000,153500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,spark,6,19,14.6,12000,17000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,aurion,6,19,8.4,14000,32500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,6 series,6,18,11.2,34625,50875,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,sx4,6,17,12,8000,12000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,rolls-royce,ghost,6,17,45.4,247250,440250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,t roc,6,16,21.8,53250,71000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,tiggo 8 pro,6,16,19.2,40250,52500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,exeed,lx,6,15,38.2,43500,51000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jaguar,xf,6,15,27,21000,49000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,maxus,t60,6,14,16.8,27000,29750,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,dongfeng,shine,6,14,44.9,39900,42975,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hummer,h3,6,14,28.9,12000,19000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,porsche,cayman,6,13,8.6,59000,155000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,sonata,6,13,27.4,27000,59000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bestune,t33,6,12,12.3,24000,27250,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,gle coupe,6,12,21.6,258500,427500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,equinox,6,11,14,24500,28000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,golf r,6,11,44.1,69000,132000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,maserati,ghibli,6,11,52.4,64000,108500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,is 350,6,9,15.1,49000,70000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,avatr,11,6,8,37.2,144250,165000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,edge,5,24,15.3,14000,22500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,odyssey,5,23,19.1,23500,35500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,qashqai,5,21,12.2,10000,15000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,gx 460,5,20,14.2,50250,62250,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,x2,5,17,15.4,57500,135000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,veloster,5,17,8.5,21000,45000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,galant,5,16,9.8,7500,9750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,lx 700h,5,15,10.4,457000,531500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,x50,5,15,16.5,41500,48000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hongqi,hs5,5,14,51.4,55500,85000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,blazer,5,12,22.9,6425,66000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gmc,canyon,5,11,26.4,149000,190000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,sl,5,11,45.9,80500,103500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,exeed,rx,5,11,28.4,71500,92500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,subaru,forester,5,11,15.4,17500,72000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,cadillac,srx,5,11,48.1,7500,22500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,infiniti,fx 35,5,10,54.6,9250,19125,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,maxus,d90,5,10,45.7,36250,61000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,porsche,boxster,5,10,33.2,76500,188750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,telluride,5,10,55.3,65000,103175,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,discovery sport,5,9,54.3,28000,39000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gac,empow,5,9,6.6,37000,55000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,changan,uni k,4,22,24.9,67250,75000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,genesis,gv80,4,22,27,144000,212000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,3,4,22,27.9,30995,33995,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jeep,compass,4,21,24.1,22000,32000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,changan,alsvin,4,21,19.8,13000,29000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,ertiga,4,20,7.8,19000,24125,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,dodge,durango,4,18,20.1,17500,53500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,q3,4,18,43,35000,92425,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mini,countryman,4,17,36.1,69000,99000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,geely,starray,4,16,20,62996,75000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gac,gs8,4,15,19.4,42000,65000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,gt,4,15,29.6,279950,399500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,exeed,txl,4,15,20.6,49000,55000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,corolla cross,4,14,12.4,45875,58750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,i10,4,14,5.1,17875,31746,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,dodge,ram 2500,4,13,27.2,79000,165000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,attrage,4,13,13.4,13500,25000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,x70,4,13,21.3,54000,59000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,subaru,xv,4,12,15.2,16250,42750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,z4,4,12,30.1,44750,141500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,taurus,4,12,11.2,21750,34250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,r8,4,11,18.3,180000,392000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,whale,4,11,15.4,64995,69995,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,renault,symbol,4,10,44.1,8000,11000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,renault,fluence,4,10,22.5,7500,9750,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,azera,4,10,6.6,26500,73875,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,h1,4,10,15.5,21375,51750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,gla,4,10,53.4,61500,175590,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,fiat,595,4,9,46.3,54500,60000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chevrolet,impala,4,9,44.9,19500,27500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,fiesta,4,9,6.8,13000,16700,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mazda,cx 30,4,8,18.3,69971,72175,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,avanza,4,8,,14750,22375,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,land cruiser pickup,4,8,18.7,,,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mitsubishi,l200,3,40,16.4,14000,35750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,v class,3,21,45.5,97500,229000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,jetour,x90 plus,3,18,45,60625,75225,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,infiniti,qx60,3,16,39.6,27750,72500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ford,fusion,3,15,9.1,15750,24000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,lr4,3,14,47.6,30000,48749,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,genesis,g80,3,13,69.4,59900,169000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,kona,3,12,9.2,37375,60250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,mohave,3,11,7.4,14000,23500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,gt,3,11,,38000,44950,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,land rover,defender 130,3,10,,216000,326750,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,renault,koleos,3,10,10.1,24750,41250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,ferrari,purosangue,3,10,15.3,1841750,2432500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,honda,jazz,3,10,7.9,7000,11250,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mazda,cx 3,3,9,15,42000,48000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,cmc,veryca,3,9,25.9,16000,37000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,8 series,3,9,84.5,160000,179000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,nx 350,3,9,50.7,143000,159000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,renault,dokker,3,9,6.3,15000,19500,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gac,m8,3,8,,112246,119246,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hongqi,h9,3,8,,84000,121000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,m series,2,19,25,154500,339000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,tiggo 7 pro max,2,16,7.5,48000,58000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mg,6,2,16,17,19000,25500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kia,carens,2,15,15.5,14250,32750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,mercedes-benz,gls,2,15,32.4,75000,429999,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,ls 460,2,15,22.1,24500,68750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,suzuki,celerio,2,14,9.9,6575,9875,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bentley,continental gt,2,13,,140000,385000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,byd,leopard 7,2,12,17.1,143750,158500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,staria,2,11,35.3,78950,129500,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,rox,adamas,2,10,24.4,246250,267000,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,geely,azkarra,2,10,,40250,47750,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,2 series,2,10,17.3,60750,118000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,toyota,previa,2,9,,17000,40000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lynk & co,06,2,8,,59995,66249,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hongqi,hs3,2,8,31.6,54750,60375,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,bmw,xm,2,8,41.4,329000,530000,high,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lincoln,navigator,2,8,,44500,230000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,e tron,2,8,,201250,283675,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,isuzu,d max,2,8,76.7,71000,90500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,audi,a5,2,8,18.8,23125,52250,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gac,emzoom,2,8,18.3,50996,61996,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,tank,300,2,8,,93250,106000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,cadillac,xt5,1,14,16.2,38500,92500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,arrizo 8,1,11,,56250,62925,medium,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,tiggo 7,1,11,11.6,24000,31500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,arrizo 6,1,11,21.2,20000,29000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,fiat,695,1,10,77.2,55000,64250,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,hyundai,venue,1,10,54.5,44996,45000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volvo,xc 90,1,10,,22875,125500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,gac,gs4,1,9,,18000,39500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,is 300,1,9,11.8,13000,17500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,nissan,murano,1,8,,9375,20125,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,cadillac,ats,1,8,,17500,26000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,lexus,nx 200,1,8,24.7,56500,64500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,changan,uni t,1,8,,47000,69625,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chrysler,300,1,8,10.4,22625,41500,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,kaiyi,x7,0,9,51.4,49000,65000,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,volkswagen,golf,0,8,,,,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
-QA,QAR,chery,tiggo 9,0,8,,87750,104650,low,confirmed or likely sold (estimate),2026-12-21T11:46:42.398981+00:00
+QA,QAR,toyota,land cruiser,985,2580,20.2,68000,229000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,patrol,274,819,18.5,39000,115000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,lx 570,157,428,16.4,69500,189950,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gmc,sierra,117,340,18.1,40000,137000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,sunny,111,329,8.5,9000,21000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,corolla,110,308,8.4,17000,36500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,prado,108,329,13.1,50875,121496,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,t2,107,262,18.4,85000,108000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,range rover,105,318,21.4,60000,415000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,camry,97,323,7.8,14000,45000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,pajero,95,304,14.9,23000,45500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,hilux,88,227,10.2,53000,114000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,lx 600,87,229,20.5,379000,450000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,dodge,ram 1500,70,219,20,55000,228500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,defender 110,66,209,21.2,223750,319250,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gmc,yukon,61,160,19.4,22000,148750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,yaris,60,160,13.1,21000,41000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,s class,60,156,20.9,59250,171500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,byd,leopard 5,58,177,25.3,158000,189000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,porsche,cayenne,57,187,23.1,31000,129000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,tank,500,57,179,21.4,136000,164000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,range rover sport,55,177,24.7,49000,139000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,altima,54,145,11.7,9000,21000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,city,52,160,6.5,12500,25000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,x trail,52,135,17.1,25000,63000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jeep,grand cherokee,52,113,23.1,29000,95750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,x5,51,131,21.3,35000,166000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,c class,50,110,22.3,25750,142750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,7 series,48,143,18.5,34250,169250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,silverado,47,118,18.2,45000,123500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mini,cooper,46,140,20.8,35000,78500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,fortuner,46,138,13.1,48000,105000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,tahoe,45,121,16.4,29500,121000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,jimny,44,96,19.1,46500,69000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jeep,wrangler,43,150,21.5,35000,125000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,tank,700,43,132,17.3,189000,217000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,x6,43,114,20.3,45000,155000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,accord,42,142,10.4,9000,23500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,civic,40,127,9.6,9000,21900,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,lancer,39,124,8.9,7250,17750,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,fj cruiser,38,101,19.2,39000,65000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,pathfinder,37,121,21.5,11000,26625,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,e class,37,109,24.3,29000,95000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,cadillac,escalade,37,108,15.2,49750,261250,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,accent,37,86,8.1,14850,28375,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,f 150,36,93,19.7,34999,125000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,rox,01,35,92,21,199250,237250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,xterra,34,92,18.8,17875,63750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,cerato,34,85,13.9,13000,20000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,pickup,33,100,8.6,11000,18750,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,outlander,33,99,24.4,25750,69498,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,zs,33,92,24.1,30000,44996,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,picanto,33,87,11.1,12500,21500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,mustang,33,80,22.8,46000,100500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,dodge,charger,32,69,20.2,29000,69000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,sportage,31,113,14.8,25000,56000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,rio,31,104,6.4,11000,16000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,cr v,31,97,9.5,15000,38000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,sequoia,30,78,24.9,32250,49000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,land cruiser lx,28,95,87.9,97500,195500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,creta,28,65,19.1,33675,51500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,raptor,27,97,17.5,60000,165000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,g class,27,95,24,248000,774000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,rav4,27,92,11,38125,82996,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,patrol super safari,27,61,22.3,93750,183500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,geely,coolray,26,83,22.9,34000,48000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,x4,26,74,19.2,57000,139000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,gle,25,75,43,109000,299590,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,cla,25,56,24,62750,179750,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,captiva,24,69,36.4,22875,48995,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,patrol safari,24,61,21,79000,175000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,5 series,24,57,17.5,19800,69500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,glc,23,55,42.3,101000,232000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,dashing,22,60,12.7,53500,65000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,asx,21,69,11.7,28000,43500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,byd,leopard 8,21,63,18.1,216500,249000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,rx 350,21,62,20.3,35000,105500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,pilot,21,56,14.5,22375,62875,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,swift,20,67,10.1,10500,27625,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,range rover velar,20,63,27,74000,99000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,5,20,51,12.4,17750,29995,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jeep,cherokee,20,45,27.1,15000,43000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,sentra,19,81,13.2,9725,16000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,renault,duster,19,49,19.1,8750,17750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,tiggo 7 pro,19,38,12.2,35000,48000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,haval,h9,18,55,17.4,112000,129000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,range rover evoque,18,52,28.6,32000,75000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mazda,3,18,52,10.4,11000,26250,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,t1,18,42,12.5,82000,90000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,seltos,18,39,12,32000,60000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,rx 8,18,35,16.6,39500,52750,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,avalon,17,59,9.4,22000,36000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,ml,17,54,31.9,30000,48000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,x7,17,48,15.8,123000,261224,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mazda,cx 5,17,46,22.3,40000,84125,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,armada,17,45,16.4,10950,25000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,q5,17,43,22.4,34750,112000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mazda,cx 9,17,41,19.1,17625,34250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,kicks,16,55,21,26250,43999,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,porsche,911,16,50,34.6,389250,782500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,a class,16,50,26.6,58000,144999,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,haval,v7,16,39,20.4,92000,103000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,rx 5,16,34,35.2,27500,43875,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,defender 90,16,33,19.5,185000,239000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,pegas,15,65,14.3,18500,27000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,dzire,15,53,9,15375,27250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,geely,emgrand,15,52,17.2,31000,37000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,montero sport,15,52,19.6,48250,76249,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,maxima,15,45,11.2,12000,28875,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,sorento,15,40,16.4,17750,66625,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,a8,15,38,34.6,48250,128000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,santa fe,15,38,14.2,20000,58750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bestune,b70,15,27,13.5,44000,49000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,tiida,14,64,12.2,7925,12500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,dodge,challenger,14,55,15.1,33500,78000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,rush,14,54,7.1,28000,39900,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,navara,14,46,16.4,20125,31500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,hiace,14,45,10.4,32500,79000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,infiniti,qx80,14,45,37.6,49000,299000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,ecosport,14,43,20.5,12500,22675,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,optima,14,43,8.2,14000,20000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,q7,14,42,21,30000,85000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,3 series,14,38,26.4,26875,99000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,defender,13,45,23.1,229000,429000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,geely,tugella,13,43,24.3,47500,68750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,explorer,13,43,20.1,26000,49000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,urvan,13,42,13.2,23000,38000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,x70 plus,13,41,16.9,52750,69000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bestune,t77,13,38,32.8,39000,41999,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,raize,13,37,13.7,39000,49000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lamborghini,urus,13,29,22.4,635000,900000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,q8,13,27,45.3,149000,322500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,tucson,12,49,11.6,29750,75000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,tundra,12,39,22.9,59000,95000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,porsche,macan,12,38,25.4,60500,126750,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,g700,12,35,18,172500,202000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,ciaz,12,32,21.2,22375,30124,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,baleno,12,24,16.1,33250,36000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gmc,acadia,12,24,21.4,23125,83500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,corvette,12,21,31.4,110000,290000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mazda,6,11,47,8.3,26500,50000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,grand vitara,11,43,10,13000,48500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,4 series,11,39,17.1,43500,124500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,figo,11,38,28.1,8000,15500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,eclipse cross,11,36,24,39375,61875,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,xpander,11,30,12,38425,54750,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,x1,11,29,37.8,47500,117000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,hs,11,27,17.7,35000,54500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,supra,11,13,37.1,162000,245000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,touareg,10,42,20.4,22000,51500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,elantra,10,38,8.4,21250,44000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,sonet,10,35,13.4,34500,49995,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bentley,bentayga,10,34,35.5,169250,253750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,passat,10,33,20.3,13500,26000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,urban cruiser,10,30,11.1,59250,71750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,baic,bj40,10,29,12.1,75000,105000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,genesis,gv70,10,25,29,137750,196000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,golf gti,10,24,21.4,22750,82750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,a6,10,20,25.1,23000,52000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,tiggo 4 pro,10,16,18,34750,39000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,es 350,9,40,10.5,21750,64250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,suburban,9,36,19.5,39500,75000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,tiguan,9,34,33.3,25000,64900,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,lx 470,9,32,17.6,21750,35000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,teramont,9,31,41,65000,133450,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,carnival,9,26,12.4,33250,81500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,expedition,9,25,17.3,18000,58000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,territory,9,23,19,62875,81000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,maserati,levante,9,19,27.3,78000,135000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,icaur,v27,9,17,17.6,125000,135000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,nx 300,9,17,22,63500,77500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,juke,8,32,9.4,17250,24250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,traverse,8,27,17,11000,31750,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,veloz,8,26,23.8,51750,62750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,soul,8,25,10.3,13000,24500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,micra,8,23,10.1,10000,15000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,groove,8,23,20.2,28500,36500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,cls,8,23,25.8,29500,82000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,coaster,8,22,36.4,125000,155000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,porsche,panamera,8,20,32.3,50000,140250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,x3,8,18,31,40000,128000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,infiniti,qx70,8,17,10.6,31000,39000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volvo,xc 60,8,17,34.2,24300,109000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,byd,ti7,8,17,16.2,145000,165000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,nativa,8,17,21.5,7500,10000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,focus,8,16,10.7,9000,17000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,sonic,8,15,19.1,6500,8375,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,palisade,8,11,18.8,124948,157000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,malibu,7,38,21,10000,26500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,geely,gx3,7,31,40.5,34995,41000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,cruze,7,25,10.1,8500,11800,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,camaro,7,24,18.3,37500,66750,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,bronco,7,23,18.4,164999,276000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,geely,monjaro,7,22,30.6,69000,89000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,trailblazer,7,22,21.3,9000,32250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,gl,7,21,27,25000,59500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,innova,7,21,14.5,23700,58000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,changan,cs 35 plus,7,21,19.3,31000,45000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jaguar,f pace,7,21,32.9,48000,141500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,escape,7,21,11.3,9800,19000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,tiggo 8 pro max,7,18,37,48000,78650,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,one,7,17,23.1,49500,68900,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,fiat,500,7,17,24.2,30995,45000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,fronx,7,17,26.5,43000,45000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,infiniti,qx50,7,16,56,30000,101250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,trax,7,13,14.3,15250,25375,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,a4,7,12,17.2,20750,38750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gac,emkoo,7,12,19.9,43746,47175,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,xforce,7,11,,62500,69400,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gmc,terrain,6,31,19.7,15250,36500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,jetta,6,30,17.6,10500,23750,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,ranger,6,30,14.3,29750,174500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gac,gs3,6,27,14.8,25500,33000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,aveo,6,26,25.5,8100,15250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,tesla,model y,6,24,22.3,139000,175000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,a3,6,22,35,26300,84250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,hr v,6,20,14.1,35000,64000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,tesla,model 3,6,19,39.9,122000,153500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,k5,6,19,6,34250,63000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,aurion,6,19,8.4,14000,32500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,vitara,6,19,16.4,22375,37500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,spark,6,18,14,11500,17500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,6 series,6,18,11.2,34625,50875,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,sx4,6,17,12,8000,12000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,tiggo 8 pro,6,16,19.2,40250,52500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,rolls-royce,ghost,6,16,34.7,244500,458500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hummer,h3,6,14,28.9,12000,19000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,maxus,t60,6,13,16.6,27000,29000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,t roc,6,13,21.8,55000,69900,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,sonata,6,13,27.4,27000,59000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bestune,t33,6,12,12.3,24000,27250,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,porsche,cayman,6,12,7.7,59000,147500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,maserati,ghibli,6,11,52.4,64000,108500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,equinox,6,11,14,24500,28000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,golf r,6,11,44.1,69000,132000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,avatr,11,6,8,37.2,144250,165000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,maserati,quattroporte,6,8,,47750,60750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,baw,212,5,28,23.6,83750,95000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gmc,sierra 2500,5,28,23,45000,132500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,edge,5,24,15.3,14000,22500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,changan,uni k,5,23,23.2,67500,75000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,3,5,23,28.3,30995,33995,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,odyssey,5,23,19.1,23500,35500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bentley,flying spur,5,22,40.8,93750,145500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,qashqai,5,21,12.2,10000,15000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,gx 460,5,19,14.2,48500,62500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,x2,5,17,15.4,57500,135000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,veloster,5,16,8.5,21000,39000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,exeed,txl,5,16,23,49000,54000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,lx 700h,5,15,10.4,457000,531500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,exeed,lx,5,15,38.2,43500,51000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jaguar,xf,5,15,27,21000,49000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,galant,5,15,10.2,7500,9875,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hongqi,hs5,5,14,51.4,55500,85000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,dongfeng,shine,5,14,44.9,39900,42975,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,gle coupe,5,13,29.3,265000,441999,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,blazer,5,12,22.9,6425,66000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,subaru,forester,5,11,15.4,17500,72000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gmc,canyon,5,11,26.4,149000,190000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,exeed,rx,5,11,28.4,71500,92500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,sl,5,11,45.9,80500,103500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,cadillac,srx,5,11,48.1,7500,22500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,infiniti,fx 35,5,10,54.6,9250,19125,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,telluride,5,10,55.3,65000,103175,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,maxus,d90,5,10,45.7,36250,61000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,discovery sport,5,9,54.3,28000,39000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,is 350,5,9,15.1,49000,70000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gac,empow,5,9,6.6,37000,55000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,land cruiser pickup,5,9,18.5,71000,89000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,l200,4,41,16.5,13000,35625,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,genesis,gv80,4,22,27,144000,212000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jeep,compass,4,20,25.5,21750,30500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,changan,alsvin,4,18,16.5,13375,29000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,q3,4,18,43,35000,92425,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,dodge,durango,4,18,20.1,17500,53500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mini,countryman,4,17,36.1,69000,99000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gac,gs8,4,15,19.4,42000,65000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,x50,4,15,16.5,41500,48000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,geely,starray,4,15,20,62500,75000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,gt,4,14,27.3,277425,399750,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,i10,4,14,5.1,17875,31746,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,corolla cross,4,14,12.4,45875,58750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mitsubishi,attrage,4,13,13.4,13500,25000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,dodge,ram 2500,4,13,27.2,79000,165000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,z4,4,12,30.1,44750,141500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,subaru,xv,4,12,15.2,16250,42750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,gt,4,12,,38000,44925,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,x70,4,12,21.3,53500,60250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,r8,4,11,18.3,180000,392000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,porsche,boxster,4,10,33.2,76500,188750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,whale,4,10,16.5,65996,69995,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,renault,symbol,4,10,44.1,8000,11000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,renault,fluence,4,10,22.5,7500,9750,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,azera,4,10,6.6,26500,73875,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mazda,cx 3,4,10,14.7,36750,47500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,h1,4,10,15.5,21375,51750,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,fiesta,4,9,6.8,13000,16700,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chevrolet,impala,4,9,44.9,19500,27500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,gla,4,9,53.4,59000,175590,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,fiat,595,4,9,46.3,54500,60000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mazda,cx 30,4,8,18.3,69971,72175,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,avanza,4,8,,14750,22375,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,v class,3,21,45.5,97500,229000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,m series,3,20,27.7,156750,341500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,jetour,x90 plus,3,18,45,60625,75225,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,fusion,3,16,10.7,15000,24000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,infiniti,qx60,3,15,39.6,27500,49250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,arrizo 8,3,13,,56750,64650,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,genesis,g80,3,13,69.4,59900,169000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,kona,3,12,9.2,37375,60250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ford,taurus,3,12,11.2,21750,34250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,mohave,3,11,7.4,14000,23500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,geely,azkarra,3,11,,41500,47500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,venue,3,11,57.9,39000,45000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,nx 350,3,10,39.4,143250,158750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,renault,koleos,3,10,10.1,24750,41250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,ferrari,purosangue,3,10,15.3,1841750,2432500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,defender 130,3,10,,216000,326750,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,honda,jazz,3,10,7.9,7000,11250,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,renault,dokker,3,9,6.3,15000,19500,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,cmc,veryca,3,9,25.9,16000,37000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,8 series,3,9,84.5,160000,179000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,audi,e tron,3,9,50.3,190000,279900,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,tank,300,3,9,6.6,93250,106000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gac,m8,3,8,,112246,119246,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,ertiga,2,19,7.2,19000,24250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mg,6,2,16,17,19000,25500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,tiggo 7 pro max,2,16,7.5,48000,58000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,mercedes-benz,gls,2,14,32.4,76000,429999,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,ls 460,2,14,18.7,24250,69125,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,suzuki,celerio,2,14,9.9,6575,9875,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,land rover,lr4,2,13,46.7,29000,49999,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,byd,leopard 7,2,12,17.1,143750,158500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,hyundai,staria,2,11,35.3,78950,129500,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bentley,continental gt,2,11,,132500,432500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,rox,adamas,2,10,24.4,246250,267000,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,toyota,previa,2,9,,17000,40000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,xm,2,8,41.4,329000,530000,high,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,bmw,2 series,2,8,,75000,131500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,isuzu,d max,2,8,76.7,71000,90500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gac,emzoom,2,8,18.3,50996,61996,medium,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lincoln,navigator,2,8,,44500,230000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kia,carens,1,15,15.5,14250,32750,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,cadillac,xt5,1,14,16.2,38500,92500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,arrizo 6,1,11,21.2,20000,29000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,tiggo 7,1,11,11.6,24000,31500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volvo,xc 90,1,10,,22875,125500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,fiat,695,1,10,77.2,55000,64250,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,is 300,1,9,11.8,13000,17500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,gac,gs4,1,9,,18000,39500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,changan,uni t,1,8,,47000,69625,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chrysler,300,1,8,10.4,22625,41500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,nissan,murano,1,8,,9375,20125,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,lexus,nx 200,1,8,24.7,56500,64500,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,cadillac,ats,1,8,,17500,26000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,chery,tiggo 9,0,8,,87750,104650,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,volkswagen,golf,0,8,,,,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
+QA,QAR,kaiyi,x7,0,8,52,49750,65000,low,confirmed or likely sold (estimate),2026-12-22T02:07:46.988357+00:00
 # Source: GCC Car Deals best-selling used cars - https://gcccardeals.com/en-qa/insights/best-selling-cars - Please credit GCC Car Deals and link to the source page when you quote these figures.,,,,,,,,,,,

@@ -49,7 +49,7 @@
     },
     {
       "path": "data/gcc-3-year-depreciation.csv",
-      "description": "3-Year Used-Car Asking-Price Drop Index (2025 vs 2022) across Top 10 GCC models plus 2 budget sedans in SA, AE, and QA (DOI: 10.5281/zenodo.25419764)."
+      "description": "How much less a 2022 car asks than a 2025 car of the same model, for every model with at least 10 cars of each year in SA, AE and QA (edition 2, 2026-12-22)."
     },
     {
       "path": "openapi.json",

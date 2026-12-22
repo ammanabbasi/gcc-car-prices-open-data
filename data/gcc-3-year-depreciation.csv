@@ -1,36 +1,94 @@
-Group,Make,Model,Segment,Generation Redesign,GCC Avg Drop (%),Market,Currency,Listings 2025,Median Ask 2025,Median Km 2025,Listings 2022,Median Ask 2022,Median Km 2022,3-Year Drop 2025->2022 (%),Observed Date
-top_10_gcc,toyota,land cruiser,full_size_suv,false,21.5,SA,SAR,181,276000,30500,38,213500,114000,22.6,2026-12-19
-top_10_gcc,toyota,land cruiser,full_size_suv,false,21.5,AE,AED,381,289999,29446,208,217000,38000,25.2,2026-12-19
-top_10_gcc,toyota,land cruiser,full_size_suv,false,21.5,QA,QAR,352,239000,32000,256,199000,124500,16.7,2026-12-19
-top_10_gcc,toyota,fortuner,mid_suv,false,22.4,SA,SAR,104,117000,23540,49,97000,140000,17.1,2026-12-19
-top_10_gcc,toyota,fortuner,mid_suv,false,22.4,AE,AED,86,120000,32703,58,89750,67303,25.2,2026-12-19
-top_10_gcc,toyota,fortuner,mid_suv,false,22.4,QA,QAR,25,120000,18500,12,90000,131000,25,2026-12-19
-top_10_gcc,hyundai,tucson,compact_suv,false,22.7,SA,SAR,216,93000,26000,48,68450,123000,26.4,2026-12-19
-top_10_gcc,hyundai,tucson,compact_suv,false,22.7,AE,AED,57,75999,40304,64,61950,55000,18.5,2026-12-19
-top_10_gcc,hyundai,tucson,compact_suv,false,22.7,QA,QAR,16,89950,26000,12,69000,74600,23.3,2026-12-19
-top_10_gcc,lexus,lx 600,luxury_suv,false,23.1,SA,SAR,88,520000,16000,11,385000,126000,26,2026-12-19
-top_10_gcc,lexus,lx 600,luxury_suv,false,23.1,AE,AED,31,498000,25000,15,370000,77000,25.7,2026-12-19
-top_10_gcc,lexus,lx 600,luxury_suv,false,23.1,QA,QAR,65,458000,30000,51,377000,69000,17.7,2026-12-19
-top_10_gcc,toyota,corolla,compact_sedan,false,28.7,SA,SAR,115,71000,47000,141,50000,119000,29.6,2026-12-19
-top_10_gcc,toyota,corolla,compact_sedan,false,28.7,AE,AED,25,63000,1700,39,45500,74000,27.8,2026-12-19
-top_10_gcc,toyota,corolla,compact_sedan,false,28.7,QA,QAR,22,63000,21000,14,45000,143766,28.6,2026-12-19
-top_10_gcc,gmc,sierra,pickup,false,29.1,SA,SAR,23,198000,15000,21,144000,112000,27.3,2026-12-19
-top_10_gcc,gmc,sierra,pickup,false,29.1,AE,AED,22,172000,30000,49,130000,77000,24.4,2026-12-19
-top_10_gcc,gmc,sierra,pickup,false,29.1,QA,QAR,19,210000,34000,34,135000,83500,35.7,2026-12-19
-top_10_gcc,toyota,prado,mid_suv,true,29.3,SA,SAR,21,205000,50000,35,145000,99000,29.3,2026-12-19
-top_10_gcc,toyota,prado,mid_suv,true,29.3,AE,AED,250,210000,19038,111,135000,41291,35.7,2026-12-19
-top_10_gcc,toyota,prado,mid_suv,true,29.3,QA,QAR,20,167500,23950,27,129000,86000,23,2026-12-19
-top_10_gcc,toyota,hilux,pickup,false,33.2,SA,SAR,128,120000,38000,43,82000,187000,31.7,2026-12-19
-top_10_gcc,toyota,hilux,pickup,false,33.2,AE,AED,290,115000,42272,45,81000,85059,29.6,2026-12-19
-top_10_gcc,toyota,hilux,pickup,false,33.2,QA,QAR,90,123000,21000,91,76000,86000,38.2,2026-12-19
-top_10_gcc,toyota,camry,mid_sedan,true,37.5,SA,SAR,302,107731,53000,101,80000,134000,25.7,2026-12-19
-top_10_gcc,toyota,camry,mid_sedan,true,37.5,AE,AED,63,109999,35136,20,75000,105459,31.8,2026-12-19
-top_10_gcc,toyota,camry,mid_sedan,true,37.5,QA,QAR,19,100000,31000,31,45000,283000,55,2026-12-19
-top_10_gcc,nissan,patrol,full_size_suv,true,46.6,SA,SAR,46,290000,38000,35,183000,121000,36.9,2026-12-19
-top_10_gcc,nissan,patrol,full_size_suv,true,46.6,AE,AED,99,299750,43240,129,168000,87000,44,2026-12-19
-top_10_gcc,nissan,patrol,full_size_suv,true,46.6,QA,QAR,128,309000,17000,23,127000,78121,58.9,2026-12-19
-budget_sedan_spotlight,hyundai,accent,budget_sedan,true,34.8,SA,SAR,261,52800,79000,88,35750,158000,32.3,2026-12-19
-budget_sedan_spotlight,hyundai,accent,budget_sedan,true,34.8,AE,AED,19,47900,61477,15,29999,81000,37.4,2026-12-19
-budget_sedan_spotlight,nissan,sunny,budget_sedan,false,34.8,SA,SAR,27,47500,32600,136,28250,150000,40.5,2026-12-19
-budget_sedan_spotlight,nissan,sunny,budget_sedan,false,34.8,AE,AED,18,36650,21527,67,26000,78000,29.1,2026-12-19
+Country,Make,Model,Name,Drop Over 3 Years (%),Low (%),High (%),Currency,Price 2025,Price 2022 Same Trim,Cars 2025,Cars 2022,Median Km 2025,Median Km 2022,Biggest Step Before Model Year,Checked Date
+SA,hyundai,elantra,Hyundai Elantra,11.7,9,15,SAR,61000,53800,126,76,52000,108000,,2026-12-22
+SA,mazda,6,Mazda 6,18.3,15,22,SAR,82000,67000,46,46,53000,85000,,2026-12-22
+SA,toyota,rav4,Toyota RAV4,18.7,17,22,SAR,107000,87000,70,49,23000,107000,,2026-12-22
+SA,toyota,camry,Toyota Camry,19.2,17,20,SAR,102000,82400,151,73,45000,111000,,2026-12-22
+SA,toyota,fortuner,Toyota Fortuner,19.6,17,24,SAR,115500,92900,52,41,27000,124000,,2026-12-22
+SA,toyota,land cruiser,Toyota Land Cruiser,20.1,17,31,SAR,276500,220800,88,29,26000,91000,,2026-12-22
+SA,hyundai,tucson,Hyundai Tucson,20.5,19,24,SAR,87000,69200,36,36,25000,110000,,2026-12-22
+SA,lexus,lx 600,Lexus LX 600,20.6,19,24,SAR,487500,387100,45,11,15000,126000,,2026-12-22
+SA,kia,pegas,Kia Pegas,20.8,16,25,SAR,36000,28500,65,33,34000,120000,,2026-12-22
+SA,kia,sportage,Kia Sportage,21.1,18,28,SAR,75000,59200,68,23,54000,118000,,2026-12-22
+SA,bmw,4 series,BMW 4 Series,21.2,18,29,SAR,210500,165900,33,14,24000,53000,2023,2026-12-22
+SA,haval,jolion,Haval Jolion,21.5,18,26,SAR,49800,39100,50,16,55000,108000,,2026-12-22
+SA,mercedes-benz,c class,Mercedes-Benz C Class,22.8,18,26,SAR,178000,137400,53,31,11000,46000,,2026-12-22
+SA,mercedes-benz,g class,Mercedes-Benz G Class,23.3,20,29,SAR,843900,646900,19,23,16000,59000,,2026-12-22
+SA,mg,5,MG 5,23.9,21,27,SAR,35000,26600,35,49,24000,108000,,2026-12-22
+SA,toyota,corolla,Toyota Corolla,24.5,19,26,SAR,69000,52100,46,95,41000,103000,,2026-12-22
+SA,hyundai,staria,Hyundai Staria,25.5,21,29,SAR,122500,91200,16,21,26000,117000,2025,2026-12-22
+SA,hyundai,sonata,Hyundai Sonata,25.7,23,28,SAR,87800,65200,44,36,45000,115000,,2026-12-22
+SA,suzuki,dzire,Suzuki Dzire,26.6,23,32,SAR,36500,26800,34,10,37000,102000,,2026-12-22
+SA,honda,accord,Honda Accord,26.7,20,33,SAR,105000,76900,13,37,22000,115000,,2026-12-22
+SA,ford,taurus,Ford Taurus,26.7,23,33,SAR,109500,80300,82,17,52000,162000,,2026-12-22
+SA,hyundai,accent,Hyundai Accent,27.4,24,29,SAR,50000,36300,79,58,54000,129000,,2026-12-22
+SA,lexus,rx 350,Lexus RX 350,28.6,22,32,SAR,247300,176600,32,11,10000,98000,,2026-12-22
+SA,hyundai,creta,Hyundai Creta,28.9,20,30,SAR,69000,49100,17,11,25000,97000,,2026-12-22
+SA,mercedes-benz,gle,Mercedes-Benz GLE,30.2,26,36,SAR,325000,226700,27,24,16000,78000,2025,2026-12-22
+SA,nissan,x trail,Nissan X-Trail,30.2,25,36,SAR,98000,68400,61,12,23000,89000,,2026-12-22
+SA,mercedes-benz,e class,Mercedes-Benz E Class,30.8,26,34,SAR,225000,155700,206,95,14000,69000,,2026-12-22
+SA,ford,explorer,Ford Explorer,31,25,38,SAR,159800,110300,11,18,27000,72000,2024,2026-12-22
+SA,chevrolet,tahoe,Chevrolet Tahoe,31.5,28,36,SAR,212000,145300,17,53,16000,111000,,2026-12-22
+SA,chevrolet,captiva,Chevrolet Captiva,32.3,27,34,SAR,55000,37300,23,37,34000,92000,,2026-12-22
+SA,isuzu,d max,Isuzu D-Max,32.4,28,40,SAR,127000,85800,37,25,47000,148000,,2026-12-22
+SA,bmw,5 series,BMW 5 Series,33.6,29,37,SAR,210500,139700,168,20,18000,81000,,2026-12-22
+SA,land rover,defender,Land Rover Defender,33.9,29,39,SAR,327500,216500,52,17,19000,99000,,2026-12-22
+SA,gmc,sierra,GMC Sierra,34.6,29,41,SAR,235000,153700,13,18,12000,110000,,2026-12-22
+SA,mercedes-benz,s class,Mercedes-Benz S Class,35.2,32,41,SAR,421500,273100,21,90,11000,62000,,2026-12-22
+SA,kia,k8,Kia K8,36.6,30,41,SAR,141000,89300,12,120,21000,102000,,2026-12-22
+SA,genesis,g80,Genesis G80,37.6,34,40,SAR,188000,117300,61,77,24000,109000,2025,2026-12-22
+SA,gmc,yukon,GMC Yukon,38.3,35,43,SAR,275000,169600,25,29,13000,109000,,2026-12-22
+SA,genesis,gv80,Genesis GV80,38.7,33,45,SAR,234000,143500,19,34,18000,99000,,2026-12-22
+SA,mercedes-benz,glc,Mercedes-Benz GLC,39.4,34,45,SAR,233200,141300,30,18,11000,71000,,2026-12-22
+SA,nissan,patrol,Nissan Patrol,39.9,35,42,SAR,295000,177300,22,24,26000,77000,2025,2026-12-22
+SA,hyundai,azera,Hyundai Azera,40.3,35,43,SAR,137000,81800,50,70,25000,109000,,2026-12-22
+SA,bmw,7 series,BMW 7 Series,40.6,35,48,SAR,383600,228000,41,22,19000,93000,,2026-12-22
+AE,toyota,fortuner,Toyota Fortuner,18.8,16,21,AED,110000,89300,15,53,30000,67000,,2026-12-22
+AE,nissan,xterra,Nissan Xterra,19.4,16,26,AED,88000,70900,11,21,23000,69000,,2026-12-22
+AE,lexus,lx 600,Lexus LX 600,21.6,16,25,AED,477000,374100,11,12,25000,82000,,2026-12-22
+AE,toyota,land cruiser,Toyota Land Cruiser,22.4,21,25,AED,257000,199400,89,186,29000,37000,,2026-12-22
+AE,suzuki,jimny,Suzuki Jimny,22.9,20,30,AED,73000,56300,25,10,36000,85000,,2026-12-22
+AE,toyota,hilux,Toyota Hilux,24,20,27,AED,108000,82100,50,24,39000,49000,,2026-12-22
+AE,jeep,wrangler,Jeep Wrangler,25.4,22,29,AED,159900,119300,30,36,17000,61000,,2026-12-22
+AE,mercedes-benz,cla,Mercedes-Benz CLA,25.4,20,31,AED,157000,117200,12,18,22000,68000,,2026-12-22
+AE,hyundai,tucson,Hyundai Tucson,27.9,23,36,AED,76000,54800,23,23,31000,55000,,2026-12-22
+AE,bmw,4 series,BMW 4 Series,28.9,22,33,AED,238900,169800,28,18,27000,60000,2024,2026-12-22
+AE,chevrolet,captiva,Chevrolet Captiva,29.8,25,36,AED,50000,35100,21,32,37000,93000,2024,2026-12-22
+AE,porsche,911,Porsche 911,30.3,22,34,AED,782000,545200,28,22,10000,39000,,2026-12-22
+AE,mercedes-benz,c class,Mercedes-Benz C Class,30.4,25,36,AED,179700,125100,14,28,19000,63000,,2026-12-22
+AE,hyundai,accent,Hyundai Accent,31.6,24,37,AED,48000,32800,12,15,55000,106000,,2026-12-22
+AE,mercedes-benz,g class,Mercedes-Benz G Class,32.4,30,35,AED,920000,621600,43,52,18000,58000,2025,2026-12-22
+AE,nissan,x trail,Nissan X-Trail,32.4,29,37,AED,120000,81100,35,30,19000,69000,,2026-12-22
+AE,gmc,sierra,GMC Sierra,33.2,28,36,AED,175500,117200,16,27,31000,110000,,2026-12-22
+AE,land rover,defender 110,Land Rover Defender 110,33.2,29,36,AED,359500,240100,54,17,42000,103000,,2026-12-22
+AE,toyota,prado,Toyota Prado,34.1,31,36,AED,219000,144300,32,98,22000,43000,2024,2026-12-22
+AE,mercedes-benz,gle,Mercedes-Benz GLE,34.2,29,37,AED,329000,216600,18,20,11000,74000,,2026-12-22
+AE,land rover,range rover,Land Rover Range Rover,35.4,31,38,AED,620000,400400,29,52,22000,73000,,2026-12-22
+AE,volkswagen,tiguan,Volkswagen Tiguan,35.6,32,41,AED,90900,58500,44,10,20000,86000,,2026-12-22
+AE,bmw,x5,BMW X5,36.6,34,40,AED,277500,175800,34,32,20000,75000,2024,2026-12-22
+AE,peugeot,3008,Peugeot 3008,37.2,34,43,AED,79500,49900,19,11,26000,69000,,2026-12-22
+AE,jeep,grand cherokee,Jeep Grand Cherokee,37.7,33,44,AED,129900,80900,16,23,19000,68000,,2026-12-22
+AE,mini,cooper,Mini Cooper,38.4,33,46,AED,112000,69000,26,16,20000,58000,2025,2026-12-22
+AE,porsche,cayenne,Porsche Cayenne,41.3,38,45,AED,482000,283200,20,30,23000,64000,,2026-12-22
+AE,rolls-royce,cullinan,Rolls-Royce Cullinan,41.3,37,46,AED,1995000,1171900,21,14,11000,38000,2025,2026-12-22
+AE,cadillac,escalade,Cadillac Escalade,42.4,38,50,AED,459000,264400,11,23,30000,89000,,2026-12-22
+AE,bmw,x7,BMW X7,42.9,35,47,AED,359000,205100,13,16,24000,60000,,2026-12-22
+AE,chevrolet,tahoe,Chevrolet Tahoe,42.9,35,47,AED,239000,136400,23,11,37000,113000,,2026-12-22
+AE,tesla,model y,Tesla Model Y,44.8,43,48,AED,200000,110400,16,37,39000,81000,2025,2026-12-22
+AE,nissan,patrol,Nissan Patrol,45.4,44,48,AED,299000,163200,70,101,39000,85000,2025,2026-12-22
+AE,bmw,x6,BMW X6,46.3,40,49,AED,370000,198600,24,20,20000,77000,,2026-12-22
+AE,gmc,yukon,GMC Yukon,46.4,43,48,AED,272500,146200,21,34,30000,102000,,2026-12-22
+AE,volkswagen,teramont,Volkswagen Teramont,50,46,57,AED,149900,75000,25,23,22000,77000,,2026-12-22
+AE,tesla,model 3,Tesla Model 3,50.5,42,54,AED,170000,84200,15,18,44000,111000,,2026-12-22
+AE,audi,a3,Audi A3,57.6,52,62,AED,126000,53400,18,11,11000,72000,,2026-12-22
+QA,lexus,lx 600,Lexus LX 600,19.9,17,21,QAR,457000,366000,48,40,31000,64000,,2026-12-22
+QA,toyota,prado,Toyota Prado,22.1,15,26,QAR,167500,130500,12,16,22000,66000,,2026-12-22
+QA,toyota,land cruiser,Toyota Land Cruiser,24.5,23,25,QAR,245000,185100,126,172,29000,127000,,2026-12-22
+QA,toyota,hilux,Toyota Hilux,28.8,23,36,QAR,112000,79700,45,42,19000,68000,,2026-12-22
+QA,chevrolet,captiva,Chevrolet Captiva,29.9,28,34,QAR,50000,35100,15,10,22000,85000,,2026-12-22
+QA,land rover,defender 110,Land Rover Defender 110,33.2,27,41,QAR,339000,226300,15,11,34000,87000,,2026-12-22
+QA,mercedes-benz,g class,Mercedes-Benz G Class,35.6,33,39,QAR,885000,569900,13,11,17000,42000,,2026-12-22
+QA,toyota,land cruiser lx,Toyota Land Cruiser LX,37,30,41,QAR,219000,138000,11,15,15000,102000,,2026-12-22
+QA,gmc,sierra,GMC Sierra,37.4,33,45,QAR,209000,130900,13,29,31000,83000,,2026-12-22
+QA,land rover,defender,Land Rover Defender,40.5,30,42,QAR,335000,199300,11,24,17000,81000,,2026-12-22
+QA,nissan,patrol,Nissan Patrol,47.4,43,50,QAR,301500,158600,54,21,16000,80000,2025,2026-12-22
 # Source: GCC Car Deals 3-year GCC used-car asking-price drop index - https://gcccardeals.com/en-qa/insights/gcc-3-year-depreciation https://gcccardeals.com/en-ae/insights/gcc-3-year-depreciation https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation - Licence: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ - free to reuse with credit to GCC Car Deals and a link to the source page.,,,,,,,,,,,,,,,

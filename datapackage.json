@@ -3,8 +3,8 @@
   "name": "gcc-car-prices-open-data",
   "title": "GCC Used-Car Price Index & Cross-Market Dataset (Qatar, UAE, Saudi Arabia)",
   "description": "Open automotive pricing and market velocity dataset published by GCC Car Deals covering Qatar (QAR), the United Arab Emirates (AED), and Saudi Arabia (SAR): monthly like-for-like Used-Car Price Index, USD-normalized cross-market model pricing, monthly market trends, per-market estimated sales velocity, and the B2B Data API OpenAPI 3.1.0 specification.",
-  "version": "2026-12-21",
-  "created": "2026-12-21T14:38:41.647Z",
+  "version": "2026-12-22",
+  "created": "2026-12-22T04:37:46.280Z",
   "homepage": "https://gcccardeals.com/en-qa/insights/price-index",
   "keywords": [
     "automotive",
@@ -53,7 +53,7 @@
       "path": "https://gcccardeals.com/en-ae/insights/overpricing-index"
     },
     {
-      "title": "GCC Car Deals — 3-Year Used Car Asking-Price Drop Index",
+      "title": "GCC Car Deals — Used Cars That Hold Their Value Best",
       "path": "https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation"
     },
     {
@@ -258,8 +258,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 1316,
-      "hash": "sha256:2aeb578e3edc24bde7264b3b768d2c6268e8c5e8cabf0edcb834cd9cb3132142",
+      "bytes": 1487,
+      "hash": "sha256:92b8bc98609dab233e2dc6fb8d34f5896493e7301f827bdac97e7cfd2c6299ea",
       "homepage": "https://gcccardeals.com/en-qa/insights/market-report",
       "sources": [
         {
@@ -268,7 +268,7 @@
         }
       ],
       "profile": "tabular-data-resource",
-      "rows": 12,
+      "rows": 15,
       "dialect": {
         "delimiter": ",",
         "doubleQuote": true,
@@ -345,8 +345,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 43009,
-      "hash": "sha256:47090662a02c59fc76a67df4430b5fbb101b56a1c188f0b73eee5903cd50317d",
+      "bytes": 42685,
+      "hash": "sha256:e3f0e0ef97f9fedb6faf1febc835236b51814d2f1cf7fde058ed4db0d36aa9f0",
       "homepage": "https://gcccardeals.com/en-qa/insights/best-selling-cars",
       "sources": [
         {
@@ -355,7 +355,7 @@
         }
       ],
       "profile": "tabular-data-resource",
-      "rows": 361,
+      "rows": 358,
       "dialect": {
         "delimiter": ",",
         "doubleQuote": true,
@@ -437,8 +437,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 48420,
-      "hash": "sha256:3d915d5d6786ae360e36797852df74e0f52be545c7b0e0311bdf5bd0953a4f02",
+      "bytes": 48421,
+      "hash": "sha256:4bb1a33b0d64e43aa785687bf12a8be0dfe7019126427057befcb9ddf536b71b",
       "homepage": "https://gcccardeals.com/en-ae/insights/best-selling-cars",
       "sources": [
         {
@@ -529,8 +529,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 23669,
-      "hash": "sha256:d5f52f78167c29b4f6fe86592a63137ee64478fa7f471e412e2703efbd6aef8b",
+      "bytes": 24226,
+      "hash": "sha256:9bfc59628b513b541a942bfa9075966f67b62fe5a18c2ecedf60363b0a8cf339",
       "homepage": "https://gcccardeals.com/en-sa/insights/best-selling-cars",
       "sources": [
         {
@@ -539,7 +539,7 @@
         }
       ],
       "profile": "tabular-data-resource",
-      "rows": 198,
+      "rows": 203,
       "dialect": {
         "delimiter": ",",
         "doubleQuote": true,
@@ -703,22 +703,22 @@
     {
       "name": "gcc-3-year-depreciation",
       "path": "data/gcc-3-year-depreciation.csv",
-      "title": "GCC 3-Year Used-Car Asking-Price Drop Index (2025 vs 2022)",
-      "description": "Cross-sectional 2025 vs 2022 median asking prices, sample sizes, median odometer readings, and 3-year asking-price drops across top 10 flagship GCC models plus budget sedans in Saudi Arabia, the UAE, and Qatar (generation redesigns flagged). Published under CC BY 4.0.",
+      "title": "Used Cars That Hold Their Value Best in the GCC (3-year asking-price drop, 2025 vs 2022)",
+      "description": "How much less a 2022 car asks than a 2025 car of the same model, compared trim by trim where the ads name one, for every model with at least 10 cars of each year in Saudi Arabia, the UAE or Qatar. Asking prices, not sale prices. Published under CC BY 4.0.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 4127,
-      "hash": "sha256:d034e8a64f5d932e825a9f9f406779ffaeafd1b13e61bc0ee66ed384e974f949",
+      "bytes": 9126,
+      "hash": "sha256:1d26e1b1218608f0076cbbd8f777b3bb835b68d81e19bac2115816ee1eb122bc",
       "homepage": "https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation",
       "sources": [
         {
-          "title": "GCC 3-Year Used-Car Asking-Price Drop Index (2025 vs 2022)",
+          "title": "Used Cars That Hold Their Value Best in the GCC (3-year asking-price drop, 2025 vs 2022)",
           "path": "https://gcccardeals.com/api/data/gcc-3-year-depreciation"
         }
       ],
       "profile": "tabular-data-resource",
-      "rows": 34,
+      "rows": 92,
       "dialect": {
         "delimiter": ",",
         "doubleQuote": true,
@@ -730,39 +730,39 @@
       "schema": {
         "fields": [
           {
-            "name": "Group",
+            "name": "Country",
             "type": "string",
-            "description": "Study group (top_10_gcc or budget_sedan_spotlight)."
+            "description": "Two-letter market code (SA, AE, QA)."
           },
           {
             "name": "Make",
             "type": "string",
-            "description": "Canonical vehicle make."
+            "description": "Vehicle manufacturer (lowercase canonical name)."
           },
           {
             "name": "Model",
             "type": "string",
-            "description": "Canonical vehicle model."
+            "description": "Vehicle model (lowercase canonical name)."
           },
           {
-            "name": "Segment",
+            "name": "Name",
             "type": "string",
-            "description": "Vehicle segment."
+            "description": "Display name of the model."
           },
           {
-            "name": "Generation Redesign",
-            "type": "boolean",
-            "description": "True if a major generation redesign occurred between 2022 and 2025."
-          },
-          {
-            "name": "GCC Avg Drop (%)",
+            "name": "Drop Over 3 Years (%)",
             "type": "number",
-            "description": "3-market mean 3-year asking-price drop %."
+            "description": "How much less a 2022 car asks than a 2025 car of the same model, in percent."
           },
           {
-            "name": "Market",
-            "type": "string",
-            "description": "Two-letter market code (SA, AE, QA)."
+            "name": "Low (%)",
+            "type": "number",
+            "description": "Low end of the likely range of the drop."
+          },
+          {
+            "name": "High (%)",
+            "type": "number",
+            "description": "High end of the likely range of the drop."
           },
           {
             "name": "Currency",
@@ -770,44 +770,44 @@
             "description": "Local currency code (SAR, AED, QAR)."
           },
           {
-            "name": "Listings 2025",
-            "type": "integer",
-            "description": "Active 2025 listings in the sample (>=10 gate)."
+            "name": "Price 2025",
+            "type": "number",
+            "description": "Typical asking price of the 2025 cars, in local currency."
           },
           {
-            "name": "Median Ask 2025",
+            "name": "Price 2022 Same Trim",
             "type": "number",
-            "description": "2025 median asking price in local currency."
+            "description": "Asking price of the same cars from 2022: the 2025 price less the drop."
+          },
+          {
+            "name": "Cars 2025",
+            "type": "integer",
+            "description": "Used 2025 cars compared (at least 10)."
+          },
+          {
+            "name": "Cars 2022",
+            "type": "integer",
+            "description": "Used 2022 cars compared (at least 10)."
           },
           {
             "name": "Median Km 2025",
             "type": "number",
-            "description": "2025 median odometer reading in km."
-          },
-          {
-            "name": "Listings 2022",
-            "type": "integer",
-            "description": "Active 2022 listings in the sample (>=10 gate)."
-          },
-          {
-            "name": "Median Ask 2022",
-            "type": "number",
-            "description": "2022 median asking price in local currency."
+            "description": "Median odometer reading of the 2025 cars, in km."
           },
           {
             "name": "Median Km 2022",
             "type": "number",
-            "description": "2022 median odometer reading in km."
+            "description": "Median odometer reading of the 2022 cars, in km."
           },
           {
-            "name": "3-Year Drop 2025->2022 (%)",
-            "type": "number",
-            "description": "Observed percentage drop from 2025 median asking price to 2022 median asking price."
+            "name": "Biggest Step Before Model Year",
+            "type": "integer",
+            "description": "Model year at which most of the drop happens in one step, usually a redesign (empty when the drop is gradual)."
           },
           {
-            "name": "Observed Date",
+            "name": "Checked Date",
             "type": "date",
-            "description": "UTC snapshot observation date (YYYY-MM-DD)."
+            "description": "UTC date the prices were checked (YYYY-MM-DD)."
           }
         ]
       }
