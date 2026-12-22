@@ -67,6 +67,7 @@ references:
     title: "Used Cars That Hold Their Value Best in the GCC: 3-Year Asking-Price Drop by Model (edition 2)"
     authors:
       - name: "GCC Car Deals"
+    doi: "10.5281/zenodo.25419764"
     url: "https://gcccardeals.com/en-sa/insights/gcc-3-year-depreciation"
   - type: software
     title: "GCC Car Deals B2B Valuation & Market Data API (OpenAPI 3.1.0)"
